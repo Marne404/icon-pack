@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>dragon-tooth</title>
+<defs><clipPath id="items-dragon-tooth-c1"><path d="M62 74C56 150 104 218 214 244C186 206 176 150 190 70Z"/></clipPath><clipPath id="items-dragon-tooth-c2"><path d="M62 74C56 150 104 218 214 244C186 206 176 150 190 70Z"/></clipPath><clipPath id="items-dragon-tooth-c3"><path d="M42 58C60 32 92 12 130 12C168 12 198 30 212 56C218 74 208 96 192 92C176 88 170 100 156 104C140 106 134 90 118 94C102 98 96 110 78 106C62 102 60 92 52 88C38 82 36 70 42 58Z"/></clipPath></defs>
+<g id="items-dragon-tooth-outline"></g>
+<g id="items-dragon-tooth-art" transform="translate(125.5 122.0) scale(0.8500) translate(-132.5 -132.0) rotate(6 128 128)">
+<path d="M62 74C56 150 104 218 214 244C186 206 176 150 190 70Z" fill="#fff3da"/>
+<g clip-path="url(#items-dragon-tooth-c1)"><path d="M150 60C140 140 160 200 214 250H240V60Z" fill="#f5c490" opacity="1"/></g>
+<g clip-path="url(#items-dragon-tooth-c2)"><path d="M84 80C84 140 104 184 140 212C122 176 114 130 114 80Z" fill="#ffffff" opacity="1"/></g>
+<path d="M42 58C60 32 92 12 130 12C168 12 198 30 212 56C218 74 208 96 192 92C176 88 170 100 156 104C140 106 134 90 118 94C102 98 96 110 78 106C62 102 60 92 52 88C38 82 36 70 42 58Z" fill="#a50dff"/>
+<g clip-path="url(#items-dragon-tooth-c3)"><path fill-rule="evenodd" fill="#7a00d4" transform="translate(-5 -16)" d="M-300 -300H600V600H-300Z M42 58C60 32 92 12 130 12C168 12 198 30 212 56C218 74 208 96 192 92C176 88 170 100 156 104C140 106 134 90 118 94C102 98 96 110 78 106C62 102 60 92 52 88C38 82 36 70 42 58Z"/></g>
+<g><ellipse cx="92" cy="48" rx="11" ry="7" transform="rotate(-15 92 48)" fill="#d873ff" opacity="0.8"/></g>
+<g><ellipse cx="134" cy="38" rx="11" ry="7" transform="rotate(-15 134 38)" fill="#d873ff" opacity="0.8"/></g>
+<g><ellipse cx="172" cy="58" rx="11" ry="7" transform="rotate(-15 172 58)" fill="#d873ff" opacity="0.8"/></g>
+</g></svg>

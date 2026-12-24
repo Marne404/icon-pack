@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>helicopter</title>
+<defs><clipPath id="transport-helicopter-c1"><path d="M11.65 79.77Q10.00 74.00 16.00 74.00L28.00 74.00Q34.00 74.00 36.40 79.50L45.60 100.50Q48.00 106.00 54.00 105.85L124.00 104.15Q130.00 104.00 130.00 110.00L130.00 140.00Q130.00 146.00 124.10 144.93L47.90 131.07Q42.00 130.00 37.08 126.56L26.92 119.44Q22.00 116.00 20.35 110.23Z"/></clipPath><clipPath id="transport-helicopter-c2"><path d="M88 88Q96 66 132 66H168C214 66 244 104 244 146C244 184 218 196 186 196H132Q88 196 84 146Z"/></clipPath><clipPath id="transport-helicopter-c3"><path d="M88 88Q96 66 132 66H168C214 66 244 104 244 146C244 184 218 196 186 196H132Q88 196 84 146Z"/></clipPath><clipPath id="transport-helicopter-c4"><path d="M170 80C204 80 230 106 232 142H178Q170 142 170 134Z"/></clipPath><clipPath id="transport-helicopter-c5"><path d="M121 86h26q9 0 9 9v32q0 9 -9 9h-26q-9 0 -9 -9v-32q0 -9 9 -9Z"/></clipPath></defs>
+<g id="transport-helicopter-outline"></g>
+<g id="transport-helicopter-art" transform="translate(125.5 122.0) scale(0.8044) translate(-122.5 -126.5) rotate(0 128 128)">
+<path d="M74 226H204Q222 226 226 212" fill="none" stroke="#5a7686" stroke-width="14" stroke-linecap="round"/>
+<path d="M108 190V224" fill="none" stroke="#455d6b" stroke-width="12" stroke-linecap="round"/>
+<path d="M166 190V224" fill="none" stroke="#455d6b" stroke-width="12" stroke-linecap="round"/>
+<path d="M11.65 79.77Q10.00 74.00 16.00 74.00L28.00 74.00Q34.00 74.00 36.40 79.50L45.60 100.50Q48.00 106.00 54.00 105.85L124.00 104.15Q130.00 104.00 130.00 110.00L130.00 140.00Q130.00 146.00 124.10 144.93L47.90 131.07Q42.00 130.00 37.08 126.56L26.92 119.44Q22.00 116.00 20.35 110.23Z" fill="#c2283f"/>
+<g clip-path="url(#transport-helicopter-c1)"><path d="M0 60h140q0 0 0 0v56q0 0 0 0h-140q0 0 0 0v-56q0 0 0 0Z" fill="#e82f48" opacity="1"/></g>
+<path d="M130 72V36" fill="none" stroke="#455d6b" stroke-width="14" stroke-linecap="round"/>
+<path d="M15 24h226q7 0 7 7v1q0 7 -7 7h-226q-7 0 -7 -7v-1q0 -7 7 -7Z" fill="#c5d1d8"/>
+<path d="M11 24h234q3 0 3 3v1q0 3 -3 3h-234q-3 0 -3 -3v-1q0 -3 3 -3Z" fill="#e8f0f4"/>
+<path d="M115 32a15 12 0 1 0 30 0a15 12 0 1 0 -30 0Z" fill="#5a7686"/>
+<path d="M88 88Q96 66 132 66H168C214 66 244 104 244 146C244 184 218 196 186 196H132Q88 196 84 146Z" fill="#e82f48"/>
+<g clip-path="url(#transport-helicopter-c2)"><path fill-rule="evenodd" fill="#c2283f" transform="translate(-4 -20)" d="M-300 -300H600V600H-300Z M88 88Q96 66 132 66H168C214 66 244 104 244 146C244 184 218 196 186 196H132Q88 196 84 146Z"/></g>
+<g clip-path="url(#transport-helicopter-c3)"><path d="M70 150h200q0 0 0 0v13q0 0 0 0h-200q0 0 0 0v-13q0 0 0 0Z" fill="#ffffff" opacity="1"/></g>
+<path d="M170 80C204 80 230 106 232 142H178Q170 142 170 134Z" fill="#3c525f"/>
+<g clip-path="url(#transport-helicopter-c4)"><path d="M190.00,70.00 210.00,70.00 194.00,150.00 174.00,150.00Z" fill="#86a0ae" opacity="1"/></g>
+<path d="M121 86h26q9 0 9 9v32q0 9 -9 9h-26q-9 0 -9 -9v-32q0 -9 9 -9Z" fill="#3c525f"/>
+<g clip-path="url(#transport-helicopter-c5)"><path d="M128.00,80.00 144.00,80.00 130.00,140.00 114.00,140.00Z" fill="#86a0ae" opacity="1"/></g>
+<path d="M-3 92a27 27 0 1 0 54 0a27 27 0 1 0 -54 0Z" fill="#c5d1d8"/>
+<path d="M7 92a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z" fill="#9fb0ba"/>
+<path d="M17 92a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z" fill="#5a7686"/>
+</g></svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>eye</title>
+<defs><clipPath id="general-eye-c1"><path d="M16 132C44 76 88 54 128 54C168 54 212 76 240 132C212 184 168 206 128 206C88 206 44 184 16 132Z"/></clipPath><clipPath id="general-eye-c2"><path d="M34 134C60 96 94 80 128 80C162 80 196 96 222 134C196 172 162 188 128 188C94 188 60 172 34 134Z"/></clipPath><clipPath id="general-eye-c3"><path d="M34 134C60 96 94 80 128 80C162 80 196 96 222 134C196 172 162 188 128 188C94 188 60 172 34 134Z"/></clipPath><clipPath id="general-eye-c4"><path d="M34 134C60 96 94 80 128 80C162 80 196 96 222 134C196 172 162 188 128 188C94 188 60 172 34 134Z"/></clipPath><clipPath id="general-eye-c5"><path d="M34 134C60 96 94 80 128 80C162 80 196 96 222 134C196 172 162 188 128 188C94 188 60 172 34 134Z"/></clipPath><clipPath id="general-eye-c6"><path d="M34 134C60 96 94 80 128 80C162 80 196 96 222 134C196 172 162 188 128 188C94 188 60 172 34 134Z"/></clipPath></defs>
+<g id="general-eye-outline"></g>
+<g id="general-eye-art" transform="translate(125.5 122.0) scale(0.9107) translate(-128.0 -113.0) rotate(0 128 128)">
+<path d="M52 82L34 58" fill="none" stroke="#5600a0" stroke-width="15" stroke-linecap="round"/>
+<path d="M100 58L92 28" fill="none" stroke="#5600a0" stroke-width="15" stroke-linecap="round"/>
+<path d="M156 58L164 28" fill="none" stroke="#5600a0" stroke-width="15" stroke-linecap="round"/>
+<path d="M204 82L222 58" fill="none" stroke="#5600a0" stroke-width="15" stroke-linecap="round"/>
+<path d="M16 132C44 76 88 54 128 54C168 54 212 76 240 132C212 184 168 206 128 206C88 206 44 184 16 132Z" fill="#a50dff"/>
+<g clip-path="url(#general-eye-c1)"><path d="M0 128H256V240H0Z" fill="#7a00d4" opacity="1"/></g>
+<path d="M34 134C60 96 94 80 128 80C162 80 196 96 222 134C196 172 162 188 128 188C94 188 60 172 34 134Z" fill="#ffffff"/>
+<g clip-path="url(#general-eye-c2)"><path d="M20 130C60 84 94 70 128 70C162 70 196 84 236 130L230 60H20Z" fill="#cdeeff" opacity="1"/></g>
+<g clip-path="url(#general-eye-c3)"><path fill-rule="evenodd" fill="#cdeeff" transform="translate(0 14)" d="M-300 -300H600V600H-300Z M34 134C60 96 94 80 128 80C162 80 196 96 222 134C196 172 162 188 128 188C94 188 60 172 34 134Z"/></g>
+<g clip-path="url(#general-eye-c4)"><path d="M79 132a49 49 0 1 0 98 0a49 49 0 1 0 -98 0Z" fill="#1a78ff" opacity="1"/></g>
+<g clip-path="url(#general-eye-c5)"><path d="M88 136a40 40 0 1 0 80 0a40 40 0 1 0 -80 0Z" fill="#7ad4ff" opacity="1"/></g>
+<g clip-path="url(#general-eye-c6)"><path d="M104 132a24 24 0 1 0 48 0a24 24 0 1 0 -48 0Z" fill="#1d2a33" opacity="1"/></g>
+<path d="M99 114a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z" fill="#ffffff"/>
+<path d="M139 150a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z" fill="#ffffff"/>
+</g></svg>

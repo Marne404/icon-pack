@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>focaccia</title>
+<defs><g id="food-bakery-focaccia-e"><g transform="translate(125.5 122.0) scale(0.8793) translate(-128.0 -148.0) rotate(0 128 128)" stroke="#1a1a1a"><path d="M123.5 237.4L124.6 237.9L125.7 238.3L126.8 238.5L128.0 238.6L129.2 238.5L130.3 238.3L131.4 237.9L132.5 237.4L239.5 175.6L240.5 174.9L241.4 174.2L242.2 173.3L242.8 172.3L243.4 171.2L243.7 170.1L244.0 169.0L244.0 167.8L244.0 128.2L244.0 127.0L243.7 125.9L243.4 124.8L242.8 123.7L242.2 122.7L241.4 121.8L240.5 121.1L239.5 120.4L132.5 58.6L131.4 58.1L130.3 57.7L129.2 57.5L128.0 57.4L126.8 57.5L125.7 57.7L124.6 58.1L123.5 58.6L16.5 120.4L15.5 121.1L14.6 121.8L13.8 122.7L13.2 123.7L12.6 124.8L12.3 125.9L12.0 127.0L12.0 128.2L12.0 167.8L12.0 169.0L12.3 170.1L12.6 171.2L13.2 172.3L13.8 173.3L14.6 174.2L15.5 174.9L16.5 175.6Z" fill="#1a1a1a" stroke-width="25.02"/></g></g></defs>
+<g id="food-bakery-focaccia-outline"><use xlink:href="#food-bakery-focaccia-e" transform="translate(0 0)"/><use xlink:href="#food-bakery-focaccia-e" transform="translate(0.3125 0.75)"/><use xlink:href="#food-bakery-focaccia-e" transform="translate(0.625 1.5)"/><use xlink:href="#food-bakery-focaccia-e" transform="translate(0.9375 2.25)"/><use xlink:href="#food-bakery-focaccia-e" transform="translate(1.25 3)"/><use xlink:href="#food-bakery-focaccia-e" transform="translate(1.5625 3.75)"/><use xlink:href="#food-bakery-focaccia-e" transform="translate(1.875 4.5)"/><use xlink:href="#food-bakery-focaccia-e" transform="translate(2.1875 5.25)"/><use xlink:href="#food-bakery-focaccia-e" transform="translate(2.5 6)"/><use xlink:href="#food-bakery-focaccia-e" transform="translate(2.8125 6.75)"/><use xlink:href="#food-bakery-focaccia-e" transform="translate(3.125 7.5)"/><use xlink:href="#food-bakery-focaccia-e" transform="translate(3.4375 8.25)"/><use xlink:href="#food-bakery-focaccia-e" transform="translate(3.75 9)"/><use xlink:href="#food-bakery-focaccia-e" transform="translate(4.0625 9.75)"/><use xlink:href="#food-bakery-focaccia-e" transform="translate(4.375 10.5)"/><use xlink:href="#food-bakery-focaccia-e" transform="translate(4.6875 11.25)"/><use xlink:href="#food-bakery-focaccia-e" transform="translate(5 12)"/></g>
+<g id="food-bakery-focaccia-art" transform="translate(125.5 122.0) scale(0.8793) translate(-128.0 -148.0) rotate(0 128 128)">
+<path d="M123.5 237.4L124.6 237.9L125.7 238.3L126.8 238.5L128.0 238.6L129.2 238.5L130.3 238.3L131.4 237.9L132.5 237.4L239.5 175.6L240.5 174.9L241.4 174.2L242.2 173.3L242.8 172.3L243.4 171.2L243.7 170.1L244.0 169.0L244.0 167.8L244.0 128.2L244.0 127.0L243.7 125.9L243.4 124.8L242.8 123.7L242.2 122.7L241.4 121.8L240.5 121.1L239.5 120.4L132.5 58.6L131.4 58.1L130.3 57.7L129.2 57.5L128.0 57.4L126.8 57.5L125.7 57.7L124.6 58.1L123.5 58.6L16.5 120.4L15.5 121.1L14.6 121.8L13.8 122.7L13.2 123.7L12.6 124.8L12.3 125.9L12.0 127.0L12.0 128.2L12.0 167.8L12.0 169.0L12.3 170.1L12.6 171.2L13.2 172.3L13.8 173.3L14.6 174.2L15.5 174.9L16.5 175.6Z" fill="#f3cb88"/>
+<path d="M123.5 237.4L125.7 238.3L128.0 238.6L128.0 190.0L242.8 123.7L242.2 122.7L241.4 121.8L239.5 120.4L132.5 58.6L130.3 57.7L128.0 57.4L125.7 57.7L123.5 58.6L16.5 120.4L14.6 121.8L13.8 122.7L12.6 124.8L12.0 127.0L12.0 169.0L12.6 171.2L13.8 173.3L14.6 174.2L16.5 175.6Z" fill="#ffeabf"/>
+<path d="M242.8 123.7L242.2 122.7L241.4 121.8L239.5 120.4L132.5 58.6L130.3 57.7L128.0 57.4L125.7 57.7L123.5 58.6L16.5 120.4L14.6 121.8L13.8 122.7L13.2 123.7L128.0 190.0Z" fill="#f0b455"/>
+<path d="M125.7 238.3L128.0 238.6L128.0 231.0L12.0 164.0L12.0 169.0L12.6 171.2L13.8 173.3L14.6 174.2L16.5 175.6L123.5 237.4ZM128.0 190.0L13.2 123.7L12.6 124.8L12.0 127.0L12.0 133.0L128.0 200.0Z" fill="#d98d3b"/>
+<path d="M130.3 238.3L132.5 237.4L239.5 175.6L241.4 174.2L242.2 173.3L243.4 171.2L244.0 169.0L244.0 164.0L128.0 231.0L128.0 238.6ZM244.0 127.0L243.4 124.8L242.8 123.7L128.0 190.0L128.0 200.0L244.0 133.0Z" fill="#ba7029"/>
+<path d="M97.084 200.0a8.4 7 0 1 0 16.8 0a8.4 7 0 1 0 -16.8 0Z" fill="#efc886"/>
+<path d="M149.04399999999998 196.0a8.4 7 0 1 0 16.8 0a8.4 7 0 1 0 -16.8 0Z" fill="#dca866"/>
+<path d="M67.708 187.0a6.6 5.5 0 1 0 13.2 0a6.6 5.5 0 1 0 -13.2 0Z" fill="#efc886"/>
+<path d="M182.02 183.0a6.6 5.5 0 1 0 13.2 0a6.6 5.5 0 1 0 -13.2 0Z" fill="#dca866"/>
+<path d="M35.33200000000001 162.0a7.8 6.5 0 1 0 15.6 0a7.8 6.5 0 1 0 -15.6 0Z" fill="#efc886"/>
+<path d="M211.99599999999998 158.0a7.8 6.5 0 1 0 15.6 0a7.8 6.5 0 1 0 -15.6 0Z" fill="#dca866"/>
+<path d="M113.0 164.0a15 8.5 0 1 0 30 0a15 8.5 0 1 0 -30 0Z" fill="#d58f38"/>
+<path d="M114.0 167.1L115.2 168.5L116.9 169.7L119.0 170.8L121.3 171.6L123.9 172.2L126.6 172.5L129.4 172.5L132.1 172.2L134.7 171.6L137.0 170.8L139.1 169.7L140.8 168.5L142.0 167.1L142.7 165.8L142.0 164.4L140.8 163.0L139.1 161.8L137.0 160.7L134.7 159.9L132.1 159.3L129.4 159.0L126.6 159.0L123.9 159.3L121.3 159.9L119.0 160.7L116.9 161.8L115.2 163.0L114.0 164.4L113.3 165.8Z" fill="#e3a447"/>
+<path d="M113.0 123.0a15 8.5 0 1 0 30 0a15 8.5 0 1 0 -30 0Z" fill="#d58f38"/>
+<path d="M114.0 126.1L115.2 127.5L116.9 128.7L119.0 129.8L121.3 130.6L123.9 131.2L126.6 131.5L129.4 131.5L132.1 131.2L134.7 130.6L137.0 129.8L139.1 128.7L140.8 127.5L142.0 126.1L142.7 124.8L142.0 123.4L140.8 122.0L139.1 120.8L137.0 119.7L134.7 118.9L132.1 118.3L129.4 118.0L126.6 118.0L123.9 118.3L121.3 118.9L119.0 119.7L116.9 120.8L115.2 122.0L114.0 123.4L113.3 124.8Z" fill="#e3a447"/>
+<path d="M113.0 82.0a15 8.5 0 1 0 30 0a15 8.5 0 1 0 -30 0Z" fill="#d58f38"/>
+<path d="M114.0 85.1L115.2 86.5L116.9 87.7L119.0 88.8L121.3 89.6L123.9 90.2L126.6 90.5L129.4 90.5L132.1 90.2L134.7 89.6L137.0 88.8L139.1 87.7L140.8 86.5L142.0 85.1L142.7 83.8L142.0 82.4L140.8 81.0L139.1 79.8L137.0 78.7L134.7 77.9L132.1 77.3L129.4 77.0L126.6 77.0L123.9 77.3L121.3 77.9L119.0 78.7L116.9 79.8L115.2 81.0L114.0 82.4L113.3 83.8Z" fill="#e3a447"/>
+<path d="M184.012 123.0a15 8.5 0 1 0 30 0a15 8.5 0 1 0 -30 0Z" fill="#d58f38"/>
+<path d="M185.0 126.1L186.3 127.5L187.9 128.7L190.0 129.8L192.3 130.6L194.9 131.2L197.6 131.5L200.4 131.5L203.1 131.2L205.7 130.6L208.1 129.8L210.1 128.7L211.8 127.5L213.0 126.1L213.7 124.8L213.0 123.4L211.8 122.0L210.1 120.8L208.1 119.7L205.7 118.9L203.1 118.3L200.4 118.0L197.6 118.0L194.9 118.3L192.3 118.9L190.0 119.7L187.9 120.8L186.3 122.0L185.0 123.4L184.4 124.8Z" fill="#e3a447"/>
+<path d="M35.988 128.0a21 13 0 1 0 42 0a21 13 0 1 0 -42 0Z" fill="#b3252c"/>
+<path d="M35.988 123.0a21 13 0 1 0 42 0a21 13 0 1 0 -42 0Z" fill="#e8483c"/>
+<path d="M43.988 123.0a13 7.5 0 1 0 26 0a13 7.5 0 1 0 -26 0Z" fill="#ff8a6e"/>
+<path d="M142.506 107.5a21 13 0 1 0 42 0a21 13 0 1 0 -42 0Z" fill="#b3252c"/>
+<path d="M142.506 102.5a21 13 0 1 0 42 0a21 13 0 1 0 -42 0Z" fill="#e8483c"/>
+<path d="M150.506 102.5a13 7.5 0 1 0 26 0a13 7.5 0 1 0 -26 0Z" fill="#ff8a6e"/>
+<path d="M144.506 150.5L182.506 136.5" fill="none" stroke="#17763a" stroke-width="6" stroke-linecap="round"/>
+<path d="M152.506 147.57l-5 -9M152.506 147.57l8 7" fill="none" stroke="#249a47" stroke-width="7" stroke-linecap="round"/>
+<path d="M164.506 143.13l-5 -9M164.506 143.13l8 7" fill="none" stroke="#249a47" stroke-width="7" stroke-linecap="round"/>
+<path d="M176.506 138.69l-5 -9M176.506 138.69l8 7" fill="none" stroke="#249a47" stroke-width="7" stroke-linecap="round"/>
+<path d="M73.494 109.5L111.494 95.5" fill="none" stroke="#17763a" stroke-width="6" stroke-linecap="round"/>
+<path d="M81.494 106.57l-5 -9M81.494 106.57l8 7" fill="none" stroke="#249a47" stroke-width="7" stroke-linecap="round"/>
+<path d="M93.494 102.13l-5 -9M93.494 102.13l8 7" fill="none" stroke="#249a47" stroke-width="7" stroke-linecap="round"/>
+<path d="M105.494 97.69l-5 -9M105.494 97.69l8 7" fill="none" stroke="#249a47" stroke-width="7" stroke-linecap="round"/>
+</g></svg>

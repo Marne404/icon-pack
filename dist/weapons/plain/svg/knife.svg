@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>knife</title>
+<defs><clipPath id="weapons-knife-c1"><path d="M100 160V48C100 26 116 8 140 0Q160 40 160 96V160Z"/></clipPath><clipPath id="weapons-knife-c2"><path d="M100 160V48C100 26 116 8 140 0Q160 40 160 96V160Z"/></clipPath><clipPath id="weapons-knife-c3"><path d="M102 172H154C152 194 164 212 158 242Q156 254 142 254H120Q104 254 104 240C108 212 100 196 102 172Z"/></clipPath><clipPath id="weapons-knife-c4"><path d="M100 150h60q8 0 8 8v8q0 8 -8 8h-60q-8 0 -8 -8v-8q0 -8 8 -8Z"/></clipPath></defs>
+<g id="weapons-knife-outline"></g>
+<g id="weapons-knife-art" transform="translate(125.5 122.0) scale(0.9418) translate(-127.0 -135.5) rotate(0 128 128)">
+<path d="M100 160V48C100 26 116 8 140 0Q160 40 160 96V160Z" fill="#c5d1d8" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"/>
+<g clip-path="url(#weapons-knife-c1)" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"><path d="M136 170V40Q136 16 140 -4L180 0V170Z" fill="#e8f0f4" opacity="1"/></g>
+<g clip-path="url(#weapons-knife-c2)" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"><path d="M90 0h22q0 0 0 0v170q0 0 0 0h-22q0 0 0 0v-170q0 0 0 0Z" fill="#9fb0ba" opacity="1"/></g>
+<path d="M102 172H154C152 194 164 212 158 242Q156 254 142 254H120Q104 254 104 240C108 212 100 196 102 172Z" fill="#e0935a" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"/>
+<g clip-path="url(#weapons-knife-c3)" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"><path fill-rule="evenodd" fill="#c47243" transform="translate(-10 -6)" d="M-300 -300H600V600H-300Z M102 172H154C152 194 164 212 158 242Q156 254 142 254H120Q104 254 104 240C108 212 100 196 102 172Z"/></g>
+<path d="M123 196a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z" fill="#ffdf5e" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"/>
+<path d="M123 226a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z" fill="#ffdf5e" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"/>
+<path d="M100 150h60q8 0 8 8v8q0 8 -8 8h-60q-8 0 -8 -8v-8q0 -8 8 -8Z" fill="#3c525f" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"/>
+<g clip-path="url(#weapons-knife-c4)" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"><path fill-rule="evenodd" fill="#2b3c47" transform="translate(-6 -8)" d="M-300 -300H600V600H-300Z M100 150h60q8 0 8 8v8q0 8 -8 8h-60q-8 0 -8 -8v-8q0 -8 8 -8Z"/></g>
+</g></svg>

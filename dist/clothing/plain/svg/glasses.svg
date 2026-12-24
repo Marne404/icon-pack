@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>glasses</title>
+<defs><clipPath id="clothing-glasses-c1"><path d="M46 92h38q34 0 34 34v24q0 34 -34 34h-38q-34 0 -34 -34v-24q0 -34 34 -34Z"/></clipPath><clipPath id="clothing-glasses-c2"><path d="M49 107h32q22 0 22 22v18q0 22 -22 22h-32q-22 0 -22 -22v-18q0 -22 22 -22Z"/></clipPath><clipPath id="clothing-glasses-c3"><path d="M49 107h32q22 0 22 22v18q0 22 -22 22h-32q-22 0 -22 -22v-18q0 -22 22 -22Z"/></clipPath><clipPath id="clothing-glasses-c4"><path d="M172 92h38q34 0 34 34v24q0 34 -34 34h-38q-34 0 -34 -34v-24q0 -34 34 -34Z"/></clipPath><clipPath id="clothing-glasses-c5"><path d="M175 107h32q22 0 22 22v18q0 22 -22 22h-32q-22 0 -22 -22v-18q0 -22 22 -22Z"/></clipPath><clipPath id="clothing-glasses-c6"><path d="M175 107h32q22 0 22 22v18q0 22 -22 22h-32q-22 0 -22 -22v-18q0 -22 22 -22Z"/></clipPath></defs>
+<g id="clothing-glasses-outline"></g>
+<g id="clothing-glasses-art" transform="translate(125.5 122.0) scale(0.8681) translate(-129.5 -117.0) rotate(-8 128 128)">
+<path d="M24 112L62 58Q74 46 84 60" fill="none" stroke="#951f38" stroke-width="15" stroke-linecap="round" transform="translate(128 128) rotate(0) scale(1 1) translate(-128 -128)"/>
+<path d="M24 112L62 58Q74 46 84 60" fill="none" stroke="#951f38" stroke-width="15" stroke-linecap="round" transform="translate(128 128) rotate(0) scale(-1 1) translate(-128 -128)"/>
+<path d="M104 124Q128 100 152 124" fill="none" stroke="#c2283f" stroke-width="17" stroke-linecap="round"/>
+<path d="M46 92h38q34 0 34 34v24q0 34 -34 34h-38q-34 0 -34 -34v-24q0 -34 34 -34Z" fill="#e82f48"/>
+<g clip-path="url(#clothing-glasses-c1)"><path fill-rule="evenodd" fill="#c2283f" transform="translate(-4 -10)" d="M-300 -300H600V600H-300Z M46 92h38q34 0 34 34v24q0 34 -34 34h-38q-34 0 -34 -34v-24q0 -34 34 -34Z"/></g>
+<path d="M49 107h32q22 0 22 22v18q0 22 -22 22h-32q-22 0 -22 -22v-18q0 -22 22 -22Z" fill="#b8e7ff"/>
+<g clip-path="url(#clothing-glasses-c2)"><path d="M52.00,90.00 82.00,90.00 46.00,180.00 16.00,180.00Z" fill="#ffffff" opacity="1"/></g>
+<g clip-path="url(#clothing-glasses-c3)"><path d="M92.00,90.00 102.00,90.00 66.00,180.00 56.00,180.00Z" fill="#ffffff" opacity="1"/></g>
+<path d="M172 92h38q34 0 34 34v24q0 34 -34 34h-38q-34 0 -34 -34v-24q0 -34 34 -34Z" fill="#e82f48"/>
+<g clip-path="url(#clothing-glasses-c4)"><path fill-rule="evenodd" fill="#c2283f" transform="translate(-4 -10)" d="M-300 -300H600V600H-300Z M172 92h38q34 0 34 34v24q0 34 -34 34h-38q-34 0 -34 -34v-24q0 -34 34 -34Z"/></g>
+<path d="M175 107h32q22 0 22 22v18q0 22 -22 22h-32q-22 0 -22 -22v-18q0 -22 22 -22Z" fill="#b8e7ff"/>
+<g clip-path="url(#clothing-glasses-c5)"><path d="M178.00,90.00 208.00,90.00 172.00,180.00 142.00,180.00Z" fill="#ffffff" opacity="1"/></g>
+<g clip-path="url(#clothing-glasses-c6)"><path d="M218.00,90.00 228.00,90.00 192.00,180.00 182.00,180.00Z" fill="#ffffff" opacity="1"/></g>
+</g></svg>

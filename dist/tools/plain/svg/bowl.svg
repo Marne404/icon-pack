@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>bowl</title>
+<defs><clipPath id="tools-bowl-c1"><path d="M86.24 201.73Q88.00 196.00 94.00 196.00L162.00 196.00Q168.00 196.00 169.76 201.73L174.24 216.27Q176.00 222.00 170.00 222.00L86.00 222.00Q80.00 222.00 81.76 216.27Z"/></clipPath><clipPath id="tools-bowl-c2"><path d="M20 104H236C236 168 190 208 128 208C66 208 20 168 20 104Z"/></clipPath><clipPath id="tools-bowl-c3"><path d="M20 104H236C236 168 190 208 128 208C66 208 20 168 20 104Z"/></clipPath><clipPath id="tools-bowl-c4"><path d="M20 104H236C236 168 190 208 128 208C66 208 20 168 20 104Z"/></clipPath><clipPath id="tools-bowl-c5"><path d="M36 101a92 28 0 1 0 184 0a92 28 0 1 0 -184 0Z"/></clipPath></defs>
+<g id="tools-bowl-outline"></g>
+<g id="tools-bowl-art" transform="translate(125.5 122.0) scale(0.9444) translate(-128.0 -142.0) rotate(0 128 128)">
+<path d="M86.24 201.73Q88.00 196.00 94.00 196.00L162.00 196.00Q168.00 196.00 169.76 201.73L174.24 216.27Q176.00 222.00 170.00 222.00L86.00 222.00Q80.00 222.00 81.76 216.27Z" fill="#e82f48"/>
+<g clip-path="url(#tools-bowl-c1)"><path fill-rule="evenodd" fill="#c2283f" transform="translate(0 -40)" d="M-300 -300H600V600H-300Z M86.24 201.73Q88.00 196.00 94.00 196.00L162.00 196.00Q168.00 196.00 169.76 201.73L174.24 216.27Q176.00 222.00 170.00 222.00L86.00 222.00Q80.00 222.00 81.76 216.27Z"/></g>
+<path d="M20 104H236C236 168 190 208 128 208C66 208 20 168 20 104Z" fill="#e82f48"/>
+<g clip-path="url(#tools-bowl-c2)"><path fill-rule="evenodd" fill="#c2283f" transform="translate(-12 -14)" d="M-300 -300H600V600H-300Z M20 104H236C236 168 190 208 128 208C66 208 20 168 20 104Z"/></g>
+<g clip-path="url(#tools-bowl-c3)"><path d="M20 144Q128 206 236 144V160Q128 222 20 160Z" fill="#ffe1b8" opacity="1"/></g>
+<g clip-path="url(#tools-bowl-c4)"><path d="M186 170Q216 158 236 144V160Q210 176 180 184Z" fill="#f5c490" opacity="1"/></g>
+<path d="M20 100a108 38 0 1 0 216 0a108 38 0 1 0 -216 0Z" fill="#ff706c"/>
+<path d="M36 101a92 28 0 1 0 184 0a92 28 0 1 0 -184 0Z" fill="#f5c490"/>
+<g clip-path="url(#tools-bowl-c5)"><path d="M40 116a88 24 0 1 0 176 0a88 24 0 1 0 -176 0Z" fill="#fff3da" opacity="1"/></g>
+<g><ellipse cx="50" cy="134" rx="7" ry="14" transform="rotate(-22 50 134)" fill="#ffffff" opacity="0.6"/></g>
+</g></svg>

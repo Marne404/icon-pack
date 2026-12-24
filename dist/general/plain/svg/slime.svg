@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>slime</title>
+<defs><clipPath id="general-slime-c1"><path d="M128 38C184 38 208 88 214 142C218 166 246 178 238 202C230 222 200 208 186 218C172 230 156 222 142 218C126 214 116 236 96 226C84 218 70 220 54 220C22 222 6 202 20 184C38 170 38 158 42 142C48 88 72 38 128 38Z"/></clipPath><clipPath id="general-slime-c2"><path d="M128 38C184 38 208 88 214 142C218 166 246 178 238 202C230 222 200 208 186 218C172 230 156 222 142 218C126 214 116 236 96 226C84 218 70 220 54 220C22 222 6 202 20 184C38 170 38 158 42 142C48 88 72 38 128 38Z"/></clipPath><clipPath id="general-slime-c3"><path d="M112 166H150Q150 190 131 190Q112 190 112 166Z"/></clipPath></defs>
+<g id="general-slime-outline"></g>
+<g id="general-slime-art" transform="translate(125.5 122.0) scale(0.8972) translate(-127.5 -133.5) rotate(0 128 128)">
+<path d="M128 38C184 38 208 88 214 142C218 166 246 178 238 202C230 222 200 208 186 218C172 230 156 222 142 218C126 214 116 236 96 226C84 218 70 220 54 220C22 222 6 202 20 184C38 170 38 158 42 142C48 88 72 38 128 38Z" fill="#a6de3c"/>
+<g clip-path="url(#general-slime-c1)"><path fill-rule="evenodd" fill="#7cbc2b" transform="translate(-8 -20)" d="M-300 -300H600V600H-300Z M128 38C184 38 208 88 214 142C218 166 246 178 238 202C230 222 200 208 186 218C172 230 156 222 142 218C126 214 116 236 96 226C84 218 70 220 54 220C22 222 6 202 20 184C38 170 38 158 42 142C48 88 72 38 128 38Z"/></g>
+<g clip-path="url(#general-slime-c2)"><path d="M60 130C62 84 88 54 126 52C96 66 84 92 82 128Q70 142 60 130Z" fill="#d3f46c" opacity="1"/></g>
+<path d="M82 138a16 21 0 1 0 32 0a16 21 0 1 0 -32 0Z" fill="#1d2a33"/>
+<path d="M87 129a7 8 0 1 0 14 0a7 8 0 1 0 -14 0Z" fill="#ffffff"/>
+<path d="M148 138a16 21 0 1 0 32 0a16 21 0 1 0 -32 0Z" fill="#1d2a33"/>
+<path d="M153 129a7 8 0 1 0 14 0a7 8 0 1 0 -14 0Z" fill="#ffffff"/>
+<path d="M112 166H150Q150 190 131 190Q112 190 112 166Z" fill="#1d2a33"/>
+<g clip-path="url(#general-slime-c3)"><path d="M118 192a13 9 0 1 0 26 0a13 9 0 1 0 -26 0Z" fill="#ff706c" opacity="1"/></g>
+<path d="M59 160a11 7 0 1 0 22 0a11 7 0 1 0 -22 0Z" fill="#7cbc2b"/>
+<path d="M182 158a10 7 0 1 0 20 0a10 7 0 1 0 -20 0Z" fill="#57941f"/>
+<path d="M201 60a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z" fill="#a6de3c"/>
+<path d="M19 104a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z" fill="#a6de3c"/>
+</g></svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>sun-2</title>
+<defs><clipPath id="nature-sun-2-c1"><path d="M68 128a60 60 0 1 0 120 0a60 60 0 1 0 -120 0Z"/></clipPath></defs>
+<g id="nature-sun-2-outline"></g>
+<g id="nature-sun-2-art" transform="translate(125.5 122.0) scale(0.7750) translate(-128.0 -128.0) rotate(0 128 128)">
+<path d="M114.91 18.95Q116.00 8.00 125.12 8.00L130.88 8.00Q140.00 8.00 141.09 18.95L142.91 37.05Q144.00 48.00 133.00 48.00L123.00 48.00Q112.00 48.00 113.09 37.05Z" fill="#ffdc00" transform="translate(128 128) rotate(0) scale(1 1) translate(-128 -128)"/>
+<path d="M127 18h2q12 0 12 12v8q0 12 -12 12h-2q-12 0 -12 -12v-8q0 -12 12 -12Z" fill="#ffdc00" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"/>
+<path d="M114.91 18.95Q116.00 8.00 125.12 8.00L130.88 8.00Q140.00 8.00 141.09 18.95L142.91 37.05Q144.00 48.00 133.00 48.00L123.00 48.00Q112.00 48.00 113.09 37.05Z" fill="#ffbe1a" transform="translate(128 128) rotate(90) scale(1 1) translate(-128 -128)"/>
+<path d="M127 18h2q12 0 12 12v8q0 12 -12 12h-2q-12 0 -12 -12v-8q0 -12 12 -12Z" fill="#ffbe1a" transform="translate(128 128) rotate(135) scale(1 1) translate(-128 -128)"/>
+<path d="M114.91 18.95Q116.00 8.00 125.12 8.00L130.88 8.00Q140.00 8.00 141.09 18.95L142.91 37.05Q144.00 48.00 133.00 48.00L123.00 48.00Q112.00 48.00 113.09 37.05Z" fill="#ffbe1a" transform="translate(128 128) rotate(180) scale(1 1) translate(-128 -128)"/>
+<path d="M127 18h2q12 0 12 12v8q0 12 -12 12h-2q-12 0 -12 -12v-8q0 -12 12 -12Z" fill="#ffdc00" transform="translate(128 128) rotate(225) scale(1 1) translate(-128 -128)"/>
+<path d="M114.91 18.95Q116.00 8.00 125.12 8.00L130.88 8.00Q140.00 8.00 141.09 18.95L142.91 37.05Q144.00 48.00 133.00 48.00L123.00 48.00Q112.00 48.00 113.09 37.05Z" fill="#ffdc00" transform="translate(128 128) rotate(270) scale(1 1) translate(-128 -128)"/>
+<path d="M127 18h2q12 0 12 12v8q0 12 -12 12h-2q-12 0 -12 -12v-8q0 -12 12 -12Z" fill="#ffdc00" transform="translate(128 128) rotate(315) scale(1 1) translate(-128 -128)"/>
+<path d="M68 128a60 60 0 1 0 120 0a60 60 0 1 0 -120 0Z" fill="#ffdc00"/>
+<g clip-path="url(#nature-sun-2-c1)"><path fill-rule="evenodd" fill="#f59a00" transform="translate(-8 -14)" d="M-300 -300H600V600H-300Z M68 128a60 60 0 1 0 120 0a60 60 0 1 0 -120 0Z"/></g>
+<g><ellipse cx="104" cy="100" rx="17" ry="10" transform="rotate(-40 104 100)" fill="#ffffff" opacity="0.8"/></g>
+</g></svg>

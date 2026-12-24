@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>location-pin</title>
+<defs><clipPath id="ui-location-pin-c1"><path d="M128 10C178 10 210 46 210 90C210 140 164 164 138 208Q128 222 118 208C92 164 46 140 46 90C46 46 78 10 128 10Z"/></clipPath><clipPath id="ui-location-pin-c2"><path d="M128 10C178 10 210 46 210 90C210 140 164 164 138 208Q128 222 118 208C92 164 46 140 46 90C46 46 78 10 128 10Z"/></clipPath><clipPath id="ui-location-pin-c3"><path d="M93 90a35 35 0 1 0 70 0a35 35 0 1 0 -70 0Z"/></clipPath></defs>
+<g id="ui-location-pin-outline"></g>
+<g id="ui-location-pin-art" transform="translate(125.5 122.0) scale(0.8870) translate(-128.0 -125.0) rotate(0 128 128)">
+<path d="M50 212a78 28 0 1 0 156 0a78 28 0 1 0 -156 0Z" fill="#8ecff2"/>
+<path d="M50 208a78 26 0 1 0 156 0a78 26 0 1 0 -156 0Z" fill="#cdeeff"/>
+<path d="M88 210a40 13 0 1 0 80 0a40 13 0 1 0 -80 0Z" fill="#8ecff2"/>
+<path d="M128 10C178 10 210 46 210 90C210 140 164 164 138 208Q128 222 118 208C92 164 46 140 46 90C46 46 78 10 128 10Z" fill="#e82f48"/>
+<g clip-path="url(#ui-location-pin-c1)"><path fill-rule="evenodd" fill="#c2283f" transform="translate(-10 -8)" d="M-300 -300H600V600H-300Z M128 10C178 10 210 46 210 90C210 140 164 164 138 208Q128 222 118 208C92 164 46 140 46 90C46 46 78 10 128 10Z"/></g>
+<g clip-path="url(#ui-location-pin-c2)"><path fill-rule="evenodd" fill="#ff706c" transform="translate(8 7)" d="M-300 -300H600V600H-300Z M128 10C178 10 210 46 210 90C210 140 164 164 138 208Q128 222 118 208C92 164 46 140 46 90C46 46 78 10 128 10Z"/></g>
+<path d="M93 90a35 35 0 1 0 70 0a35 35 0 1 0 -70 0Z" fill="#ffffff"/>
+<g clip-path="url(#ui-location-pin-c3)"><path fill-rule="evenodd" fill="#cdeeff" transform="translate(5 7)" d="M-300 -300H600V600H-300Z M93 90a35 35 0 1 0 70 0a35 35 0 1 0 -70 0Z"/></g>
+</g></svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>spins-5</title>
+<defs><clipPath id="item-tiers-custom-spins-5-c1"><path d="M90.92 184.70Q93.32 179.20 99.32 179.20L156.68 179.20Q162.68 179.20 165.08 184.70L188.84 238.98Q191.24 244.48 185.24 244.48L70.76 244.48Q64.76 244.48 67.16 238.98Z"/></clipPath><clipPath id="item-tiers-custom-spins-5-c2"><path d="M42.32000000000001 118a85.67999999999999 85.67999999999999 0 1 0 171.35999999999999 0a85.67999999999999 85.67999999999999 0 1 0 -171.35999999999999 0Z"/></clipPath><clipPath id="item-tiers-custom-spins-5-c3"><path d="M107.39 2.29Q105.56 -2.36 110.56 -2.36L145.44 -2.36Q150.44 -2.36 148.61 2.29L129.83 50.11Q128.00 54.76 126.17 50.11Z"/></clipPath><g id="item-tiers-custom-spins-5-e"><g transform="translate(125.5 122.0) scale(0.8226) translate(-128.0 -121.0) rotate(0 128 128)" stroke="#1a1a1a"><path d="M90.92 184.70Q93.32 179.20 99.32 179.20L156.68 179.20Q162.68 179.20 165.08 184.70L188.84 238.98Q191.24 244.48 185.24 244.48L70.76 244.48Q64.76 244.48 67.16 238.98Z" fill="#1a1a1a" stroke-width="26.75"/><path d="M26 118a102 102 0 1 0 204 0a102 102 0 1 0 -204 0Z" fill="#1a1a1a" stroke-width="26.75" transform="translate(0.00 0.00)"/><path d="M26 118a102 102 0 1 0 204 0a102 102 0 1 0 -204 0Z" fill="#1a1a1a" stroke-width="26.75" transform="translate(0.00 1.75)"/><path d="M26 118a102 102 0 1 0 204 0a102 102 0 1 0 -204 0Z" fill="#1a1a1a" stroke-width="26.75" transform="translate(0.00 3.50)"/><path d="M26 118a102 102 0 1 0 204 0a102 102 0 1 0 -204 0Z" fill="#1a1a1a" stroke-width="26.75" transform="translate(0.00 5.25)"/><path d="M26 118a102 102 0 1 0 204 0a102 102 0 1 0 -204 0Z" fill="#1a1a1a" stroke-width="26.75" transform="translate(0.00 7.00)"/><path d="M107.39 2.29Q105.56 -2.36 110.56 -2.36L145.44 -2.36Q150.44 -2.36 148.61 2.29L129.83 50.11Q128.00 54.76 126.17 50.11Z" fill="#1a1a1a" stroke-width="26.75"/></g></g></defs>
+<g id="item-tiers-custom-spins-5-outline"><use xlink:href="#item-tiers-custom-spins-5-e" transform="translate(0 0)"/><use xlink:href="#item-tiers-custom-spins-5-e" transform="translate(0.3125 0.75)"/><use xlink:href="#item-tiers-custom-spins-5-e" transform="translate(0.625 1.5)"/><use xlink:href="#item-tiers-custom-spins-5-e" transform="translate(0.9375 2.25)"/><use xlink:href="#item-tiers-custom-spins-5-e" transform="translate(1.25 3)"/><use xlink:href="#item-tiers-custom-spins-5-e" transform="translate(1.5625 3.75)"/><use xlink:href="#item-tiers-custom-spins-5-e" transform="translate(1.875 4.5)"/><use xlink:href="#item-tiers-custom-spins-5-e" transform="translate(2.1875 5.25)"/><use xlink:href="#item-tiers-custom-spins-5-e" transform="translate(2.5 6)"/><use xlink:href="#item-tiers-custom-spins-5-e" transform="translate(2.8125 6.75)"/><use xlink:href="#item-tiers-custom-spins-5-e" transform="translate(3.125 7.5)"/><use xlink:href="#item-tiers-custom-spins-5-e" transform="translate(3.4375 8.25)"/><use xlink:href="#item-tiers-custom-spins-5-e" transform="translate(3.75 9)"/><use xlink:href="#item-tiers-custom-spins-5-e" transform="translate(4.0625 9.75)"/><use xlink:href="#item-tiers-custom-spins-5-e" transform="translate(4.375 10.5)"/><use xlink:href="#item-tiers-custom-spins-5-e" transform="translate(4.6875 11.25)"/><use xlink:href="#item-tiers-custom-spins-5-e" transform="translate(5 12)"/></g>
+<g id="item-tiers-custom-spins-5-art" transform="translate(125.5 122.0) scale(0.8226) translate(-128.0 -121.0) rotate(0 128 128)">
+<path d="M90.92 184.70Q93.32 179.20 99.32 179.20L156.68 179.20Q162.68 179.20 165.08 184.70L188.84 238.98Q191.24 244.48 185.24 244.48L70.76 244.48Q64.76 244.48 67.16 238.98Z" fill="#e82f48"/>
+<g clip-path="url(#item-tiers-custom-spins-5-c1)"><path fill-rule="evenodd" fill="#c2283f" transform="translate(-7 -9)" d="M-300 -300H600V600H-300Z M90.92 184.70Q93.32 179.20 99.32 179.20L156.68 179.20Q162.68 179.20 165.08 184.70L188.84 238.98Q191.24 244.48 185.24 244.48L70.76 244.48Q64.76 244.48 67.16 238.98Z"/></g>
+<path d="M26 118a102 102 0 1 0 204 0a102 102 0 1 0 -204 0Z" fill="#951f38" transform="translate(0.00 7.00)"/>
+<path d="M26 118a102 102 0 1 0 204 0a102 102 0 1 0 -204 0Z" fill="#951f38" transform="translate(0.00 5.25)"/>
+<path d="M26 118a102 102 0 1 0 204 0a102 102 0 1 0 -204 0Z" fill="#951f38" transform="translate(0.00 3.50)"/>
+<path d="M26 118a102 102 0 1 0 204 0a102 102 0 1 0 -204 0Z" fill="#951f38" transform="translate(0.00 1.75)"/>
+<path d="M26 118a102 102 0 1 0 204 0a102 102 0 1 0 -204 0Z" fill="#e82f48"/>
+<path d="M128 118L128.00 32.32A85.67999999999999 85.67999999999999 0 0 1 178.36 48.68Z" fill="#e82f48"/>
+<path d="M128 118L178.36 48.68A85.67999999999999 85.67999999999999 0 0 1 209.49 91.52Z" fill="#ff9500"/>
+<path d="M128 118L209.49 91.52A85.67999999999999 85.67999999999999 0 0 1 209.49 144.48Z" fill="#ffdc00"/>
+<path d="M128 118L209.49 144.48A85.67999999999999 85.67999999999999 0 0 1 178.36 187.32Z" fill="#a6de3c"/>
+<path d="M128 118L178.36 187.32A85.67999999999999 85.67999999999999 0 0 1 128.00 203.68Z" fill="#5fd564"/>
+<path d="M128 118L128.00 203.68A85.67999999999999 85.67999999999999 0 0 1 77.64 187.32Z" fill="#1fcdb8"/>
+<path d="M128 118L77.64 187.32A85.67999999999999 85.67999999999999 0 0 1 46.51 144.48Z" fill="#36b4ff"/>
+<path d="M128 118L46.51 144.48A85.67999999999999 85.67999999999999 0 0 1 46.51 91.52Z" fill="#5e66f5"/>
+<path d="M128 118L46.51 91.52A85.67999999999999 85.67999999999999 0 0 1 77.64 48.68Z" fill="#a50dff"/>
+<path d="M128 118L77.64 48.68A85.67999999999999 85.67999999999999 0 0 1 128.00 32.32Z" fill="#ee2a86"/>
+<g clip-path="url(#item-tiers-custom-spins-5-c2)"><path d="M187.976 36.60400000000001A89.964 89.964 0 0 1 68.024 186.54399999999998L128 255.088H299.36V32.32000000000001Z" fill="#1d2a33" opacity="0.13"/></g>
+<path d="M216.23 118.0a5.61 5.61 0 1 0 11.22 0a5.61 5.61 0 1 0 -11.22 0Z" fill="#ffec5c"/>
+<path d="M209.08685533085912 153.91101329314003a5.61 5.61 0 1 0 11.22 0a5.61 5.61 0 1 0 -11.22 0Z" fill="#ffffff"/>
+<path d="M188.74490034654562 184.3549003465456a5.61 5.61 0 1 0 11.22 0a5.61 5.61 0 1 0 -11.22 0Z" fill="#ffec5c"/>
+<path d="M158.30101329314002 204.69685533085914a5.61 5.61 0 1 0 11.22 0a5.61 5.61 0 1 0 -11.22 0Z" fill="#ffffff"/>
+<path d="M122.39 211.84a5.61 5.61 0 1 0 11.22 0a5.61 5.61 0 1 0 -11.22 0Z" fill="#ffec5c"/>
+<path d="M86.47898670685997 204.69685533085914a5.61 5.61 0 1 0 11.22 0a5.61 5.61 0 1 0 -11.22 0Z" fill="#ffffff"/>
+<path d="M56.03509965345438 184.35490034654563a5.61 5.61 0 1 0 11.22 0a5.61 5.61 0 1 0 -11.22 0Z" fill="#ffec5c"/>
+<path d="M35.69314466914085 153.91101329314003a5.61 5.61 0 1 0 11.22 0a5.61 5.61 0 1 0 -11.22 0Z" fill="#ffffff"/>
+<path d="M28.549999999999997 118.00000000000001a5.61 5.61 0 1 0 11.22 0a5.61 5.61 0 1 0 -11.22 0Z" fill="#ffec5c"/>
+<path d="M35.693144669140835 82.08898670685998a5.61 5.61 0 1 0 11.22 0a5.61 5.61 0 1 0 -11.22 0Z" fill="#ffffff"/>
+<path d="M56.03509965345437 51.64509965345438a5.61 5.61 0 1 0 11.22 0a5.61 5.61 0 1 0 -11.22 0Z" fill="#ffec5c"/>
+<path d="M86.47898670685991 31.303144669140863a5.61 5.61 0 1 0 11.22 0a5.61 5.61 0 1 0 -11.22 0Z" fill="#ffffff"/>
+<path d="M122.38999999999999 24.159999999999997a5.61 5.61 0 1 0 11.22 0a5.61 5.61 0 1 0 -11.22 0Z" fill="#ffec5c"/>
+<path d="M158.30101329314004 31.303144669140863a5.61 5.61 0 1 0 11.22 0a5.61 5.61 0 1 0 -11.22 0Z" fill="#ffffff"/>
+<path d="M188.7449003465456 51.645099653454366a5.61 5.61 0 1 0 11.22 0a5.61 5.61 0 1 0 -11.22 0Z" fill="#ffec5c"/>
+<path d="M209.08685533085912 82.08898670685991a5.61 5.61 0 1 0 11.22 0a5.61 5.61 0 1 0 -11.22 0Z" fill="#ffffff"/>
+<path d="M107.6 118a20.400000000000002 20.400000000000002 0 1 0 40.800000000000004 0a20.400000000000002 20.400000000000002 0 1 0 -40.800000000000004 0Z" fill="#ffffff"/>
+<path d="M117.8 118a10.200000000000001 10.200000000000001 0 1 0 20.400000000000002 0a10.200000000000001 10.200000000000001 0 1 0 -20.400000000000002 0Z" fill="#ffa31a"/>
+<path d="M107.39 2.29Q105.56 -2.36 110.56 -2.36L145.44 -2.36Q150.44 -2.36 148.61 2.29L129.83 50.11Q128.00 54.76 126.17 50.11Z" fill="#ffffff"/>
+<g clip-path="url(#item-tiers-custom-spins-5-c3)"><path fill-rule="evenodd" fill="#cdeeff" transform="translate(-4 -5)" d="M-300 -300H600V600H-300Z M107.39 2.29Q105.56 -2.36 110.56 -2.36L145.44 -2.36Q150.44 -2.36 148.61 2.29L129.83 50.11Q128.00 54.76 126.17 50.11Z"/></g>
+</g></svg>

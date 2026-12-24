@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>web</title>
+<defs><clipPath id="holiday-web-c1"><path d="M96 128a32 34 0 1 0 64 0a32 34 0 1 0 -64 0Z"/></clipPath></defs>
+<g id="holiday-web-outline"></g>
+<g id="holiday-web-art" transform="translate(125.5 122.0) scale(0.7323) translate(-120.0 -116.0) rotate(0 128 128)">
+<path d="M221.9 136.7Q183.8 159.0 177.5 202.7Q134.7 191.5 99.3 217.9Q77.0 179.8 33.3 173.5Q44.5 130.7 18.1 95.3Q56.2 73.0 62.5 29.3Q105.3 40.5 140.7 14.1Q163.0 52.2 206.7 58.5Q195.5 101.3 221.9 136.7Z" fill="#2b3c47"/>
+<path d="M120 116L241.5 140.6" fill="none" stroke="#c5d1d8" stroke-width="10" stroke-linecap="round"/>
+<path d="M120 116L188.5 219.4" fill="none" stroke="#c5d1d8" stroke-width="10" stroke-linecap="round"/>
+<path d="M120 116L95.4 237.5" fill="none" stroke="#c5d1d8" stroke-width="10" stroke-linecap="round"/>
+<path d="M120 116L16.6 184.5" fill="none" stroke="#c5d1d8" stroke-width="10" stroke-linecap="round"/>
+<path d="M120 116L-1.5 91.4" fill="none" stroke="#c5d1d8" stroke-width="10" stroke-linecap="round"/>
+<path d="M120 116L51.5 12.6" fill="none" stroke="#c5d1d8" stroke-width="10" stroke-linecap="round"/>
+<path d="M120 116L144.6 -5.5" fill="none" stroke="#c5d1d8" stroke-width="10" stroke-linecap="round"/>
+<path d="M120 116L223.4 47.5" fill="none" stroke="#c5d1d8" stroke-width="10" stroke-linecap="round"/>
+<path d="M221.9 136.7Q183.8 159.0 177.5 202.7Q134.7 191.5 99.3 217.9Q77.0 179.8 33.3 173.5Q44.5 130.7 18.1 95.3Q56.2 73.0 62.5 29.3Q105.3 40.5 140.7 14.1Q163.0 52.2 206.7 58.5Q195.5 101.3 221.9 136.7Z" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+<path d="M188.6 129.9Q163.0 144.9 158.7 174.3Q129.9 166.8 106.1 184.6Q91.1 159.0 61.7 154.7Q69.2 125.9 51.4 102.1Q77.0 87.1 81.3 57.7Q110.1 65.2 133.9 47.4Q148.9 73.0 178.3 77.3Q170.8 106.1 188.6 129.9Z" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+<path d="M155.3 123.2Q142.1 130.9 139.9 146.0Q125.1 142.1 112.8 151.3Q105.1 138.1 90.0 135.9Q93.9 121.1 84.7 108.8Q97.9 101.1 100.1 86.0Q114.9 89.9 127.2 80.7Q134.9 93.9 150.0 96.1Q146.1 110.9 155.3 123.2Z" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+<path d="M140 120Q168 92 186 116M142 130Q176 116 192 142M140 140Q172 140 182 168" fill="none" stroke="#7a00d4" stroke-width="11" stroke-linecap="round" transform="translate(184 188) rotate(-20) scale(0.8 0.8) translate(-128 -128) translate(128 128) rotate(0) scale(1 1) translate(-128 -128)"/>
+<path d="M140 120Q168 92 186 116M142 130Q176 116 192 142M140 140Q172 140 182 168" fill="none" stroke="#7a00d4" stroke-width="11" stroke-linecap="round" transform="translate(184 188) rotate(-20) scale(0.8 0.8) translate(-128 -128) translate(128 128) rotate(0) scale(-1 1) translate(-128 -128)"/>
+<path d="M96 128a32 34 0 1 0 64 0a32 34 0 1 0 -64 0Z" fill="#a50dff" transform="translate(184 188) rotate(-20) scale(0.8 0.8) translate(-128 -128)"/>
+<g clip-path="url(#holiday-web-c1)" transform="translate(184 188) rotate(-20) scale(0.8 0.8) translate(-128 -128)"><path fill-rule="evenodd" fill="#7a00d4" transform="translate(-5 -9)" d="M-300 -300H600V600H-300Z M96 128a32 34 0 1 0 64 0a32 34 0 1 0 -64 0Z"/></g>
+<path d="M108 124a9 11 0 1 0 18 0a9 11 0 1 0 -18 0Z" fill="#ffffff" transform="translate(184 188) rotate(-20) scale(0.8 0.8) translate(-128 -128)"/>
+<path d="M113 126a5 6.5 0 1 0 10 0a5 6.5 0 1 0 -10 0Z" fill="#1d2a33" transform="translate(184 188) rotate(-20) scale(0.8 0.8) translate(-128 -128)"/>
+<path d="M132 124a9 11 0 1 0 18 0a9 11 0 1 0 -18 0Z" fill="#ffffff" transform="translate(184 188) rotate(-20) scale(0.8 0.8) translate(-128 -128)"/>
+<path d="M137 126a5 6.5 0 1 0 10 0a5 6.5 0 1 0 -10 0Z" fill="#1d2a33" transform="translate(184 188) rotate(-20) scale(0.8 0.8) translate(-128 -128)"/>
+<path d="M120 146Q129 152 138 146" fill="none" stroke="#1d2a33" stroke-width="6" stroke-linecap="round" transform="translate(184 188) rotate(-20) scale(0.8 0.8) translate(-128 -128)"/>
+</g></svg>

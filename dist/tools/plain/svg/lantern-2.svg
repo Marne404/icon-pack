@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>lantern-2</title>
+<defs><clipPath id="tools-lantern-2-c1"><path d="M94 40H162C214 48 230 82 230 116C230 152 214 184 162 192H94C42 184 26 152 26 116C26 82 42 48 94 40Z"/></clipPath><clipPath id="tools-lantern-2-c2"><path d="M94 40H162C214 48 230 82 230 116C230 152 214 184 162 192H94C42 184 26 152 26 116C26 82 42 48 94 40Z"/></clipPath><clipPath id="tools-lantern-2-c3"><path d="M94 40H162C214 48 230 82 230 116C230 152 214 184 162 192H94C42 184 26 152 26 116C26 82 42 48 94 40Z"/></clipPath><clipPath id="tools-lantern-2-c4"><path d="M90 24h76q8 0 8 8v8q0 8 -8 8h-76q-8 0 -8 -8v-8q0 -8 8 -8Z"/></clipPath><clipPath id="tools-lantern-2-c5"><path d="M90 184h76q8 0 8 8v8q0 8 -8 8h-76q-8 0 -8 -8v-8q0 -8 8 -8Z"/></clipPath></defs>
+<g id="tools-lantern-2-outline"></g>
+<g id="tools-lantern-2-art" transform="translate(125.5 122.0) scale(0.8063) translate(-129.5 -124.5) rotate(6 128 128)">
+<path d="M128 4V30" fill="none" stroke="#ffa31a" stroke-width="13" stroke-linecap="round"/>
+<path d="M112 206V236" fill="none" stroke="#e82f48" stroke-width="14" stroke-linecap="round"/>
+<path d="M128 206V244" fill="none" stroke="#e82f48" stroke-width="14" stroke-linecap="round"/>
+<path d="M144 206V236" fill="none" stroke="#c2283f" stroke-width="14" stroke-linecap="round"/>
+<path d="M94 40H162C214 48 230 82 230 116C230 152 214 184 162 192H94C42 184 26 152 26 116C26 82 42 48 94 40Z" fill="#e82f48"/>
+<g clip-path="url(#tools-lantern-2-c1)"><path fill-rule="evenodd" fill="#c2283f" transform="translate(-10 -12)" d="M-300 -300H600V600H-300Z M94 40H162C214 48 230 82 230 116C230 152 214 184 162 192H94C42 184 26 152 26 116C26 82 42 48 94 40Z"/></g>
+<g clip-path="url(#tools-lantern-2-c2)"><path d="M94 40H162C184 60 190 90 190 116C190 146 184 172 162 192H94C72 172 66 146 66 116C66 90 72 60 94 40Z" fill="#ff706c" opacity="1"/></g>
+<g clip-path="url(#tools-lantern-2-c3)"><path d="M112 40H144C154 60 158 90 158 116C158 146 154 172 144 192H112C102 172 98 146 98 116C98 90 102 60 112 40Z" fill="#ffb06a" opacity="1"/></g>
+<path d="M125.17 88.83Q128.00 86.00 130.83 88.83L155.17 113.17Q158.00 116.00 155.17 118.83L130.83 143.17Q128.00 146.00 125.17 143.17L100.83 118.83Q98.00 116.00 100.83 113.17Z" fill="#ffdc00"/>
+<path d="M128.00,103.00 141.00,116.00 128.00,129.00 115.00,116.00Z" fill="#e82f48"/>
+<path d="M90 24h76q8 0 8 8v8q0 8 -8 8h-76q-8 0 -8 -8v-8q0 -8 8 -8Z" fill="#ffc421"/>
+<g clip-path="url(#tools-lantern-2-c4)"><path fill-rule="evenodd" fill="#ffa31a" transform="translate(-8 -12)" d="M-300 -300H600V600H-300Z M90 24h76q8 0 8 8v8q0 8 -8 8h-76q-8 0 -8 -8v-8q0 -8 8 -8Z"/></g>
+<path d="M90 184h76q8 0 8 8v8q0 8 -8 8h-76q-8 0 -8 -8v-8q0 -8 8 -8Z" fill="#ffc421"/>
+<g clip-path="url(#tools-lantern-2-c5)"><path fill-rule="evenodd" fill="#ffa31a" transform="translate(-8 -12)" d="M-300 -300H600V600H-300Z M90 184h76q8 0 8 8v8q0 8 -8 8h-76q-8 0 -8 -8v-8q0 -8 8 -8Z"/></g>
+</g></svg>

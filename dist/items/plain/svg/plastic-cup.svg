@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>plastic-cup</title>
+<defs><clipPath id="items-plastic-cup-c1"><path d="M46 44H210L186 226Q184 242 168 242H88Q72 242 70 226Z"/></clipPath><clipPath id="items-plastic-cup-c2"><path d="M46 44H210L186 226Q184 242 168 242H88Q72 242 70 226Z"/></clipPath><clipPath id="items-plastic-cup-c3"><path d="M46 44H210L186 226Q184 242 168 242H88Q72 242 70 226Z"/></clipPath><clipPath id="items-plastic-cup-c4"><path d="M46 44H210L186 226Q184 242 168 242H88Q72 242 70 226Z"/></clipPath><clipPath id="items-plastic-cup-c5"><path d="M46 44H210L186 226Q184 242 168 242H88Q72 242 70 226Z"/></clipPath><clipPath id="items-plastic-cup-c6"><path d="M34 42a94 28 0 1 0 188 0a94 28 0 1 0 -188 0Z"/></clipPath><clipPath id="items-plastic-cup-c7"><path d="M50 42a78 19 0 1 0 156 0a78 19 0 1 0 -156 0Z"/></clipPath></defs>
+<g id="items-plastic-cup-outline"></g>
+<g id="items-plastic-cup-art" transform="translate(125.5 122.0) scale(0.8755) translate(-136.0 -129.5) rotate(5 128 128)">
+<path d="M46 44H210L186 226Q184 242 168 242H88Q72 242 70 226Z" fill="#e82f48"/>
+<g clip-path="url(#items-plastic-cup-c1)"><path d="M160.00,30.00 230.00,30.00 200.00,250.00 146.00,250.00Z" fill="#c2283f" opacity="1"/></g>
+<g clip-path="url(#items-plastic-cup-c2)"><path d="M56.00,40.00 82.00,40.00 98.00,250.00 76.00,250.00Z" fill="#ff706c" opacity="1"/></g>
+<g clip-path="url(#items-plastic-cup-c3)"><path d="M40 118Q128 136 216 118" fill="none" stroke="#951f38" stroke-width="7" opacity="1" stroke-linecap="butt"/></g>
+<g clip-path="url(#items-plastic-cup-c4)"><path d="M40 142Q128 160 216 142" fill="none" stroke="#951f38" stroke-width="7" opacity="1" stroke-linecap="butt"/></g>
+<g clip-path="url(#items-plastic-cup-c5)"><path d="M60 216Q128 234 200 216V250H60Z" fill="#951f38" opacity="0.55"/></g>
+<path d="M34 42a94 28 0 1 0 188 0a94 28 0 1 0 -188 0Z" fill="#ffffff"/>
+<g clip-path="url(#items-plastic-cup-c6)"><path d="M170 0h60q0 0 0 0v90q0 0 0 0h-60q0 0 0 0v-90q0 0 0 0Z" fill="#cdeeff" opacity="1"/></g>
+<path d="M50 42a78 19 0 1 0 156 0a78 19 0 1 0 -156 0Z" fill="#951f38"/>
+<g clip-path="url(#items-plastic-cup-c7)"><path d="M54 56a74 18 0 1 0 148 0a74 18 0 1 0 -148 0Z" fill="#ffb84a" opacity="1"/></g>
+</g></svg>

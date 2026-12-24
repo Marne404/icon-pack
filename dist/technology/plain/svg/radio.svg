@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>radio</title>
+<defs><clipPath id="technology-radio-c1"><path d="M38 66h180q26 0 26 26v98q0 26 -26 26h-180q-26 0 -26 -26v-98q0 -26 26 -26Z"/></clipPath><clipPath id="technology-radio-c2"><path d="M38 66h180q26 0 26 26v98q0 26 -26 26h-180q-26 0 -26 -26v-98q0 -26 26 -26Z"/></clipPath></defs>
+<g id="technology-radio-outline"></g>
+<g id="technology-radio-art" transform="translate(125.5 122.0) scale(0.8035) translate(-128.0 -114.5) rotate(0 128 128)">
+<path d="M190 74L226 10" fill="none" stroke="#9fb0ba" stroke-width="13" stroke-linecap="round"/>
+<path d="M216 10a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z" fill="#e82f48"/>
+<path d="M51 206h16q7 0 7 7v10q0 7 -7 7h-16q-7 0 -7 -7v-10q0 -7 7 -7Z" fill="#662e27"/>
+<path d="M191 206h16q7 0 7 7v10q0 7 -7 7h-16q-7 0 -7 -7v-10q0 -7 7 -7Z" fill="#662e27"/>
+<path d="M38 66h180q26 0 26 26v98q0 26 -26 26h-180q-26 0 -26 -26v-98q0 -26 26 -26Z" fill="#e0935a"/>
+<g clip-path="url(#technology-radio-c1)"><path fill-rule="evenodd" fill="#c47243" transform="translate(-6 -14)" d="M-300 -300H600V600H-300Z M38 66h180q26 0 26 26v98q0 26 -26 26h-180q-26 0 -26 -26v-98q0 -26 26 -26Z"/></g>
+<g clip-path="url(#technology-radio-c2)"><path d="M12 60h232q0 0 0 0v18q0 0 0 0h-232q0 0 0 0v-18q0 0 0 0Z" fill="#f2b680" opacity="1"/></g>
+<path d="M44 86h72q16 0 16 16v74q0 16 -16 16h-72q-16 0 -16 -16v-74q0 -16 16 -16Z" fill="#ffe1b8"/>
+<path d="M44 103H116" fill="none" stroke="#a05232" stroke-width="8" stroke-linecap="round"/>
+<path d="M44 121H116" fill="none" stroke="#a05232" stroke-width="8" stroke-linecap="round"/>
+<path d="M44 139H116" fill="none" stroke="#a05232" stroke-width="8" stroke-linecap="round"/>
+<path d="M44 157H116" fill="none" stroke="#a05232" stroke-width="8" stroke-linecap="round"/>
+<path d="M44 175H116" fill="none" stroke="#a05232" stroke-width="8" stroke-linecap="round"/>
+<path d="M154 86h64q10 0 10 10v28q0 10 -10 10h-64q-10 0 -10 -10v-28q0 -10 10 -10Z" fill="#fff3da"/>
+<path d="M150 122h72q6 0 6 6v0q0 6 -6 6h-72q-6 0 -6 -6v0q0 -6 6 -6Z" fill="#f5c490"/>
+<path d="M156 106V114M171 100V114M186 106V114M201 100V114M216 106V114" fill="none" stroke="#854031" stroke-width="5" stroke-linecap="round"/>
+<path d="M192 90h0q4 0 4 4v34q0 4 -4 4h0q-4 0 -4 -4v-34q0 -4 4 -4Z" fill="#e82f48"/>
+<path d="M147 168a18 18 0 1 0 36 0a18 18 0 1 0 -36 0Z" fill="#662e27"/>
+<path d="M148 164a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z" fill="#ffc421"/>
+<path d="M165 149h1q3 0 3 3v10q0 3 -3 3h-1q-3 0 -3 -3v-10q0 -3 3 -3Z" fill="#ee7a0c"/>
+<path d="M189 168a18 18 0 1 0 36 0a18 18 0 1 0 -36 0Z" fill="#662e27"/>
+<path d="M190 164a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z" fill="#ffc421"/>
+<path d="M207 149h1q3 0 3 3v10q0 3 -3 3h-1q-3 0 -3 -3v-10q0 -3 3 -3Z" fill="#ee7a0c"/>
+</g></svg>

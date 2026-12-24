@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>potions-8</title>
+<defs><clipPath id="item-tiers-custom-potions-8-c1"><path d="M44 78C12 116 16 186 56 212C90 232 166 232 200 212C240 186 244 116 212 78Z"/></clipPath><clipPath id="item-tiers-custom-potions-8-c2"><path d="M44 78C12 116 16 186 56 212C90 232 166 232 200 212C240 186 244 116 212 78Z"/></clipPath><clipPath id="item-tiers-custom-potions-8-c3"><path d="M46 78a82 25 0 1 0 164 0a82 25 0 1 0 -164 0Z"/></clipPath><clipPath id="item-tiers-custom-potions-8-c4"><path d="M82 34a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z"/></clipPath><clipPath id="item-tiers-custom-potions-8-c5"><path d="M135 20a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z"/></clipPath><clipPath id="item-tiers-custom-potions-8-c6"><path d="M151 48a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z"/></clipPath></defs>
+<g id="item-tiers-custom-potions-8-outline"></g>
+<g id="item-tiers-custom-potions-8-art" transform="translate(125.5 122.0) scale(0.8369) translate(-128.0 -125.5) rotate(0 128 128)">
+<path d="M62.78 201.95Q62.00 196.00 68.00 196.00L84.00 196.00Q90.00 196.00 89.22 201.95L84.78 236.05Q84.00 242.00 78.00 242.00L74.00 242.00Q68.00 242.00 67.22 236.05Z" fill="#5600a0"/>
+<path d="M166.78 201.95Q166.00 196.00 172.00 196.00L188.00 196.00Q194.00 196.00 193.22 201.95L188.78 236.05Q188.00 242.00 182.00 242.00L178.00 242.00Q172.00 242.00 171.22 236.05Z" fill="#5600a0"/>
+<path d="M44 78C12 116 16 186 56 212C90 232 166 232 200 212C240 186 244 116 212 78Z" fill="#7a00d4"/>
+<g clip-path="url(#item-tiers-custom-potions-8-c1)"><path fill-rule="evenodd" fill="#5600a0" transform="translate(-14 -14)" d="M-300 -300H600V600H-300Z M44 78C12 116 16 186 56 212C90 232 166 232 200 212C240 186 244 116 212 78Z"/></g>
+<g clip-path="url(#item-tiers-custom-potions-8-c2)"><path d="M56 90C34 130 36 164 56 192C24 172 18 116 38 80Z" fill="#a50dff" opacity="1"/></g>
+<path d="M28 76a100 36 0 1 0 200 0a100 36 0 1 0 -200 0Z" fill="#a50dff"/>
+<path d="M46 78a82 25 0 1 0 164 0a82 25 0 1 0 -164 0Z" fill="#c2283f"/>
+<g clip-path="url(#item-tiers-custom-potions-8-c3)"><path d="M46 85.0a82 25 0 1 0 164 0a82 25 0 1 0 -164 0Z" fill="#e82f48" opacity="1"/></g>
+<path d="M82.89999999999999 80.5a8.200000000000001 5.0840000000000005 0 1 0 16.400000000000002 0a8.200000000000001 5.0840000000000005 0 1 0 -16.400000000000002 0Z" fill="#ff706c"/>
+<path d="M133.74 75.5a10.66 6.6092 0 1 0 21.32 0a10.66 6.6092 0 1 0 -21.32 0Z" fill="#ff706c"/>
+<path d="M162.44 86.75a6.5600000000000005 4.067200000000001 0 1 0 13.120000000000001 0a6.5600000000000005 4.067200000000001 0 1 0 -13.120000000000001 0Z" fill="#ff706c"/>
+<path d="M114.06 90.5a5.74 3.5588 0 1 0 11.48 0a5.74 3.5588 0 1 0 -11.48 0Z" fill="#ff706c"/>
+<path d="M66 84V118Q74 132 82 118V84Z" fill="#e82f48"/>
+<path d="M166 88V136Q176 150 186 136V84Z" fill="#e82f48"/>
+<path d="M82 34a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z" fill="#e82f48"/>
+<g clip-path="url(#item-tiers-custom-potions-8-c4)"><path fill-rule="evenodd" fill="#c2283f" transform="translate(-4 -5)" d="M-300 -300H600V600H-300Z M82 34a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z"/></g>
+<path d="M135 20a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z" fill="#e82f48"/>
+<g clip-path="url(#item-tiers-custom-potions-8-c5)"><path fill-rule="evenodd" fill="#c2283f" transform="translate(-4 -5)" d="M-300 -300H600V600H-300Z M135 20a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z"/></g>
+<path d="M151 48a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z" fill="#e82f48"/>
+<g clip-path="url(#item-tiers-custom-potions-8-c6)"><path fill-rule="evenodd" fill="#c2283f" transform="translate(-4 -5)" d="M-300 -300H600V600H-300Z M151 48a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z"/></g>
+<path d="M87 28a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z" fill="#ffffff"/>
+<path d="M120.0 144.4C125.4 131.2 150.0 132.4 148.8 153.4C148.2 169.0 130.2 180.4 122.4 186.4Q120.0 188.2 117.6 186.4C109.8 180.4 91.8 169.0 91.2 153.4C90.0 132.4 114.6 131.2 120.0 144.4Z" fill="#d873ff"/>
+</g></svg>

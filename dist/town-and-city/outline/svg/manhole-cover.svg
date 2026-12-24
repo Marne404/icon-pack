@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>manhole-cover</title>
+<defs><g id="town-and-city-manhole-cover-e"><g transform="translate(125.5 122.0) scale(0.7750) translate(-128.0 -128.0) rotate(0 128 128)" stroke="#1a1a1a"><path d="M8 128a120 120 0 1 0 240 0a120 120 0 1 0 -240 0Z" fill="#1a1a1a" stroke-width="28.39"/></g></g></defs>
+<g id="town-and-city-manhole-cover-outline"><use xlink:href="#town-and-city-manhole-cover-e" transform="translate(0 0)"/><use xlink:href="#town-and-city-manhole-cover-e" transform="translate(0.3125 0.75)"/><use xlink:href="#town-and-city-manhole-cover-e" transform="translate(0.625 1.5)"/><use xlink:href="#town-and-city-manhole-cover-e" transform="translate(0.9375 2.25)"/><use xlink:href="#town-and-city-manhole-cover-e" transform="translate(1.25 3)"/><use xlink:href="#town-and-city-manhole-cover-e" transform="translate(1.5625 3.75)"/><use xlink:href="#town-and-city-manhole-cover-e" transform="translate(1.875 4.5)"/><use xlink:href="#town-and-city-manhole-cover-e" transform="translate(2.1875 5.25)"/><use xlink:href="#town-and-city-manhole-cover-e" transform="translate(2.5 6)"/><use xlink:href="#town-and-city-manhole-cover-e" transform="translate(2.8125 6.75)"/><use xlink:href="#town-and-city-manhole-cover-e" transform="translate(3.125 7.5)"/><use xlink:href="#town-and-city-manhole-cover-e" transform="translate(3.4375 8.25)"/><use xlink:href="#town-and-city-manhole-cover-e" transform="translate(3.75 9)"/><use xlink:href="#town-and-city-manhole-cover-e" transform="translate(4.0625 9.75)"/><use xlink:href="#town-and-city-manhole-cover-e" transform="translate(4.375 10.5)"/><use xlink:href="#town-and-city-manhole-cover-e" transform="translate(4.6875 11.25)"/><use xlink:href="#town-and-city-manhole-cover-e" transform="translate(5 12)"/></g>
+<g id="town-and-city-manhole-cover-art" transform="translate(125.5 122.0) scale(0.7750) translate(-128.0 -128.0) rotate(0 128 128)">
+<path d="M8 128a120 120 0 1 0 240 0a120 120 0 1 0 -240 0Z" fill="#5a7686"/>
+<path d="M33.3 197.4L33.0 197.2L32.6 197.2L32.1 197.2L31.8 197.4L31.4 197.9L31.3 198.3L31.3 198.7L31.4 199.1L34.9 203.8L40.3 209.9L46.1 215.7L52.2 221.1L58.8 226.1L65.6 230.5L72.8 234.5L80.2 238.1L87.9 241.1L95.7 243.6L103.5 245.5L111.7 246.9L119.8 247.7L122.1 247.8L128.0 248.0L136.1 247.7L144.4 246.9L152.4 245.5L160.3 243.6L168.2 241.1L175.8 238.1L183.2 234.6L190.3 230.6L197.2 226.0L203.8 221.1L209.9 215.7L215.7 209.9L221.1 203.7L226.1 197.2L230.6 190.3L234.5 183.2L238.1 175.8L241.1 168.2L243.5 160.4L245.5 152.4L246.9 144.4L247.4 139.5L247.7 136.1L248.0 128.0L247.7 119.8L246.9 111.7L246.4 109.0L245.5 103.5L243.6 95.7L241.1 87.8L237.9 79.9L237.7 79.6L237.4 79.3L237.0 79.2L236.6 79.2L236.2 79.3L235.9 79.5L235.6 79.9L235.5 80.5L236.1 82.6L238.0 90.6L239.4 98.7L240.2 106.8L240.5 115.0L240.2 123.2L239.4 131.3L238.0 139.4L236.1 147.3L233.6 155.2L230.6 162.8L227.1 170.2L223.0 177.4L218.5 184.2L213.6 190.7L208.2 196.9L202.4 202.7L196.3 208.1L189.7 213.0L182.9 217.5L175.7 221.6L168.3 225.1L160.7 228.1L152.9 230.5L145.0 232.5L136.8 233.9L128.7 234.7L120.5 235.0L112.4 234.7L104.2 233.9L96.1 232.5L88.1 230.5L80.3 228.1L72.7 225.1L65.3 221.6L58.2 217.5L51.3 213.0L44.8 208.1L38.6 202.7Z" fill="#4b6473"/>
+<path d="M30 128a98 98 0 1 0 196 0a98 98 0 1 0 -196 0Z" fill="#1d2a33"/>
+<path d="M37 128a91 91 0 1 0 182 0a91 91 0 1 0 -182 0Z" fill="#86a0ae"/>
+<path d="M59 113h0q8 0 8 8v14q0 8 -8 8h0q-8 0 -8 -8v-14q0 -8 8 -8Z" fill="#1d2a33"/>
+<path d="M78 74h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M78 97h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M78 120h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M78 143h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M78 166h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M101 74h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M101 97h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M101 120h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M101 143h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M101 166h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M124 51h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M124 74h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M124 97h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M124 120h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M124 143h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M124 166h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M124 189h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M147 74h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M147 97h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M147 120h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M147 143h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M147 166h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M170 74h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M170 97h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M170 120h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M170 143h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M170 166h8q4 0 4 4v8q0 4 -4 4h-8q-4 0 -4 -4v-8q0 -4 4 -4Z" fill="#455d6b"/>
+<path d="M197 113h0q8 0 8 8v14q0 8 -8 8h0q-8 0 -8 -8v-14q0 -8 8 -8Z" fill="#1d2a33"/>
+</g></svg>

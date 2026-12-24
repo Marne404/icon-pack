@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>medpack</title>
+<defs><clipPath id="items-medpack-c1"><path d="M42 54h172q24 0 24 24v128q0 24 -24 24h-172q-24 0 -24 -24v-128q0 -24 24 -24Z"/></clipPath><clipPath id="items-medpack-c2"><path d="M42 54h172q24 0 24 24v128q0 24 -24 24h-172q-24 0 -24 -24v-128q0 -24 24 -24Z"/></clipPath><clipPath id="items-medpack-c3"><path d="M42 54h172q24 0 24 24v128q0 24 -24 24h-172q-24 0 -24 -24v-128q0 -24 24 -24Z"/></clipPath><clipPath id="items-medpack-c4"><path d="M42 54h172q24 0 24 24v128q0 24 -24 24h-172q-24 0 -24 -24v-128q0 -24 24 -24Z"/></clipPath></defs>
+<g id="items-medpack-outline"></g>
+<g id="items-medpack-art" transform="translate(125.5 122.0) scale(0.8342) translate(-128.0 -129.0) rotate(0 128 128)">
+<path d="M92 62V40Q92 26 106 26H150Q164 26 164 40V62" fill="none" stroke="#9fb0ba" stroke-width="20" stroke-linecap="round"/>
+<path d="M92 62V40Q92 24 106 24H150Q164 24 164 40V62" fill="none" stroke="#e8f0f4" stroke-width="9" stroke-linecap="round"/>
+<path d="M42 54h172q24 0 24 24v128q0 24 -24 24h-172q-24 0 -24 -24v-128q0 -24 24 -24Z" fill="#951f38" transform="translate(0.00 12.00)"/>
+<path d="M42 54h172q24 0 24 24v128q0 24 -24 24h-172q-24 0 -24 -24v-128q0 -24 24 -24Z" fill="#951f38" transform="translate(0.00 10.50)"/>
+<path d="M42 54h172q24 0 24 24v128q0 24 -24 24h-172q-24 0 -24 -24v-128q0 -24 24 -24Z" fill="#951f38" transform="translate(0.00 9.00)"/>
+<path d="M42 54h172q24 0 24 24v128q0 24 -24 24h-172q-24 0 -24 -24v-128q0 -24 24 -24Z" fill="#951f38" transform="translate(0.00 7.50)"/>
+<path d="M42 54h172q24 0 24 24v128q0 24 -24 24h-172q-24 0 -24 -24v-128q0 -24 24 -24Z" fill="#951f38" transform="translate(0.00 6.00)"/>
+<path d="M42 54h172q24 0 24 24v128q0 24 -24 24h-172q-24 0 -24 -24v-128q0 -24 24 -24Z" fill="#951f38" transform="translate(0.00 4.50)"/>
+<path d="M42 54h172q24 0 24 24v128q0 24 -24 24h-172q-24 0 -24 -24v-128q0 -24 24 -24Z" fill="#951f38" transform="translate(0.00 3.00)"/>
+<path d="M42 54h172q24 0 24 24v128q0 24 -24 24h-172q-24 0 -24 -24v-128q0 -24 24 -24Z" fill="#951f38" transform="translate(0.00 1.50)"/>
+<path d="M42 54h172q24 0 24 24v128q0 24 -24 24h-172q-24 0 -24 -24v-128q0 -24 24 -24Z" fill="#e82f48"/>
+<g clip-path="url(#items-medpack-c1)"><path d="M10 190h240q0 0 0 0v50q0 0 0 0h-240q0 0 0 0v-50q0 0 0 0Z" fill="#c2283f" opacity="1"/></g>
+<g clip-path="url(#items-medpack-c2)"><path d="M10 50h240q0 0 0 0v20q0 0 0 0h-240q0 0 0 0v-20q0 0 0 0Z" fill="#ff706c" opacity="1"/></g>
+<g clip-path="url(#items-medpack-c3)"><path d="M40 40h20q0 0 0 0v220q0 0 0 0h-20q0 0 0 0v-220q0 0 0 0Z" fill="#c2283f" opacity="1"/></g>
+<g clip-path="url(#items-medpack-c4)"><path d="M196 40h20q0 0 0 0v220q0 0 0 0h-20q0 0 0 0v-220q0 0 0 0Z" fill="#c2283f" opacity="1"/></g>
+<path d="M66 142a62 62 0 1 0 124 0a62 62 0 1 0 -124 0Z" fill="#ffffff"/>
+<path d="M112.00 104.00Q112.00 98.00 118.00 98.00L138.00 98.00Q144.00 98.00 144.00 104.00L144.00 120.00Q144.00 126.00 150.00 126.00L166.00 126.00Q172.00 126.00 172.00 132.00L172.00 152.00Q172.00 158.00 166.00 158.00L150.00 158.00Q144.00 158.00 144.00 164.00L144.00 180.00Q144.00 186.00 138.00 186.00L118.00 186.00Q112.00 186.00 112.00 180.00L112.00 164.00Q112.00 158.00 106.00 158.00L90.00 158.00Q84.00 158.00 84.00 152.00L84.00 132.00Q84.00 126.00 90.00 126.00L106.00 126.00Q112.00 126.00 112.00 120.00Z" fill="#38b44a"/>
+</g></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>ant</title>
+<defs><clipPath id="nature-ant-c1"><path d="M88 194a40 50 0 1 0 80 0a40 50 0 1 0 -80 0Z"/></clipPath><clipPath id="nature-ant-c2"><path d="M88 194a40 50 0 1 0 80 0a40 50 0 1 0 -80 0Z"/></clipPath><clipPath id="nature-ant-c3"><path d="M88 194a40 50 0 1 0 80 0a40 50 0 1 0 -80 0Z"/></clipPath><clipPath id="nature-ant-c4"><path d="M103 128a25 28 0 1 0 50 0a25 28 0 1 0 -50 0Z"/></clipPath><clipPath id="nature-ant-c5"><path d="M88 74a40 34 0 1 0 80 0a40 34 0 1 0 -80 0Z"/></clipPath></defs>
+<g id="nature-ant-outline"></g>
+<g id="nature-ant-art" transform="translate(125.5 122.0) scale(0.8069) translate(-132.0 -119.0) rotate(32 128 128)">
+<path d="M114 116L72 98L58 60" fill="none" stroke="#93392b" stroke-width="13" stroke-linecap="round" transform="translate(128 128) rotate(0) scale(1 1) translate(-128 -128)"/>
+<path d="M112 130L62 134L36 164" fill="none" stroke="#93392b" stroke-width="13" stroke-linecap="round" transform="translate(128 128) rotate(0) scale(1 1) translate(-128 -128)"/>
+<path d="M114 142L76 170L70 218" fill="none" stroke="#93392b" stroke-width="13" stroke-linecap="round" transform="translate(128 128) rotate(0) scale(1 1) translate(-128 -128)"/>
+<path d="M112 50Q106 16 76 12" fill="none" stroke="#93392b" stroke-width="12" stroke-linecap="round" transform="translate(128 128) rotate(0) scale(1 1) translate(-128 -128)"/>
+<path d="M112 44L118 28" fill="none" stroke="#93392b" stroke-width="13" stroke-linecap="round" transform="translate(128 128) rotate(0) scale(1 1) translate(-128 -128)"/>
+<path d="M114 116L72 98L58 60" fill="none" stroke="#93392b" stroke-width="13" stroke-linecap="round" transform="translate(128 128) rotate(0) scale(-1 1) translate(-128 -128)"/>
+<path d="M112 130L62 134L36 164" fill="none" stroke="#93392b" stroke-width="13" stroke-linecap="round" transform="translate(128 128) rotate(0) scale(-1 1) translate(-128 -128)"/>
+<path d="M114 142L76 170L70 218" fill="none" stroke="#93392b" stroke-width="13" stroke-linecap="round" transform="translate(128 128) rotate(0) scale(-1 1) translate(-128 -128)"/>
+<path d="M112 50Q106 16 76 12" fill="none" stroke="#93392b" stroke-width="12" stroke-linecap="round" transform="translate(128 128) rotate(0) scale(-1 1) translate(-128 -128)"/>
+<path d="M112 44L118 28" fill="none" stroke="#93392b" stroke-width="13" stroke-linecap="round" transform="translate(128 128) rotate(0) scale(-1 1) translate(-128 -128)"/>
+<path d="M88 194a40 50 0 1 0 80 0a40 50 0 1 0 -80 0Z" fill="#cf7548"/>
+<g clip-path="url(#nature-ant-c1)"><path fill-rule="evenodd" fill="#b4573a" transform="translate(-5 -10)" d="M-300 -300H600V600H-300Z M88 194a40 50 0 1 0 80 0a40 50 0 1 0 -80 0Z"/></g>
+<g clip-path="url(#nature-ant-c2)"><path d="M84 184Q128 202 172 184" fill="none" stroke="#b4573a" stroke-width="8" opacity="1" stroke-linecap="butt"/></g>
+<g clip-path="url(#nature-ant-c3)"><path d="M84 208Q128 226 172 208" fill="none" stroke="#b4573a" stroke-width="8" opacity="1" stroke-linecap="butt"/></g>
+<path d="M103 128a25 28 0 1 0 50 0a25 28 0 1 0 -50 0Z" fill="#cf7548"/>
+<g clip-path="url(#nature-ant-c4)"><path fill-rule="evenodd" fill="#b4573a" transform="translate(-4 -8)" d="M-300 -300H600V600H-300Z M103 128a25 28 0 1 0 50 0a25 28 0 1 0 -50 0Z"/></g>
+<path d="M88 74a40 34 0 1 0 80 0a40 34 0 1 0 -80 0Z" fill="#cf7548"/>
+<g clip-path="url(#nature-ant-c5)"><path fill-rule="evenodd" fill="#b4573a" transform="translate(-4 -9)" d="M-300 -300H600V600H-300Z M88 74a40 34 0 1 0 80 0a40 34 0 1 0 -80 0Z"/></g>
+<path d="M96 68a13 14.95 0 1 0 26 0a13 14.95 0 1 0 -26 0Z" fill="#ffffff"/>
+<path d="M100.94 69a8.06 9.62 0 1 0 16.12 0a8.06 9.62 0 1 0 -16.12 0Z" fill="#1d2a33"/>
+<path d="M103.88 65a3.12 3.12 0 1 0 6.24 0a3.12 3.12 0 1 0 -6.24 0Z" fill="#ffffff"/>
+<path d="M134 68a13 14.95 0 1 0 26 0a13 14.95 0 1 0 -26 0Z" fill="#ffffff"/>
+<path d="M138.94 69a8.06 9.62 0 1 0 16.12 0a8.06 9.62 0 1 0 -16.12 0Z" fill="#1d2a33"/>
+<path d="M141.88 65a3.12 3.12 0 1 0 6.24 0a3.12 3.12 0 1 0 -6.24 0Z" fill="#ffffff"/>
+<g><ellipse cx="110" cy="174" rx="9" ry="14" transform="rotate(20 110 174)" fill="#ffffff" opacity="0.5"/></g>
+</g></svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>iron-ingot</title>
+<defs><g id="materials-iron-ingot-e"><g transform="translate(125.5 122.0) scale(1.0355) translate(-119.5 -119.5) rotate(0 128 128)" stroke="#1a1a1a"><path d="M110.7 61.0L43.1 100.0L20.6 138.0L70.8 167.0L160.9 115.0L138.4 77.0Z" fill="#1a1a1a" stroke-width="21.25"/><path d="M167.8 94.0L100.3 133.0L77.8 171.0L128.0 200.0L218.1 148.0L195.5 110.0Z" fill="#1a1a1a" stroke-width="21.25"/><path d="M139.3 39.5L71.7 78.5L49.2 116.5L99.4 145.5L189.5 93.5L167.0 55.5Z" fill="#1a1a1a" stroke-width="21.25"/></g></g></defs>
+<g id="materials-iron-ingot-outline"><use xlink:href="#materials-iron-ingot-e" transform="translate(0 0)"/><use xlink:href="#materials-iron-ingot-e" transform="translate(0.3125 0.75)"/><use xlink:href="#materials-iron-ingot-e" transform="translate(0.625 1.5)"/><use xlink:href="#materials-iron-ingot-e" transform="translate(0.9375 2.25)"/><use xlink:href="#materials-iron-ingot-e" transform="translate(1.25 3)"/><use xlink:href="#materials-iron-ingot-e" transform="translate(1.5625 3.75)"/><use xlink:href="#materials-iron-ingot-e" transform="translate(1.875 4.5)"/><use xlink:href="#materials-iron-ingot-e" transform="translate(2.1875 5.25)"/><use xlink:href="#materials-iron-ingot-e" transform="translate(2.5 6)"/><use xlink:href="#materials-iron-ingot-e" transform="translate(2.8125 6.75)"/><use xlink:href="#materials-iron-ingot-e" transform="translate(3.125 7.5)"/><use xlink:href="#materials-iron-ingot-e" transform="translate(3.4375 8.25)"/><use xlink:href="#materials-iron-ingot-e" transform="translate(3.75 9)"/><use xlink:href="#materials-iron-ingot-e" transform="translate(4.0625 9.75)"/><use xlink:href="#materials-iron-ingot-e" transform="translate(4.375 10.5)"/><use xlink:href="#materials-iron-ingot-e" transform="translate(4.6875 11.25)"/><use xlink:href="#materials-iron-ingot-e" transform="translate(5 12)"/></g>
+<g id="materials-iron-ingot-art" transform="translate(125.5 122.0) scale(1.0355) translate(-119.5 -119.5) rotate(0 128 128)">
+<path d="M110.7 61.0L43.1 100.0L20.6 138.0L70.8 167.0L160.9 115.0L138.4 77.0Z" fill="#c5d1d8"/>
+<path d="M70.84,167.00 160.91,115.00 138.39,77.00 70.84,116.00Z" fill="#93a5af"/>
+<path d="M70.84,167.00 20.62,138.00 43.13,100.00 70.84,116.00Z" fill="#c5d1d8"/>
+<path d="M70.84,116.00 138.39,77.00 110.68,61.00 43.13,100.00Z" fill="#e8f0f4"/>
+<path d="M68.25 103.50Q70.84 105.00 73.44 103.50L116.74 78.50Q119.34 77.00 116.74 75.50L113.28 73.50Q110.68 72.00 108.08 73.50L64.78 98.50Q62.18 100.00 64.78 101.50Z" fill="#c5d1d8"/>
+<path d="M160.9 115.0L150.9 98.0L97.8 128.7L96.8 129.4L96.0 130.5L76.2 163.9Z" fill="#86a0ae"/>
+<path d="M167.8 94.0L100.3 133.0L77.8 171.0L128.0 200.0L218.1 148.0L195.5 110.0Z" fill="#c5d1d8"/>
+<path d="M128.00,200.00 218.06,148.00 195.55,110.00 128.00,149.00Z" fill="#93a5af"/>
+<path d="M128.00,200.00 77.77,171.00 100.29,133.00 128.00,149.00Z" fill="#c5d1d8"/>
+<path d="M128.00,149.00 195.55,110.00 167.84,94.00 100.29,133.00Z" fill="#e8f0f4"/>
+<path d="M125.40 136.50Q128.00 138.00 130.60 136.50L173.90 111.50Q176.50 110.00 173.90 108.50L170.43 106.50Q167.84 105.00 165.24 106.50L121.94 131.50Q119.34 133.00 121.94 134.50Z" fill="#c5d1d8"/>
+<path d="M167.8 94.0L153.4 102.3L138.4 77.0L110.7 61.0L58.4 91.2L44.6 114.5L44.2 116.5L44.4 117.8L44.9 119.0L45.7 120.0L46.7 120.8L96.9 149.8L98.7 150.5L100.1 150.5L101.3 150.1L101.9 149.8L183.2 102.9Z" fill="#86a0ae"/>
+<path d="M139.3 39.5L71.7 78.5L49.2 116.5L99.4 145.5L189.5 93.5L167.0 55.5Z" fill="#c5d1d8"/>
+<path d="M99.42,145.50 189.49,93.50 166.97,55.50 99.42,94.50Z" fill="#93a5af"/>
+<path d="M99.42,145.50 49.19,116.50 71.71,78.50 99.42,94.50Z" fill="#c5d1d8"/>
+<path d="M99.42,94.50 166.97,55.50 139.26,39.50 71.71,78.50Z" fill="#e8f0f4"/>
+<path d="M96.82 82.00Q99.42 83.50 102.02 82.00L145.32 57.00Q147.92 55.50 145.32 54.00L141.86 52.00Q139.26 50.50 136.66 52.00L93.36 77.00Q90.76 78.50 93.36 80.00Z" fill="#c5d1d8"/>
+</g></svg>

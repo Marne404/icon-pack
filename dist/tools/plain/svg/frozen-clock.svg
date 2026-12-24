@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>frozen-clock</title>
+<defs><clipPath id="tools-frozen-clock-c1"><path d="M36.58 72.89Q38.00 64.00 45.10 58.47L84.90 27.53Q92.00 22.00 100.99 22.38L177.01 25.62Q186.00 26.00 191.59 33.05L226.41 76.95Q232.00 84.00 231.46 92.98L226.54 175.02Q226.00 184.00 219.09 189.76L172.91 228.24Q166.00 234.00 157.03 233.25L78.97 226.75Q70.00 226.00 64.49 218.88L27.51 171.12Q22.00 164.00 23.42 155.11Z"/></clipPath><clipPath id="tools-frozen-clock-c2"><path d="M36.58 72.89Q38.00 64.00 45.10 58.47L84.90 27.53Q92.00 22.00 100.99 22.38L177.01 25.62Q186.00 26.00 191.59 33.05L226.41 76.95Q232.00 84.00 231.46 92.98L226.54 175.02Q226.00 184.00 219.09 189.76L172.91 228.24Q166.00 234.00 157.03 233.25L78.97 226.75Q70.00 226.00 64.49 218.88L27.51 171.12Q22.00 164.00 23.42 155.11Z"/></clipPath><clipPath id="tools-frozen-clock-c3"><path d="M70 130a58 58 0 1 0 116 0a58 58 0 1 0 -116 0Z"/></clipPath><clipPath id="tools-frozen-clock-c4"><path d="M36.58 72.89Q38.00 64.00 45.10 58.47L84.90 27.53Q92.00 22.00 100.99 22.38L177.01 25.62Q186.00 26.00 191.59 33.05L226.41 76.95Q232.00 84.00 231.46 92.98L226.54 175.02Q226.00 184.00 219.09 189.76L172.91 228.24Q166.00 234.00 157.03 233.25L78.97 226.75Q70.00 226.00 64.49 218.88L27.51 171.12Q22.00 164.00 23.42 155.11Z"/></clipPath><clipPath id="tools-frozen-clock-c5"><path d="M36.58 72.89Q38.00 64.00 45.10 58.47L84.90 27.53Q92.00 22.00 100.99 22.38L177.01 25.62Q186.00 26.00 191.59 33.05L226.41 76.95Q232.00 84.00 231.46 92.98L226.54 175.02Q226.00 184.00 219.09 189.76L172.91 228.24Q166.00 234.00 157.03 233.25L78.97 226.75Q70.00 226.00 64.49 218.88L27.51 171.12Q22.00 164.00 23.42 155.11Z"/></clipPath></defs>
+<g id="tools-frozen-clock-outline"></g>
+<g id="tools-frozen-clock-art" transform="translate(125.5 122.0) scale(0.8267) translate(-123.0 -128.0) rotate(0 128 128)">
+<path d="M36.58 72.89Q38.00 64.00 45.10 58.47L84.90 27.53Q92.00 22.00 100.99 22.38L177.01 25.62Q186.00 26.00 191.59 33.05L226.41 76.95Q232.00 84.00 231.46 92.98L226.54 175.02Q226.00 184.00 219.09 189.76L172.91 228.24Q166.00 234.00 157.03 233.25L78.97 226.75Q70.00 226.00 64.49 218.88L27.51 171.12Q22.00 164.00 23.42 155.11Z" fill="#b8e7ff"/>
+<g clip-path="url(#tools-frozen-clock-c1)"><path d="M232.00,84.00 226.00,184.00 166.00,234.00 70.00,226.00 110.00,200.00 190.00,150.00Z" fill="#8bd6ff" opacity="1"/></g>
+<g clip-path="url(#tools-frozen-clock-c2)"><path d="M38.00,64.00 92.00,22.00 186.00,26.00 150.00,50.00 70.00,70.00Z" fill="#e2f7ff" opacity="1"/></g>
+<path d="M54 130a74 74 0 1 0 148 0a74 74 0 1 0 -148 0Z" fill="#5bb9f0"/>
+<path d="M54 130a74 74 0 1 0 148 0a74 74 0 1 0 -148 0Z" fill="#36b4ff" opacity="0.5"/>
+<path d="M70 130a58 58 0 1 0 116 0a58 58 0 1 0 -116 0Z" fill="#cdeeff"/>
+<g clip-path="url(#tools-frozen-clock-c3)"><path d="M73.47999999999999 135.8a58 58 0 1 0 116 0a58 58 0 1 0 -116 0Z" fill="#e2f7ff" opacity="1"/></g>
+<path d="M128.0 81.3L128.0 89.4" fill="none" stroke="#1636ab" stroke-width="5.800000000000001" stroke-linecap="round"/>
+<path d="M152.4 87.8L151.2 89.8" fill="none" stroke="#1636ab" stroke-width="3.48" stroke-linecap="round"/>
+<path d="M170.2 105.6L168.2 106.8" fill="none" stroke="#1636ab" stroke-width="3.48" stroke-linecap="round"/>
+<path d="M176.7 130.0L168.6 130.0" fill="none" stroke="#1636ab" stroke-width="5.800000000000001" stroke-linecap="round"/>
+<path d="M170.2 154.4L168.2 153.2" fill="none" stroke="#1636ab" stroke-width="3.48" stroke-linecap="round"/>
+<path d="M152.4 172.2L151.2 170.2" fill="none" stroke="#1636ab" stroke-width="3.48" stroke-linecap="round"/>
+<path d="M128.0 178.7L128.0 170.6" fill="none" stroke="#1636ab" stroke-width="5.800000000000001" stroke-linecap="round"/>
+<path d="M103.6 172.2L104.8 170.2" fill="none" stroke="#1636ab" stroke-width="3.48" stroke-linecap="round"/>
+<path d="M85.8 154.4L87.8 153.2" fill="none" stroke="#1636ab" stroke-width="3.48" stroke-linecap="round"/>
+<path d="M79.3 130.0L87.4 130.0" fill="none" stroke="#1636ab" stroke-width="5.800000000000001" stroke-linecap="round"/>
+<path d="M85.8 105.6L87.8 106.8" fill="none" stroke="#1636ab" stroke-width="3.48" stroke-linecap="round"/>
+<path d="M103.6 87.8L104.8 89.8" fill="none" stroke="#1636ab" stroke-width="3.48" stroke-linecap="round"/>
+<path d="M128 130L122.2 99.8" fill="none" stroke="#1636ab" stroke-width="11" stroke-linecap="round"/>
+<path d="M128 130L153.5 135.8" fill="none" stroke="#1636ab" stroke-width="11" stroke-linecap="round"/>
+<path d="M121.04 130a6.96 6.96 0 1 0 13.92 0a6.96 6.96 0 1 0 -13.92 0Z" fill="#e82f48"/>
+<g clip-path="url(#tools-frozen-clock-c4)"><path d="M150.00,10.00 190.00,10.00 60.00,240.00 20.00,240.00Z" fill="#ffffff" opacity="0.42"/></g>
+<g clip-path="url(#tools-frozen-clock-c5)"><path d="M206.00,40.00 222.00,40.00 104.00,250.00 88.00,250.00Z" fill="#ffffff" opacity="0.42"/></g>
+<path d="M214 16Q218.8 35.2 238 40Q218.8 44.8 214 64Q209.2 44.8 190 40Q209.2 35.2 214 16Z" fill="#ffffff"/>
+<path d="M34 188Q39.2 208.8 60 214Q39.2 219.2 34 240Q28.8 219.2 8 214Q28.8 208.8 34 188Z" fill="#ffffff"/>
+</g></svg>

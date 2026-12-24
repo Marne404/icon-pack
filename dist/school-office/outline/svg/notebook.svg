@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>notebook</title>
+<defs><g id="school-office-notebook-e"><g transform="translate(125.5 122.0) scale(0.8288) translate(-127.5 -126.5) rotate(7 128 128)" stroke="#1a1a1a"><path d="M44.0 222.0L44.1 224.8L44.5 227.3L45.2 229.5L46.1 231.5L47.3 233.2L48.8 234.7L50.5 235.9L52.5 236.8L54.7 237.5L57.2 237.9L60.0 238.0L204.0 238.0L206.8 237.9L209.3 237.5L211.5 236.8L213.5 235.9L215.2 234.7L216.7 233.2L217.9 231.5L218.8 229.5L219.5 227.3L219.9 224.8L220.0 222.0L220.0 30.0L219.9 27.2L219.5 24.7L218.8 22.5L217.9 20.5L216.7 18.8L215.2 17.3L213.5 16.1L211.5 15.2L209.3 14.5L206.8 14.1L204.0 14.0L60.0 14.0L57.2 14.1L54.7 14.5L52.5 15.2L50.5 16.1L48.8 17.3L47.3 18.8L46.1 20.5L45.2 22.5L44.5 24.7L44.1 27.2L44.0 30.0Z" fill="#1a1a1a" stroke-width="26.55"/><path d="M64 34.0H36" fill="none" stroke-width="37.55"/><path d="M64 60.6H36" fill="none" stroke-width="37.55"/><path d="M64 87.2H36" fill="none" stroke-width="37.55"/><path d="M64 113.80000000000001H36" fill="none" stroke-width="37.55"/><path d="M64 140.4H36" fill="none" stroke-width="37.55"/><path d="M64 167.0H36" fill="none" stroke-width="37.55"/><path d="M64 193.60000000000002H36" fill="none" stroke-width="37.55"/></g></g></defs>
+<g id="school-office-notebook-outline"><use xlink:href="#school-office-notebook-e" transform="translate(0 0)"/><use xlink:href="#school-office-notebook-e" transform="translate(0.3125 0.75)"/><use xlink:href="#school-office-notebook-e" transform="translate(0.625 1.5)"/><use xlink:href="#school-office-notebook-e" transform="translate(0.9375 2.25)"/><use xlink:href="#school-office-notebook-e" transform="translate(1.25 3)"/><use xlink:href="#school-office-notebook-e" transform="translate(1.5625 3.75)"/><use xlink:href="#school-office-notebook-e" transform="translate(1.875 4.5)"/><use xlink:href="#school-office-notebook-e" transform="translate(2.1875 5.25)"/><use xlink:href="#school-office-notebook-e" transform="translate(2.5 6)"/><use xlink:href="#school-office-notebook-e" transform="translate(2.8125 6.75)"/><use xlink:href="#school-office-notebook-e" transform="translate(3.125 7.5)"/><use xlink:href="#school-office-notebook-e" transform="translate(3.4375 8.25)"/><use xlink:href="#school-office-notebook-e" transform="translate(3.75 9)"/><use xlink:href="#school-office-notebook-e" transform="translate(4.0625 9.75)"/><use xlink:href="#school-office-notebook-e" transform="translate(4.375 10.5)"/><use xlink:href="#school-office-notebook-e" transform="translate(4.6875 11.25)"/><use xlink:href="#school-office-notebook-e" transform="translate(5 12)"/></g>
+<g id="school-office-notebook-art" transform="translate(125.5 122.0) scale(0.8288) translate(-127.5 -126.5) rotate(7 128 128)">
+<path d="M44.0 222.0L44.1 224.8L44.5 227.3L45.2 229.5L46.1 231.5L47.3 233.2L48.8 234.7L50.5 235.9L52.5 236.8L54.7 237.5L57.2 237.9L60.0 238.0L204.0 238.0L206.8 237.9L209.3 237.5L211.5 236.8L213.5 235.9L215.2 234.7L216.7 233.2L217.9 231.5L218.8 229.5L219.5 227.3L219.9 224.8L220.0 222.0L220.0 30.0L219.9 27.2L219.5 24.7L218.8 22.5L217.9 20.5L216.7 18.8L215.2 17.3L213.5 16.1L211.5 15.2L209.3 14.5L206.8 14.1L204.0 14.0L60.0 14.0L57.2 14.1L54.7 14.5L52.5 15.2L50.5 16.1L48.8 17.3L47.3 18.8L46.1 20.5L45.2 22.5L44.5 24.7L44.1 27.2L44.0 30.0Z" fill="#5600a0"/>
+<path d="M54.9 21.2L53.4 22.2L52.2 23.4L51.2 24.9L50.5 26.7L50.1 28.7L50.0 31.0L50.0 216.0L50.1 218.3L50.5 220.3L51.2 222.1L52.2 223.6L53.4 224.8L54.9 225.8L56.7 226.5L58.7 226.9L61.0 227.0L203.0 227.0L205.3 226.9L207.3 226.5L209.1 225.8L210.6 224.8L211.8 223.6L212.8 222.1L213.5 220.3L213.9 218.3L214.0 216.0L214.0 31.0L213.9 28.7L213.5 26.7L212.8 24.9L211.8 23.4L210.6 22.2L209.1 21.2L207.3 20.5L205.3 20.1L203.0 20.0L61.0 20.0L58.7 20.1L56.7 20.5Z" fill="#ffffff"/>
+<path d="M50.5 220.3L51.2 222.1L52.2 223.6L53.4 224.8L54.9 225.8L56.7 226.5L58.7 226.9L61.0 227.0L203.0 227.0L205.3 226.9L207.3 226.5L209.1 225.8L210.6 224.8L211.8 223.6L212.8 222.1L213.5 220.3L213.8 219.0L50.2 219.0Z" fill="#cdeeff"/>
+<path d="M60 14h144q16 0 16 16v168q0 16 -16 16h-144q-16 0 -16 -16v-168q0 -16 16 -16Z" fill="#a50dff"/>
+<path d="M57.2 14.1L54.7 14.5L52.5 15.2L50.5 16.1L48.8 17.3L47.3 18.8L46.1 20.5L45.2 22.5L44.5 24.7L44.1 27.2L44.0 30.0L44.0 198.0L44.1 200.8L44.5 203.3L45.2 205.5L46.1 207.5L47.3 209.2L48.8 210.7L50.5 211.9L52.5 212.8L54.7 213.5L57.2 213.9L60.0 214.0L76.0 214.0L76.0 14.0L60.0 14.0Z" fill="#7a00d4"/>
+<path d="M55.5 34.0a9.5 9.5 0 1 0 19.0 0a9.5 9.5 0 1 0 -19.0 0Z" fill="#5600a0"/>
+<path d="M64 34.0H36" fill="none" stroke="#c5d1d8" stroke-width="11" stroke-linecap="round"/>
+<path d="M62 32.0H37" fill="none" stroke="#e8f0f4" stroke-width="4" stroke-linecap="round"/>
+<path d="M55.5 60.6a9.5 9.5 0 1 0 19.0 0a9.5 9.5 0 1 0 -19.0 0Z" fill="#5600a0"/>
+<path d="M64 60.6H36" fill="none" stroke="#c5d1d8" stroke-width="11" stroke-linecap="round"/>
+<path d="M62 58.6H37" fill="none" stroke="#e8f0f4" stroke-width="4" stroke-linecap="round"/>
+<path d="M55.5 87.2a9.5 9.5 0 1 0 19.0 0a9.5 9.5 0 1 0 -19.0 0Z" fill="#5600a0"/>
+<path d="M64 87.2H36" fill="none" stroke="#c5d1d8" stroke-width="11" stroke-linecap="round"/>
+<path d="M62 85.2H37" fill="none" stroke="#e8f0f4" stroke-width="4" stroke-linecap="round"/>
+<path d="M55.5 113.80000000000001a9.5 9.5 0 1 0 19.0 0a9.5 9.5 0 1 0 -19.0 0Z" fill="#5600a0"/>
+<path d="M64 113.80000000000001H36" fill="none" stroke="#c5d1d8" stroke-width="11" stroke-linecap="round"/>
+<path d="M62 111.80000000000001H37" fill="none" stroke="#e8f0f4" stroke-width="4" stroke-linecap="round"/>
+<path d="M55.5 140.4a9.5 9.5 0 1 0 19.0 0a9.5 9.5 0 1 0 -19.0 0Z" fill="#5600a0"/>
+<path d="M64 140.4H36" fill="none" stroke="#c5d1d8" stroke-width="11" stroke-linecap="round"/>
+<path d="M62 138.4H37" fill="none" stroke="#e8f0f4" stroke-width="4" stroke-linecap="round"/>
+<path d="M55.5 167.0a9.5 9.5 0 1 0 19.0 0a9.5 9.5 0 1 0 -19.0 0Z" fill="#5600a0"/>
+<path d="M64 167.0H36" fill="none" stroke="#c5d1d8" stroke-width="11" stroke-linecap="round"/>
+<path d="M62 165.0H37" fill="none" stroke="#e8f0f4" stroke-width="4" stroke-linecap="round"/>
+<path d="M55.5 193.60000000000002a9.5 9.5 0 1 0 19.0 0a9.5 9.5 0 1 0 -19.0 0Z" fill="#5600a0"/>
+<path d="M64 193.60000000000002H36" fill="none" stroke="#c5d1d8" stroke-width="11" stroke-linecap="round"/>
+<path d="M62 191.60000000000002H37" fill="none" stroke="#e8f0f4" stroke-width="4" stroke-linecap="round"/>
+<path d="M107 48h80q9 0 9 9v56q0 9 -9 9h-80q-9 0 -9 -9v-56q0 -9 9 -9Z" fill="#ffffff"/>
+<path d="M114 72H180" fill="none" stroke="#a50dff" stroke-width="11" stroke-linecap="round"/>
+<path d="M114 97H156" fill="none" stroke="#8ecff2" stroke-width="9" stroke-linecap="round"/>
+</g></svg>

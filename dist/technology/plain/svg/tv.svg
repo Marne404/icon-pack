@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>tv</title>
+<defs><clipPath id="technology-tv-c1"><path d="M36 56h184q26 0 26 26v104q0 26 -26 26h-184q-26 0 -26 -26v-104q0 -26 26 -26Z"/></clipPath><clipPath id="technology-tv-c2"><path d="M36 56h184q26 0 26 26v104q0 26 -26 26h-184q-26 0 -26 -26v-104q0 -26 26 -26Z"/></clipPath><clipPath id="technology-tv-c3"><path d="M52 82h100q18 0 18 18v68q0 18 -18 18h-100q-18 0 -18 -18v-68q0 -18 18 -18Z"/></clipPath><clipPath id="technology-tv-c4"><path d="M52 82h100q18 0 18 18v68q0 18 -18 18h-100q-18 0 -18 -18v-68q0 -18 18 -18Z"/></clipPath><clipPath id="technology-tv-c5"><path d="M52 82h100q18 0 18 18v68q0 18 -18 18h-100q-18 0 -18 -18v-68q0 -18 18 -18Z"/></clipPath><clipPath id="technology-tv-c6"><path d="M52 82h100q18 0 18 18v68q0 18 -18 18h-100q-18 0 -18 -18v-68q0 -18 18 -18Z"/></clipPath><clipPath id="technology-tv-c7"><path d="M52 82h100q18 0 18 18v68q0 18 -18 18h-100q-18 0 -18 -18v-68q0 -18 18 -18Z"/></clipPath><clipPath id="technology-tv-c8"><path d="M52 82h100q18 0 18 18v68q0 18 -18 18h-100q-18 0 -18 -18v-68q0 -18 18 -18Z"/></clipPath><clipPath id="technology-tv-c9"><path d="M52 82h100q18 0 18 18v68q0 18 -18 18h-100q-18 0 -18 -18v-68q0 -18 18 -18Z"/></clipPath><clipPath id="technology-tv-c10"><path d="M52 82h100q18 0 18 18v68q0 18 -18 18h-100q-18 0 -18 -18v-68q0 -18 18 -18Z"/></clipPath><clipPath id="technology-tv-c11"><path d="M52 82h100q18 0 18 18v68q0 18 -18 18h-100q-18 0 -18 -18v-68q0 -18 18 -18Z"/></clipPath><clipPath id="technology-tv-c12"><path d="M52 82h100q18 0 18 18v68q0 18 -18 18h-100q-18 0 -18 -18v-68q0 -18 18 -18Z"/></clipPath><clipPath id="technology-tv-c13"><path d="M52 82h100q18 0 18 18v68q0 18 -18 18h-100q-18 0 -18 -18v-68q0 -18 18 -18Z"/></clipPath><clipPath id="technology-tv-c14"><path d="M52 82h100q18 0 18 18v68q0 18 -18 18h-100q-18 0 -18 -18v-68q0 -18 18 -18Z"/></clipPath></defs>
+<g id="technology-tv-outline"></g>
+<g id="technology-tv-art" transform="translate(125.5 122.0) scale(0.7783) translate(-128.0 -117.0) rotate(0 128 128)">
+<path d="M120 56L74 10M136 56L176 6" fill="none" stroke="#9fb0ba" stroke-width="13" stroke-linecap="round"/>
+<path d="M62 10a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z" fill="#e82f48"/>
+<path d="M166 7a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z" fill="#e82f48"/>
+<path d="M96 62C98 38 158 38 160 62Z" fill="#662e27"/>
+<path d="M62 206L52 230" fill="none" stroke="#662e27" stroke-width="16" stroke-linecap="round"/>
+<path d="M192 206L202 230" fill="none" stroke="#662e27" stroke-width="16" stroke-linecap="round"/>
+<path d="M36 56h184q26 0 26 26v104q0 26 -26 26h-184q-26 0 -26 -26v-104q0 -26 26 -26Z" fill="#ff9500"/>
+<g clip-path="url(#technology-tv-c1)"><path fill-rule="evenodd" fill="#f9720f" transform="translate(-6 -14)" d="M-300 -300H600V600H-300Z M36 56h184q26 0 26 26v104q0 26 -26 26h-184q-26 0 -26 -26v-104q0 -26 26 -26Z"/></g>
+<g clip-path="url(#technology-tv-c2)"><path d="M10 50h236q0 0 0 0v16q0 0 0 0h-236q0 0 0 0v-16q0 0 0 0Z" fill="#ffb84a" opacity="1"/></g>
+<path d="M50 74h104q24 0 24 24v72q0 24 -24 24h-104q-24 0 -24 -24v-72q0 -24 24 -24Z" fill="#662e27"/>
+<g clip-path="url(#technology-tv-c3)"><path d="M34.0 80h20q0 0 0 0v84q0 0 0 0h-20q0 0 0 0v-84q0 0 0 0Z" fill="#ffffff" opacity="1"/></g>
+<g clip-path="url(#technology-tv-c4)"><path d="M53.5 80h20q0 0 0 0v84q0 0 0 0h-20q0 0 0 0v-84q0 0 0 0Z" fill="#ffdc00" opacity="1"/></g>
+<g clip-path="url(#technology-tv-c5)"><path d="M73.0 80h20q0 0 0 0v84q0 0 0 0h-20q0 0 0 0v-84q0 0 0 0Z" fill="#1fcdb8" opacity="1"/></g>
+<g clip-path="url(#technology-tv-c6)"><path d="M92.5 80h20q0 0 0 0v84q0 0 0 0h-20q0 0 0 0v-84q0 0 0 0Z" fill="#5fd564" opacity="1"/></g>
+<g clip-path="url(#technology-tv-c7)"><path d="M112.0 80h20q0 0 0 0v84q0 0 0 0h-20q0 0 0 0v-84q0 0 0 0Z" fill="#ee2a86" opacity="1"/></g>
+<g clip-path="url(#technology-tv-c8)"><path d="M131.5 80h20q0 0 0 0v84q0 0 0 0h-20q0 0 0 0v-84q0 0 0 0Z" fill="#e82f48" opacity="1"/></g>
+<g clip-path="url(#technology-tv-c9)"><path d="M151.0 80h20q0 0 0 0v84q0 0 0 0h-20q0 0 0 0v-84q0 0 0 0Z" fill="#36b4ff" opacity="1"/></g>
+<g clip-path="url(#technology-tv-c10)"><path d="M34 160h35q0 0 0 0v30q0 0 0 0h-35q0 0 0 0v-30q0 0 0 0Z" fill="#1d4be0" opacity="1"/></g>
+<g clip-path="url(#technology-tv-c11)"><path d="M68 160h35q0 0 0 0v30q0 0 0 0h-35q0 0 0 0v-30q0 0 0 0Z" fill="#ffffff" opacity="1"/></g>
+<g clip-path="url(#technology-tv-c12)"><path d="M102 160h35q0 0 0 0v30q0 0 0 0h-35q0 0 0 0v-30q0 0 0 0Z" fill="#2b3c47" opacity="1"/></g>
+<g clip-path="url(#technology-tv-c13)"><path d="M136 160h35q0 0 0 0v30q0 0 0 0h-35q0 0 0 0v-30q0 0 0 0Z" fill="#a50dff" opacity="1"/></g>
+<g clip-path="url(#technology-tv-c14)"><path d="M60.00,70.00 96.00,70.00 50.00,200.00 14.00,200.00Z" fill="#ffffff" opacity="0.35"/></g>
+<path d="M198 101a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z" fill="#662e27"/>
+<path d="M199 98a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z" fill="#ffe1b8"/>
+<path d="M212 89V98" fill="none" stroke="#854031" stroke-width="5" stroke-linecap="round"/>
+<path d="M198 137a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z" fill="#662e27"/>
+<path d="M199 134a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z" fill="#ffe1b8"/>
+<path d="M212 125V134" fill="none" stroke="#854031" stroke-width="5" stroke-linecap="round"/>
+<path d="M202 164H222" fill="none" stroke="#662e27" stroke-width="6" stroke-linecap="round"/>
+<path d="M202 178H222" fill="none" stroke="#662e27" stroke-width="6" stroke-linecap="round"/>
+</g></svg>

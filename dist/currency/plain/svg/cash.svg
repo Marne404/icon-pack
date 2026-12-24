@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>cash</title>
+<defs><clipPath id="currency-cash-c1"><path d="M62 26h84q10 0 10 10v184q0 10 -10 10h-84q-10 0 -10 -10v-184q0 -10 10 -10Z"/></clipPath></defs>
+<g id="currency-cash-outline"></g>
+<g id="currency-cash-art" transform="translate(125.5 122.0) scale(0.7925) translate(-114.5 -136.5) rotate(0 128 128)">
+<path d="M62 26h84q10 0 10 10v184q0 10 -10 10h-84q-10 0 -10 -10v-184q0 -10 10 -10Z" fill="#17763a" transform="translate(70 236) rotate(22) scale(1 1) translate(-70 -236)"/>
+<path d="M70 40h68q6 0 6 6v164q0 6 -6 6h-68q-6 0 -6 -6v-164q0 -6 6 -6Z" fill="#249a47" transform="translate(70 236) rotate(22) scale(1 1) translate(-70 -236)"/>
+<path d="M78 50h52q4 0 4 4v148q0 4 -4 4h-52q-4 0 -4 -4v-148q0 -4 4 -4Z" fill="#17763a" transform="translate(70 236) rotate(22) scale(1 1) translate(-70 -236)"/>
+<path d="M70 128a34 40 0 1 0 68 0a34 40 0 1 0 -68 0Z" fill="#249a47" transform="translate(70 236) rotate(22) scale(1 1) translate(-70 -236)"/>
+<path d="M62 26h84q10 0 10 10v184q0 10 -10 10h-84q-10 0 -10 -10v-184q0 -10 10 -10Z" fill="#249a47" transform="translate(70 236) rotate(4) scale(1 1) translate(-70 -236)"/>
+<path d="M70 40h68q6 0 6 6v164q0 6 -6 6h-68q-6 0 -6 -6v-164q0 -6 6 -6Z" fill="#38b44a" transform="translate(70 236) rotate(4) scale(1 1) translate(-70 -236)"/>
+<path d="M78 50h52q4 0 4 4v148q0 4 -4 4h-52q-4 0 -4 -4v-148q0 -4 4 -4Z" fill="#249a47" transform="translate(70 236) rotate(4) scale(1 1) translate(-70 -236)"/>
+<path d="M70 128a34 40 0 1 0 68 0a34 40 0 1 0 -68 0Z" fill="#38b44a" transform="translate(70 236) rotate(4) scale(1 1) translate(-70 -236)"/>
+<path d="M62 26h84q10 0 10 10v184q0 10 -10 10h-84q-10 0 -10 -10v-184q0 -10 10 -10Z" fill="#5fd564" transform="translate(70 236) rotate(-14) scale(1 1) translate(-70 -236)"/>
+<path d="M70 40h68q6 0 6 6v164q0 6 -6 6h-68q-6 0 -6 -6v-164q0 -6 6 -6Z" fill="#90eb8e" transform="translate(70 236) rotate(-14) scale(1 1) translate(-70 -236)"/>
+<path d="M78 50h52q4 0 4 4v148q0 4 -4 4h-52q-4 0 -4 -4v-148q0 -4 4 -4Z" fill="#5fd564" transform="translate(70 236) rotate(-14) scale(1 1) translate(-70 -236)"/>
+<g clip-path="url(#currency-cash-c1)" transform="translate(70 236) rotate(-14) scale(1 1) translate(-70 -236)"><path fill-rule="evenodd" fill="#38b44a" transform="translate(-9 0)" d="M-300 -300H600V600H-300Z M62 26h84q10 0 10 10v184q0 10 -10 10h-84q-10 0 -10 -10v-184q0 -10 10 -10Z"/></g>
+<path d="M70 128a34 40 0 1 0 68 0a34 40 0 1 0 -68 0Z" fill="#e9ffd8" transform="translate(70 236) rotate(-14) scale(1 1) translate(-70 -236)"/>
+<path d="M73 32C66 18 34 16 30 34C27 52 74 48 72 68C68 86 34 86 25 70M50 6V98" fill="none" stroke="#249a47" stroke-width="17" stroke-linecap="round" transform="translate(70 236) rotate(-14) scale(1 1) translate(-70 -236) translate(104 128) rotate(0) scale(0.52 0.52) translate(-128 -128) translate(206 206) rotate(0) scale(1 1) translate(-128 -128)"/>
+<path d="M95 66a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z" fill="#90eb8e" transform="translate(70 236) rotate(-14) scale(1 1) translate(-70 -236)"/>
+<path d="M95 190a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z" fill="#90eb8e" transform="translate(70 236) rotate(-14) scale(1 1) translate(-70 -236)"/>
+</g></svg>

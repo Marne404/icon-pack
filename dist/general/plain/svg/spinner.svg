@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>spinner</title>
+<defs><clipPath id="general-spinner-c1"><path d="M88.82 193.34Q92.00 186.00 100.00 186.00L156.00 186.00Q164.00 186.00 167.18 193.34L186.82 238.66Q190.00 246.00 182.00 246.00L74.00 246.00Q66.00 246.00 69.18 238.66Z"/></clipPath><clipPath id="general-spinner-c2"><path d="M42 118a86 86 0 1 0 172 0a86 86 0 1 0 -172 0Z"/></clipPath><clipPath id="general-spinner-c3"><path d="M103 118a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z"/></clipPath><clipPath id="general-spinner-c4"><path d="M105.27 1.30Q102.00 -6.00 110.00 -6.00L146.00 -6.00Q154.00 -6.00 150.73 1.30L131.27 44.70Q128.00 52.00 124.73 44.70Z"/></clipPath></defs>
+<g id="general-spinner-outline"></g>
+<g id="general-spinner-art" transform="translate(125.5 122.0) scale(0.8047) translate(-128.0 -120.0) rotate(0 128 128)">
+<path d="M88.82 193.34Q92.00 186.00 100.00 186.00L156.00 186.00Q164.00 186.00 167.18 193.34L186.82 238.66Q190.00 246.00 182.00 246.00L74.00 246.00Q66.00 246.00 69.18 238.66Z" fill="#cf7548"/>
+<g clip-path="url(#general-spinner-c1)"><path fill-rule="evenodd" fill="#b4573a" transform="translate(-8 -10)" d="M-300 -300H600V600H-300Z M88.82 193.34Q92.00 186.00 100.00 186.00L156.00 186.00Q164.00 186.00 167.18 193.34L186.82 238.66Q190.00 246.00 182.00 246.00L74.00 246.00Q66.00 246.00 69.18 238.66Z"/></g>
+<path d="M22 118a106 106 0 1 0 212 0a106 106 0 1 0 -212 0Z" fill="#ee7a0c" transform="translate(0.00 8.00)"/>
+<path d="M22 118a106 106 0 1 0 212 0a106 106 0 1 0 -212 0Z" fill="#ee7a0c" transform="translate(0.00 6.40)"/>
+<path d="M22 118a106 106 0 1 0 212 0a106 106 0 1 0 -212 0Z" fill="#ee7a0c" transform="translate(0.00 4.80)"/>
+<path d="M22 118a106 106 0 1 0 212 0a106 106 0 1 0 -212 0Z" fill="#ee7a0c" transform="translate(0.00 3.20)"/>
+<path d="M22 118a106 106 0 1 0 212 0a106 106 0 1 0 -212 0Z" fill="#ee7a0c" transform="translate(0.00 1.60)"/>
+<path d="M22 118a106 106 0 1 0 212 0a106 106 0 1 0 -212 0Z" fill="#ffc421"/>
+<path d="M128 118L128.00 32.00A86 86 0 0 1 188.81 57.19Z" fill="#e82f48"/>
+<path d="M128 118L188.81 57.19A86 86 0 0 1 214.00 118.00Z" fill="#ffffff"/>
+<path d="M128 118L214.00 118.00A86 86 0 0 1 188.81 178.81Z" fill="#36b4ff"/>
+<path d="M128 118L188.81 178.81A86 86 0 0 1 128.00 204.00Z" fill="#ffdc00"/>
+<path d="M128 118L128.00 204.00A86 86 0 0 1 67.19 178.81Z" fill="#a50dff"/>
+<path d="M128 118L67.19 178.81A86 86 0 0 1 42.00 118.00Z" fill="#ffffff"/>
+<path d="M128 118L42.00 118.00A86 86 0 0 1 67.19 57.19Z" fill="#5fd564"/>
+<path d="M128 118L67.19 57.19A86 86 0 0 1 128.00 32.00Z" fill="#ff9500"/>
+<g clip-path="url(#general-spinner-c2)"><path d="M200 20A106 106 0 0 1 60 200L48 230H256V0Z" fill="#1d2a33" opacity="0.13"/></g>
+<path d="M121.5 22.0a6.5 6.5 0 1 0 13.0 0a6.5 6.5 0 1 0 -13.0 0Z" fill="#fff6cf"/>
+<path d="M189.38225099390857 50.117749006091444a6.5 6.5 0 1 0 13.0 0a6.5 6.5 0 1 0 -13.0 0Z" fill="#fff6cf"/>
+<path d="M217.5 118.0a6.5 6.5 0 1 0 13.0 0a6.5 6.5 0 1 0 -13.0 0Z" fill="#fff6cf"/>
+<path d="M189.38225099390857 185.88225099390854a6.5 6.5 0 1 0 13.0 0a6.5 6.5 0 1 0 -13.0 0Z" fill="#fff6cf"/>
+<path d="M121.5 214.0a6.5 6.5 0 1 0 13.0 0a6.5 6.5 0 1 0 -13.0 0Z" fill="#fff6cf"/>
+<path d="M53.617749006091444 185.88225099390857a6.5 6.5 0 1 0 13.0 0a6.5 6.5 0 1 0 -13.0 0Z" fill="#fff6cf"/>
+<path d="M25.5 118.00000000000001a6.5 6.5 0 1 0 13.0 0a6.5 6.5 0 1 0 -13.0 0Z" fill="#fff6cf"/>
+<path d="M53.61774900609143 50.117749006091444a6.5 6.5 0 1 0 13.0 0a6.5 6.5 0 1 0 -13.0 0Z" fill="#fff6cf"/>
+<path d="M103 118a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z" fill="#ffc421"/>
+<g clip-path="url(#general-spinner-c3)"><path fill-rule="evenodd" fill="#ffa31a" transform="translate(-4 -8)" d="M-300 -300H600V600H-300Z M103 118a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z"/></g>
+<path d="M118 118a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z" fill="#ffdf5e"/>
+<path d="M105.27 1.30Q102.00 -6.00 110.00 -6.00L146.00 -6.00Q154.00 -6.00 150.73 1.30L131.27 44.70Q128.00 52.00 124.73 44.70Z" fill="#e82f48"/>
+<g clip-path="url(#general-spinner-c4)"><path fill-rule="evenodd" fill="#c2283f" transform="translate(-6 -6)" d="M-300 -300H600V600H-300Z M105.27 1.30Q102.00 -6.00 110.00 -6.00L146.00 -6.00Q154.00 -6.00 150.73 1.30L131.27 44.70Q128.00 52.00 124.73 44.70Z"/></g>
+</g></svg>

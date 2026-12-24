@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>onyx</title>
+<defs><g id="valuables-onyx-e"><g transform="translate(125.5 122.0) scale(0.8718) translate(-128.0 -128.0) rotate(0 128 128)" stroke="#1a1a1a"><path d="M131.2 12.0L129.6 11.3L128.0 11.1L126.4 11.3L124.8 12.0L46.8 60.2L45.7 61.2L44.8 62.4L44.2 63.8L44.0 65.3L44.0 190.7L44.0 191.4L44.4 192.9L45.2 194.2L46.2 195.3L46.8 195.8L124.8 244.0L126.4 244.7L128.0 244.9L129.6 244.7L131.2 244.0L209.2 195.8L210.3 194.8L211.2 193.6L211.8 192.2L212.0 190.7L212.0 65.3L211.8 63.8L211.6 63.1L210.8 61.8L210.3 61.2L209.2 60.2Z" fill="#1a1a1a" stroke-width="25.24"/></g></g></defs>
+<g id="valuables-onyx-outline"><use xlink:href="#valuables-onyx-e" transform="translate(0 0)"/><use xlink:href="#valuables-onyx-e" transform="translate(0.3125 0.75)"/><use xlink:href="#valuables-onyx-e" transform="translate(0.625 1.5)"/><use xlink:href="#valuables-onyx-e" transform="translate(0.9375 2.25)"/><use xlink:href="#valuables-onyx-e" transform="translate(1.25 3)"/><use xlink:href="#valuables-onyx-e" transform="translate(1.5625 3.75)"/><use xlink:href="#valuables-onyx-e" transform="translate(1.875 4.5)"/><use xlink:href="#valuables-onyx-e" transform="translate(2.1875 5.25)"/><use xlink:href="#valuables-onyx-e" transform="translate(2.5 6)"/><use xlink:href="#valuables-onyx-e" transform="translate(2.8125 6.75)"/><use xlink:href="#valuables-onyx-e" transform="translate(3.125 7.5)"/><use xlink:href="#valuables-onyx-e" transform="translate(3.4375 8.25)"/><use xlink:href="#valuables-onyx-e" transform="translate(3.75 9)"/><use xlink:href="#valuables-onyx-e" transform="translate(4.0625 9.75)"/><use xlink:href="#valuables-onyx-e" transform="translate(4.375 10.5)"/><use xlink:href="#valuables-onyx-e" transform="translate(4.6875 11.25)"/><use xlink:href="#valuables-onyx-e" transform="translate(5 12)"/></g>
+<g id="valuables-onyx-art" transform="translate(125.5 122.0) scale(0.8718) translate(-128.0 -128.0) rotate(0 128 128)">
+<path d="M131.2 12.0L129.6 11.3L128.0 11.1L126.4 11.3L124.8 12.0L46.8 60.2L45.7 61.2L44.8 62.4L44.2 63.8L44.0 65.3L44.0 190.7L44.0 191.4L44.4 192.9L45.2 194.2L46.2 195.3L46.8 195.8L124.8 244.0L126.4 244.7L128.0 244.9L129.6 244.7L131.2 244.0L209.2 195.8L210.3 194.8L211.2 193.6L211.8 192.2L212.0 190.7L212.0 65.3L211.8 63.8L211.6 63.1L210.8 61.8L210.3 61.2L209.2 60.2Z" fill="#4f5979"/>
+<path d="M129.6 11.3L128.0 11.1L127.6 11.2L127.6 57.2L127.8 57.5L178.4 88.8L211.5 62.9L210.8 61.8L210.3 61.2L209.2 60.2L131.2 12.0Z" fill="#7a84a5"/>
+<path d="M211.1 193.7L211.8 192.2L212.0 190.7L212.0 65.3L211.8 63.8L211.6 63.1L211.1 62.3L178.2 88.1L178.0 88.4L178.0 167.7Z" fill="#37405c"/>
+<path d="M128.0 244.9L129.6 244.7L131.2 244.0L209.2 195.8L210.3 194.8L211.2 193.6L211.4 193.1L178.4 167.2L127.7 198.6L127.7 244.9Z" fill="#1f2740"/>
+<path d="M45.2 194.2L46.2 195.3L46.8 195.8L124.8 244.0L126.4 244.7L128.0 244.9L128.4 244.8L128.4 198.8L128.2 198.5L77.6 167.2L44.5 193.1Z" fill="#333c58"/>
+<path d="M44.9 62.3L44.2 63.8L44.0 65.3L44.0 191.4L44.4 192.9L44.9 193.7L77.8 167.9L78.0 167.6L78.0 88.3Z" fill="#747e9e"/>
+<path d="M128.0 11.1L126.4 11.3L124.8 12.0L46.8 60.2L45.7 61.2L44.8 62.4L44.6 62.9L77.6 88.8L128.3 57.4L128.3 11.1Z" fill="#98a2c4"/>
+<path d="M128.00,57.20 178.40,88.40 178.40,167.60 128.00,198.80 77.60,167.60 77.60,88.40Z" fill="#3d4664"/>
+<path d="M77.6 149.0L178.4 123.0L178.4 93.0L77.6 119.0Z" fill="#ffffff"/>
+<path d="M44.0 136.3L77.9 149.0L77.9 119.0L44.0 102.9Z" fill="#e1e5f4"/>
+<path d="M212.0 109.1L178.1 93.0L178.1 123.0L212.0 142.5Z" fill="#b6bdd7"/>
+<path d="M77.6 172.0L178.4 146.0L178.4 135.0L77.6 161.0Z" fill="#ffffff"/>
+<path d="M44.0 157.2L77.9 172.0L77.9 161.0L44.0 144.9Z" fill="#e1e5f4"/>
+<path d="M212.0 151.1L178.1 135.0L178.1 146.0L212.0 163.3Z" fill="#b6bdd7"/>
+<path d="M84.0 84.4L84.0 106.0L106.6 70.4Z" fill="#3d4664"/>
+</g></svg>

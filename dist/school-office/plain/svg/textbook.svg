@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>textbook</title>
+<defs></defs>
+<g id="school-office-textbook-outline"></g>
+<g id="school-office-textbook-art" transform="translate(125.5 122.0) scale(0.8430) translate(-128.5 -127.0) rotate(-6 128 128)">
+<path d="M38.00 36.00Q38.00 14.00 60.00 14.00L206.00 14.00Q218.00 14.00 218.00 26.00L218.00 230.00Q218.00 242.00 206.00 242.00L68.00 242.00Q38.00 242.00 38.00 212.00Z" fill="#d6500a"/>
+<path d="M66 194H210V230H66Q48 230 48 212T66 194Z" fill="#ffffff"/>
+<path d="M48.5 217.6L49.3 220.5L50.4 222.7L51.7 224.6L53.4 226.3L55.3 227.6L57.5 228.7L60.0 229.4L62.9 229.9L66.0 230.0L210.0 230.0L210.0 221.0L66.0 221.0L62.9 220.9L59.8 220.6L56.9 220.2L54.2 219.6L51.5 218.8Z" fill="#cdeeff"/>
+<path d="M210.0 209.8L72.0 209.8L71.1 209.9L70.4 210.4L69.9 211.1L69.8 212.0L69.9 212.9L70.4 213.6L71.1 214.1L72.0 214.2L210.0 214.2Z" fill="#8ecff2"/>
+<path d="M38.0 214.0L38.5 211.8L39.3 209.7L40.5 207.9L42.0 206.2L43.8 204.8L46.0 203.5L48.5 202.4L51.3 201.6L54.5 200.9L58.0 200.4L61.8 200.1L66.0 200.0L206.0 200.0L208.5 199.9L210.7 199.4L212.7 198.7L214.3 197.6L215.6 196.3L216.7 194.7L217.4 192.7L217.9 190.5L218.0 188.0L218.0 26.0L217.9 23.5L217.4 21.3L216.7 19.3L215.6 17.7L214.3 16.4L212.7 15.3L210.7 14.6L208.5 14.1L206.0 14.0L60.0 14.0L56.5 14.2L53.3 14.6L50.4 15.4L47.8 16.4L45.5 17.8L43.5 19.5L41.8 21.5L40.4 23.8L39.4 26.4L38.6 29.3L38.2 32.5L38.0 36.0Z" fill="#ff9500"/>
+<path d="M38.5 211.8L39.3 209.7L40.5 207.9L42.0 206.2L43.8 204.8L46.0 203.5L48.5 202.4L51.3 201.6L54.5 200.9L58.0 200.4L61.8 200.1L68.0 200.0L68.0 14.0L60.0 14.0L56.5 14.2L53.3 14.6L50.4 15.4L47.8 16.4L45.5 17.8L43.5 19.5L41.8 21.5L40.4 23.8L39.4 26.4L38.6 29.3L38.2 32.5L38.0 36.0L38.0 214.0Z" fill="#f9720f"/>
+<path d="M98 40h86q14 0 14 14v96q0 14 -14 14h-86q-14 0 -14 -14v-96q0 -14 14 -14Z" fill="#ffffff"/>
+<path d="M113 60V88M99 74H127" fill="none" stroke="#e82f48" stroke-width="12" stroke-linecap="round"/>
+<path d="M155 74H183" fill="none" stroke="#1a78ff" stroke-width="12" stroke-linecap="round"/>
+<path d="M103 120L123 140M123 120L103 140" fill="none" stroke="#38b44a" stroke-width="12" stroke-linecap="round"/>
+<path d="M155 130H183" fill="none" stroke="#a50dff" stroke-width="12" stroke-linecap="round"/>
+<path d="M162 114a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z" fill="#a50dff"/>
+<path d="M162 146a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z" fill="#a50dff"/>
+</g></svg>

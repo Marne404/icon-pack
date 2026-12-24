@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>gamepass</title>
+<defs><clipPath id="general-gamepass-c1"><path d="M70 58h116q20 0 20 20v144q0 20 -20 20h-116q-20 0 -20 -20v-144q0 -20 20 -20Z"/></clipPath><clipPath id="general-gamepass-c2"><path d="M123 48h10q7 0 7 7v18q0 7 -7 7h-10q-7 0 -7 -7v-18q0 -7 7 -7Z"/></clipPath><clipPath id="general-gamepass-c3"><path d="M125.99 107.46Q128.00 104.00 130.01 107.46L138.92 122.75Q140.93 126.20 144.84 127.05L162.13 130.79Q166.04 131.64 163.38 134.62L151.59 147.82Q148.92 150.80 149.33 154.78L151.11 172.38Q151.51 176.36 147.85 174.75L131.66 167.61Q128.00 166.00 124.34 167.61L108.15 174.75Q104.49 176.36 104.89 172.38L106.67 154.78Q107.08 150.80 104.41 147.82L92.62 134.62Q89.96 131.64 93.87 130.79L111.16 127.05Q115.07 126.20 117.08 122.75Z"/></clipPath></defs>
+<g id="general-gamepass-outline"></g>
+<g id="general-gamepass-art" transform="translate(125.5 122.0) scale(0.7528) translate(-124.0 -126.5) rotate(8 128 128)">
+<path d="M128 70C96 40 74 20 88 4M128 70C160 40 182 20 168 4" fill="none" stroke="#e82f48" stroke-width="17" stroke-linecap="round"/>
+<path d="M70 58h116q20 0 20 20v144q0 20 -20 20h-116q-20 0 -20 -20v-144q0 -20 20 -20Z" fill="#2f339e" transform="translate(0.00 13.00)"/>
+<path d="M70 58h116q20 0 20 20v144q0 20 -20 20h-116q-20 0 -20 -20v-144q0 -20 20 -20Z" fill="#2f339e" transform="translate(0.00 11.38)"/>
+<path d="M70 58h116q20 0 20 20v144q0 20 -20 20h-116q-20 0 -20 -20v-144q0 -20 20 -20Z" fill="#2f339e" transform="translate(0.00 9.75)"/>
+<path d="M70 58h116q20 0 20 20v144q0 20 -20 20h-116q-20 0 -20 -20v-144q0 -20 20 -20Z" fill="#2f339e" transform="translate(0.00 8.12)"/>
+<path d="M70 58h116q20 0 20 20v144q0 20 -20 20h-116q-20 0 -20 -20v-144q0 -20 20 -20Z" fill="#2f339e" transform="translate(0.00 6.50)"/>
+<path d="M70 58h116q20 0 20 20v144q0 20 -20 20h-116q-20 0 -20 -20v-144q0 -20 20 -20Z" fill="#2f339e" transform="translate(0.00 4.88)"/>
+<path d="M70 58h116q20 0 20 20v144q0 20 -20 20h-116q-20 0 -20 -20v-144q0 -20 20 -20Z" fill="#2f339e" transform="translate(0.00 3.25)"/>
+<path d="M70 58h116q20 0 20 20v144q0 20 -20 20h-116q-20 0 -20 -20v-144q0 -20 20 -20Z" fill="#2f339e" transform="translate(0.00 1.62)"/>
+<path d="M70 58h116q20 0 20 20v144q0 20 -20 20h-116q-20 0 -20 -20v-144q0 -20 20 -20Z" fill="#5e66f5"/>
+<g clip-path="url(#general-gamepass-c1)"><path d="M40.00,50.00 150.00,50.00 60.00,250.00 40.00,250.00Z" fill="#969cff" opacity="1"/></g>
+<path d="M111 70h34q7 0 7 7v0q0 7 -7 7h-34q-7 0 -7 -7v0q0 -7 7 -7Z" fill="#1d2a33"/>
+<path d="M123 48h10q7 0 7 7v18q0 7 -7 7h-10q-7 0 -7 -7v-18q0 -7 7 -7Z" fill="#c5d1d8"/>
+<g clip-path="url(#general-gamepass-c2)"><path fill-rule="evenodd" fill="#9fb0ba" transform="translate(-5 -6)" d="M-300 -300H600V600H-300Z M123 48h10q7 0 7 7v18q0 7 -7 7h-10q-7 0 -7 -7v-18q0 -7 7 -7Z"/></g>
+<path d="M82 142a46 46 0 1 0 92 0a46 46 0 1 0 -92 0Z" fill="#4248cf"/>
+<path d="M125.99 107.46Q128.00 104.00 130.01 107.46L138.92 122.75Q140.93 126.20 144.84 127.05L162.13 130.79Q166.04 131.64 163.38 134.62L151.59 147.82Q148.92 150.80 149.33 154.78L151.11 172.38Q151.51 176.36 147.85 174.75L131.66 167.61Q128.00 166.00 124.34 167.61L108.15 174.75Q104.49 176.36 104.89 172.38L106.67 154.78Q107.08 150.80 104.41 147.82L92.62 134.62Q89.96 131.64 93.87 130.79L111.16 127.05Q115.07 126.20 117.08 122.75Z" fill="#ffdc00"/>
+<g clip-path="url(#general-gamepass-c3)"><path d="M128.00,144.00 190.00,110.00 190.00,200.00 100.00,200.00Z" fill="#ffbe1a" opacity="1"/></g>
+<path d="M82 206h92q8 0 8 8v0q0 8 -8 8h-92q-8 0 -8 -8v0q0 -8 8 -8Z" fill="#ffffff"/>
+</g></svg>

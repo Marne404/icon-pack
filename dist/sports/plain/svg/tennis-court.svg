@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>tennis-court</title>
+<defs><clipPath id="sports-tennis-court-c1"><path d="M132.33 227.50Q128.00 230.00 123.67 227.50L38.80 178.50Q34.47 176.00 34.47 171.00L34.47 157.00Q34.47 152.00 38.80 149.50L182.56 66.50Q186.89 64.00 191.22 66.50L276.09 115.50Q280.42 118.00 280.42 123.00L280.42 137.00Q280.42 142.00 276.09 144.50Z"/></clipPath><clipPath id="sports-tennis-court-c2"><path d="M132.33 227.50Q128.00 230.00 123.67 227.50L38.80 178.50Q34.47 176.00 34.47 171.00L34.47 157.00Q34.47 152.00 38.80 149.50L182.56 66.50Q186.89 64.00 191.22 66.50L276.09 115.50Q280.42 118.00 280.42 123.00L280.42 137.00Q280.42 142.00 276.09 144.50Z"/></clipPath><clipPath id="sports-tennis-court-c3"><path d="M132.33 227.50Q128.00 230.00 123.67 227.50L38.80 178.50Q34.47 176.00 34.47 171.00L34.47 157.00Q34.47 152.00 38.80 149.50L182.56 66.50Q186.89 64.00 191.22 66.50L276.09 115.50Q280.42 118.00 280.42 123.00L280.42 137.00Q280.42 142.00 276.09 144.50Z"/></clipPath></defs>
+<g id="sports-tennis-court-outline"></g>
+<g id="sports-tennis-court-art" transform="translate(125.5 122.0) scale(0.8259) translate(-157.5 -147.0) rotate(0 128 128)">
+<path d="M132.33 227.50Q128.00 230.00 123.67 227.50L38.80 178.50Q34.47 176.00 34.47 171.00L34.47 157.00Q34.47 152.00 38.80 149.50L182.56 66.50Q186.89 64.00 191.22 66.50L276.09 115.50Q280.42 118.00 280.42 123.00L280.42 137.00Q280.42 142.00 276.09 144.50Z" fill="#1f8c3d"/>
+<g clip-path="url(#sports-tennis-court-c1)"><path d="M128.00,230.00 34.47,176.00 34.47,152.00 128.00,206.00Z" fill="#38b44a" opacity="1"/></g>
+<g clip-path="url(#sports-tennis-court-c2)"><path d="M128.00,230.00 280.42,142.00 280.42,118.00 128.00,206.00Z" fill="#1f8c3d" opacity="1"/></g>
+<g clip-path="url(#sports-tennis-court-c3)"><path d="M128.00,206.00 34.47,152.00 186.89,64.00 280.42,118.00Z" fill="#5fd564" opacity="1"/></g>
+<path d="M18 14h140q0 0 0 0v80q0 0 0 0h-140q0 0 0 0v-80q0 0 0 0Z" fill="#36b4ff" transform="matrix(0.866 -0.5 -0.866 -0.5 128 206)"/>
+<path d="M18 14h70q0 0 0 0v80q0 0 0 0h-70q0 0 0 0v-80q0 0 0 0Z" fill="#36b4ff" transform="matrix(0.866 -0.5 -0.866 -0.5 128 206)"/>
+<path d="M18 14H158V94H18ZM18 26H158M18 82H158M50 26V82M126 26V82M50 54H126" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" transform="matrix(0.866 -0.5 -0.866 -0.5 128 206)"/>
+<path d="M88 6h11q0 0 0 0v96q0 0 0 0h-11q0 0 0 0v-96q0 0 0 0Z" fill="#1a78ff" transform="matrix(0.866 -0.5 -0.866 -0.5 128 206)"/>
+<path d="M200.74,160.00 114.14,110.00 114.14,86.00 200.74,136.00Z" fill="#2b3c47"/>
+<path d="M190.4 152.0L190.4 132.0M180.0 146.0L180.0 126.0M169.6 140.0L169.6 120.0M159.2 134.0L159.2 114.0M148.8 128.0L148.8 108.0M138.4 122.0L138.4 102.0M128.0 116.0L128.0 96.0M200.7 149.0L114.1 99.0" fill="none" stroke="#9fb0ba" stroke-width="3" stroke-linecap="round"/>
+<path d="M200.7 135.0L114.1 85.0" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<path d="M114.1 110.0L114.1 83.0" fill="none" stroke="#ffdc00" stroke-width="9" stroke-linecap="round"/>
+<path d="M200.7 160.0L200.7 133.0" fill="none" stroke="#ffdc00" stroke-width="9" stroke-linecap="round"/>
+</g></svg>

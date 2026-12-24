@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>coins-2</title>
+<defs><clipPath id="item-tiers-custom-coins-2-c1"><path d="M58 190A70 28 0 0 1 198 190V219A70 28 0 0 1 58 219Z"/></clipPath><clipPath id="item-tiers-custom-coins-2-c2"><path d="M58 190A70 28 0 0 1 198 190V219A70 28 0 0 1 58 219Z"/></clipPath><clipPath id="item-tiers-custom-coins-2-c3"><path d="M62 160A70 28 0 0 1 202 160V189A70 28 0 0 1 62 189Z"/></clipPath><clipPath id="item-tiers-custom-coins-2-c4"><path d="M62 160A70 28 0 0 1 202 160V189A70 28 0 0 1 62 189Z"/></clipPath><clipPath id="item-tiers-custom-coins-2-c5"><path d="M55 130A70 28 0 0 1 195 130V159A70 28 0 0 1 55 159Z"/></clipPath><clipPath id="item-tiers-custom-coins-2-c6"><path d="M55 130A70 28 0 0 1 195 130V159A70 28 0 0 1 55 159Z"/></clipPath><clipPath id="item-tiers-custom-coins-2-c7"><path d="M60 100A70 28 0 0 1 200 100V129A70 28 0 0 1 60 129Z"/></clipPath><clipPath id="item-tiers-custom-coins-2-c8"><path d="M60 100A70 28 0 0 1 200 100V129A70 28 0 0 1 60 129Z"/></clipPath><clipPath id="item-tiers-custom-coins-2-c9"><path d="M56 70A70 28 0 0 1 196 70V99A70 28 0 0 1 56 99Z"/></clipPath><clipPath id="item-tiers-custom-coins-2-c10"><path d="M56 70A70 28 0 0 1 196 70V99A70 28 0 0 1 56 99Z"/></clipPath><clipPath id="item-tiers-custom-coins-2-c11"><path d="M58 40A70 28 0 0 1 198 40V69A70 28 0 0 1 58 69Z"/></clipPath><clipPath id="item-tiers-custom-coins-2-c12"><path d="M58 40A70 28 0 0 1 198 40V69A70 28 0 0 1 58 69Z"/></clipPath></defs>
+<g id="item-tiers-custom-coins-2-outline"></g>
+<g id="item-tiers-custom-coins-2-art" transform="translate(125.5 122.0) scale(0.8681) translate(-128.5 -129.5) rotate(0 128 128)">
+<path d="M58 190A70 28 0 0 1 198 190V219A70 28 0 0 1 58 219Z" fill="#ffc421"/>
+<g clip-path="url(#item-tiers-custom-coins-2-c1)"><path d="M152.5 162h70q0 0 0 0v113q0 0 0 0h-70q0 0 0 0v-113q0 0 0 0Z" fill="#ffa31a" opacity="1"/></g>
+<path d="M58 190a70 28 0 1 0 140 0a70 28 0 1 0 -140 0Z" fill="#ffec5c"/>
+<g clip-path="url(#item-tiers-custom-coins-2-c2)"><path d="M58 216A70 28 0 0 0 198 216V250H58Z" fill="#ee7a0c" opacity="1"/></g>
+<path d="M62 160A70 28 0 0 1 202 160V189A70 28 0 0 1 62 189Z" fill="#ffc421"/>
+<g clip-path="url(#item-tiers-custom-coins-2-c3)"><path d="M156.5 132h70q0 0 0 0v113q0 0 0 0h-70q0 0 0 0v-113q0 0 0 0Z" fill="#ffa31a" opacity="1"/></g>
+<path d="M62 160a70 28 0 1 0 140 0a70 28 0 1 0 -140 0Z" fill="#ffec5c"/>
+<g clip-path="url(#item-tiers-custom-coins-2-c4)"><path d="M62 186A70 28 0 0 0 202 186V220H62Z" fill="#ee7a0c" opacity="1"/></g>
+<path d="M55 130A70 28 0 0 1 195 130V159A70 28 0 0 1 55 159Z" fill="#ffc421"/>
+<g clip-path="url(#item-tiers-custom-coins-2-c5)"><path d="M149.5 102h70q0 0 0 0v113q0 0 0 0h-70q0 0 0 0v-113q0 0 0 0Z" fill="#ffa31a" opacity="1"/></g>
+<path d="M55 130a70 28 0 1 0 140 0a70 28 0 1 0 -140 0Z" fill="#ffec5c"/>
+<g clip-path="url(#item-tiers-custom-coins-2-c6)"><path d="M55 156A70 28 0 0 0 195 156V190H55Z" fill="#ee7a0c" opacity="1"/></g>
+<path d="M60 100A70 28 0 0 1 200 100V129A70 28 0 0 1 60 129Z" fill="#ffc421"/>
+<g clip-path="url(#item-tiers-custom-coins-2-c7)"><path d="M154.5 72h70q0 0 0 0v113q0 0 0 0h-70q0 0 0 0v-113q0 0 0 0Z" fill="#ffa31a" opacity="1"/></g>
+<path d="M60 100a70 28 0 1 0 140 0a70 28 0 1 0 -140 0Z" fill="#ffec5c"/>
+<g clip-path="url(#item-tiers-custom-coins-2-c8)"><path d="M60 126A70 28 0 0 0 200 126V160H60Z" fill="#ee7a0c" opacity="1"/></g>
+<path d="M56 70A70 28 0 0 1 196 70V99A70 28 0 0 1 56 99Z" fill="#ffc421"/>
+<g clip-path="url(#item-tiers-custom-coins-2-c9)"><path d="M150.5 42h70q0 0 0 0v113q0 0 0 0h-70q0 0 0 0v-113q0 0 0 0Z" fill="#ffa31a" opacity="1"/></g>
+<path d="M56 70a70 28 0 1 0 140 0a70 28 0 1 0 -140 0Z" fill="#ffec5c"/>
+<g clip-path="url(#item-tiers-custom-coins-2-c10)"><path d="M56 96A70 28 0 0 0 196 96V130H56Z" fill="#ee7a0c" opacity="1"/></g>
+<path d="M58 40A70 28 0 0 1 198 40V69A70 28 0 0 1 58 69Z" fill="#ffc421"/>
+<g clip-path="url(#item-tiers-custom-coins-2-c11)"><path d="M152.5 12h70q0 0 0 0v113q0 0 0 0h-70q0 0 0 0v-113q0 0 0 0Z" fill="#ffa31a" opacity="1"/></g>
+<path d="M58 40a70 28 0 1 0 140 0a70 28 0 1 0 -140 0Z" fill="#ffec5c"/>
+<g clip-path="url(#item-tiers-custom-coins-2-c12)"><path d="M58 66A70 28 0 0 0 198 66V100H58Z" fill="#ee7a0c" opacity="1"/></g>
+<path d="M81.8 40a46.2 16.8 0 1 0 92.4 0a46.2 16.8 0 1 0 -92.4 0Z" fill="#ffc421"/>
+</g></svg>

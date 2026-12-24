@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>telephone-box</title>
+<defs><clipPath id="town-and-city-telephone-box-c1"><path d="M47 220h162q5 0 5 5v14q0 5 -5 5h-162q-5 0 -5 -5v-14q0 -5 5 -5Z"/></clipPath><clipPath id="town-and-city-telephone-box-c2"><path d="M57 56h142q5 0 5 5v160q0 5 -5 5h-142q-5 0 -5 -5v-160q0 -5 5 -5Z"/></clipPath><clipPath id="town-and-city-telephone-box-c3"><path d="M57 56h142q5 0 5 5v160q0 5 -5 5h-142q-5 0 -5 -5v-160q0 -5 5 -5Z"/></clipPath><clipPath id="town-and-city-telephone-box-c4"><path d="M81 74h94q5 0 5 5v126q0 5 -5 5h-94q-5 0 -5 -5v-126q0 -5 5 -5Z"/></clipPath><clipPath id="town-and-city-telephone-box-c5"><path d="M58 26C80 6 176 6 198 26L204 34H52Z"/></clipPath><clipPath id="town-and-city-telephone-box-c6"><path d="M48 30h160q6 0 6 6v22q0 6 -6 6h-160q-6 0 -6 -6v-22q0 -6 6 -6Z"/></clipPath><g id="town-and-city-telephone-box-e"><g transform="translate(125.5 122.0) scale(0.8755) translate(-128.0 -127.5) rotate(0 128 128)" stroke="#1a1a1a"><path d="M47 220h162q5 0 5 5v14q0 5 -5 5h-162q-5 0 -5 -5v-14q0 -5 5 -5Z" fill="#1a1a1a" stroke-width="25.13"/><path d="M57 56h142q5 0 5 5v160q0 5 -5 5h-142q-5 0 -5 -5v-160q0 -5 5 -5Z" fill="#1a1a1a" stroke-width="25.13"/><path d="M58 26C80 6 176 6 198 26L204 34H52Z" fill="#1a1a1a" stroke-width="25.13"/><path d="M48 30h160q6 0 6 6v22q0 6 -6 6h-160q-6 0 -6 -6v-22q0 -6 6 -6Z" fill="#1a1a1a" stroke-width="25.13"/></g></g></defs>
+<g id="town-and-city-telephone-box-outline"><use xlink:href="#town-and-city-telephone-box-e" transform="translate(0 0)"/><use xlink:href="#town-and-city-telephone-box-e" transform="translate(0.3125 0.75)"/><use xlink:href="#town-and-city-telephone-box-e" transform="translate(0.625 1.5)"/><use xlink:href="#town-and-city-telephone-box-e" transform="translate(0.9375 2.25)"/><use xlink:href="#town-and-city-telephone-box-e" transform="translate(1.25 3)"/><use xlink:href="#town-and-city-telephone-box-e" transform="translate(1.5625 3.75)"/><use xlink:href="#town-and-city-telephone-box-e" transform="translate(1.875 4.5)"/><use xlink:href="#town-and-city-telephone-box-e" transform="translate(2.1875 5.25)"/><use xlink:href="#town-and-city-telephone-box-e" transform="translate(2.5 6)"/><use xlink:href="#town-and-city-telephone-box-e" transform="translate(2.8125 6.75)"/><use xlink:href="#town-and-city-telephone-box-e" transform="translate(3.125 7.5)"/><use xlink:href="#town-and-city-telephone-box-e" transform="translate(3.4375 8.25)"/><use xlink:href="#town-and-city-telephone-box-e" transform="translate(3.75 9)"/><use xlink:href="#town-and-city-telephone-box-e" transform="translate(4.0625 9.75)"/><use xlink:href="#town-and-city-telephone-box-e" transform="translate(4.375 10.5)"/><use xlink:href="#town-and-city-telephone-box-e" transform="translate(4.6875 11.25)"/><use xlink:href="#town-and-city-telephone-box-e" transform="translate(5 12)"/></g>
+<g id="town-and-city-telephone-box-art" transform="translate(125.5 122.0) scale(0.8755) translate(-128.0 -127.5) rotate(0 128 128)">
+<path d="M47 220h162q5 0 5 5v14q0 5 -5 5h-162q-5 0 -5 -5v-14q0 -5 5 -5Z" fill="#e82f48"/>
+<g clip-path="url(#town-and-city-telephone-box-c1)"><path fill-rule="evenodd" fill="#c2283f" transform="translate(0 -12)" d="M-300 -300H600V600H-300Z M47 220h162q5 0 5 5v14q0 5 -5 5h-162q-5 0 -5 -5v-14q0 -5 5 -5Z"/></g>
+<path d="M57 56h142q5 0 5 5v160q0 5 -5 5h-142q-5 0 -5 -5v-160q0 -5 5 -5Z" fill="#e82f48"/>
+<g clip-path="url(#town-and-city-telephone-box-c2)"><path d="M186 50h20q0 0 0 0v180q0 0 0 0h-20q0 0 0 0v-180q0 0 0 0Z" fill="#c2283f" opacity="1"/></g>
+<g clip-path="url(#town-and-city-telephone-box-c3)"><path d="M52 50h10q0 0 0 0v180q0 0 0 0h-10q0 0 0 0v-180q0 0 0 0Z" fill="#ff706c" opacity="1"/></g>
+<path d="M81 74h94q5 0 5 5v126q0 5 -5 5h-94q-5 0 -5 -5v-126q0 -5 5 -5Z" fill="#b8e7ff"/>
+<g clip-path="url(#town-and-city-telephone-box-c4)"><path d="M76.00,70.00 150.00,70.00 90.00,214.00 76.00,214.00Z" fill="#e2f7ff" opacity="1"/></g>
+<path d="M75 104h106q1 0 1 1v7q0 1 -1 1h-106q-1 0 -1 -1v-7q0 -1 1 -1Z" fill="#c2283f"/>
+<path d="M75 140h106q1 0 1 1v7q0 1 -1 1h-106q-1 0 -1 -1v-7q0 -1 1 -1Z" fill="#c2283f"/>
+<path d="M75 176h106q1 0 1 1v7q0 1 -1 1h-106q-1 0 -1 -1v-7q0 -1 1 -1Z" fill="#c2283f"/>
+<path d="M99 72h7q1 0 1 1v138q0 1 -1 1h-7q-1 0 -1 -1v-138q0 -1 1 -1Z" fill="#c2283f"/>
+<path d="M151 72h7q1 0 1 1v138q0 1 -1 1h-7q-1 0 -1 -1v-138q0 -1 1 -1Z" fill="#c2283f"/>
+<path d="M194 128h1q4 0 4 4v22q0 4 -4 4h-1q-4 0 -4 -4v-22q0 -4 4 -4Z" fill="#ffc421"/>
+<path d="M58 26C80 6 176 6 198 26L204 34H52Z" fill="#e82f48"/>
+<g clip-path="url(#town-and-city-telephone-box-c5)"><path fill-rule="evenodd" fill="#c2283f" transform="translate(-10 -6)" d="M-300 -300H600V600H-300Z M58 26C80 6 176 6 198 26L204 34H52Z"/></g>
+<path d="M48 30h160q6 0 6 6v22q0 6 -6 6h-160q-6 0 -6 -6v-22q0 -6 6 -6Z" fill="#e82f48"/>
+<g clip-path="url(#town-and-city-telephone-box-c6)"><path fill-rule="evenodd" fill="#c2283f" transform="translate(0 -24)" d="M-300 -300H600V600H-300Z M48 30h160q6 0 6 6v22q0 6 -6 6h-160q-6 0 -6 -6v-22q0 -6 6 -6Z"/></g>
+<path d="M72 36h112q4 0 4 4v10q0 4 -4 4h-112q-4 0 -4 -4v-10q0 -4 4 -4Z" fill="#ffffff"/>
+<path d="M87 42h14q3 0 3 3v1q0 3 -3 3h-14q-3 0 -3 -3v-1q0 -3 3 -3Z" fill="#1d2a33"/>
+<path d="M113 42h14q3 0 3 3v1q0 3 -3 3h-14q-3 0 -3 -3v-1q0 -3 3 -3Z" fill="#1d2a33"/>
+<path d="M139 42h30q3 0 3 3v1q0 3 -3 3h-30q-3 0 -3 -3v-1q0 -3 3 -3Z" fill="#1d2a33"/>
+</g></svg>

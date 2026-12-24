@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>ufo</title>
+<defs><clipPath id="transport-ufo-c1"><path d="M70 92C70 42 94 18 128 18C162 18 186 42 186 92Z"/></clipPath><clipPath id="transport-ufo-c2"><path d="M4 122C10 90 76 76 128 76C180 76 246 90 252 122C246 156 180 170 128 170C76 170 10 156 4 122Z"/></clipPath><clipPath id="transport-ufo-c3"><path d="M4 122C10 90 76 76 128 76C180 76 246 90 252 122C246 156 180 170 128 170C76 170 10 156 4 122Z"/></clipPath><g id="transport-ufo-e"><g transform="translate(125.5 122.0) scale(0.7736) translate(-127.0 -135.5) rotate(-8 128 128)" stroke="#1a1a1a"><path d="M86 150L44 242H212L170 150Z" fill="#1a1a1a" stroke-width="28.44"/><path d="M70 92C70 42 94 18 128 18C162 18 186 42 186 92Z" fill="#1a1a1a" stroke-width="28.44"/><path d="M4 122C10 90 76 76 128 76C180 76 246 90 252 122C246 156 180 170 128 170C76 170 10 156 4 122Z" fill="#1a1a1a" stroke-width="28.44"/></g></g></defs>
+<g id="transport-ufo-outline"><use xlink:href="#transport-ufo-e" transform="translate(0 0)"/><use xlink:href="#transport-ufo-e" transform="translate(0.3125 0.75)"/><use xlink:href="#transport-ufo-e" transform="translate(0.625 1.5)"/><use xlink:href="#transport-ufo-e" transform="translate(0.9375 2.25)"/><use xlink:href="#transport-ufo-e" transform="translate(1.25 3)"/><use xlink:href="#transport-ufo-e" transform="translate(1.5625 3.75)"/><use xlink:href="#transport-ufo-e" transform="translate(1.875 4.5)"/><use xlink:href="#transport-ufo-e" transform="translate(2.1875 5.25)"/><use xlink:href="#transport-ufo-e" transform="translate(2.5 6)"/><use xlink:href="#transport-ufo-e" transform="translate(2.8125 6.75)"/><use xlink:href="#transport-ufo-e" transform="translate(3.125 7.5)"/><use xlink:href="#transport-ufo-e" transform="translate(3.4375 8.25)"/><use xlink:href="#transport-ufo-e" transform="translate(3.75 9)"/><use xlink:href="#transport-ufo-e" transform="translate(4.0625 9.75)"/><use xlink:href="#transport-ufo-e" transform="translate(4.375 10.5)"/><use xlink:href="#transport-ufo-e" transform="translate(4.6875 11.25)"/><use xlink:href="#transport-ufo-e" transform="translate(5 12)"/></g>
+<g id="transport-ufo-art" transform="translate(125.5 122.0) scale(0.7736) translate(-127.0 -135.5) rotate(-8 128 128)">
+<path d="M86 150L44 242H212L170 150Z" fill="#ffec5c"/>
+<path d="M128 150H150L172 242H112Z" fill="#fff6b8"/>
+<path d="M70 92C70 42 94 18 128 18C162 18 186 42 186 92Z" fill="#36b4ff"/>
+<g clip-path="url(#transport-ufo-c1)"><path d="M70 78a42 56 0 1 0 84 0a42 56 0 1 0 -84 0Z" fill="#7ad4ff" opacity="1"/></g>
+<g><ellipse cx="100" cy="44" rx="13" ry="7" transform="rotate(-35 100 44)" fill="#ffffff" opacity="0.55"/></g>
+<path d="M4 122C10 90 76 76 128 76C180 76 246 90 252 122C246 156 180 170 128 170C76 170 10 156 4 122Z" fill="#a50dff"/>
+<g clip-path="url(#transport-ufo-c2)"><path fill-rule="evenodd" fill="#7a00d4" transform="translate(0 -26)" d="M-300 -300H600V600H-300Z M4 122C10 90 76 76 128 76C180 76 246 90 252 122C246 156 180 170 128 170C76 170 10 156 4 122Z"/></g>
+<g clip-path="url(#transport-ufo-c3)"><path d="M10 112Q60 80 128 80Q196 80 246 112Q190 92 128 92Q66 92 10 112Z" fill="#d873ff" opacity="1"/></g>
+<path d="M22 126a12 11 0 1 0 24 0a12 11 0 1 0 -24 0Z" fill="#ffdc00"/>
+<path d="M26 123a5 4 0 1 0 10 0a5 4 0 1 0 -10 0Z" fill="#ffffff"/>
+<path d="M68 138a12 11 0 1 0 24 0a12 11 0 1 0 -24 0Z" fill="#ffdc00"/>
+<path d="M72 135a5 4 0 1 0 10 0a5 4 0 1 0 -10 0Z" fill="#ffffff"/>
+<path d="M116 142a12 11 0 1 0 24 0a12 11 0 1 0 -24 0Z" fill="#ffdc00"/>
+<path d="M120 139a5 4 0 1 0 10 0a5 4 0 1 0 -10 0Z" fill="#ffffff"/>
+<path d="M164 138a12 11 0 1 0 24 0a12 11 0 1 0 -24 0Z" fill="#ffdc00"/>
+<path d="M168 135a5 4 0 1 0 10 0a5 4 0 1 0 -10 0Z" fill="#ffffff"/>
+<path d="M210 126a12 11 0 1 0 24 0a12 11 0 1 0 -24 0Z" fill="#ffdc00"/>
+<path d="M214 123a5 4 0 1 0 10 0a5 4 0 1 0 -10 0Z" fill="#ffffff"/>
+</g></svg>

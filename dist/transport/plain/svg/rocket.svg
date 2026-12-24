@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>rocket</title>
+<defs><clipPath id="transport-rocket-c1"><path d="M98.53 192.78Q100.00 188.00 105.00 188.00L151.00 188.00Q156.00 188.00 157.47 192.78L162.53 209.22Q164.00 214.00 159.00 214.00L97.00 214.00Q92.00 214.00 93.47 209.22Z"/></clipPath><clipPath id="transport-rocket-c2"><path d="M128 -22C176 22 184 96 164 194H92C72 96 80 22 128 -22Z"/></clipPath><clipPath id="transport-rocket-c3"><path d="M128 -22C176 22 184 96 164 194H92C72 96 80 22 128 -22Z"/></clipPath><clipPath id="transport-rocket-c4"><path d="M128 -22C176 22 184 96 164 194H92C72 96 80 22 128 -22Z"/></clipPath><clipPath id="transport-rocket-c5"><path d="M108 84a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z"/></clipPath><clipPath id="transport-rocket-c6"><path d="M128 -22C176 22 184 96 164 194H92C72 96 80 22 128 -22Z"/></clipPath></defs>
+<g id="transport-rocket-outline"></g>
+<g id="transport-rocket-art" transform="translate(125.5 122.0) scale(0.7949) translate(-118.0 -138.0) rotate(0 128 128)">
+<path d="M98 210C90.5 247.0 119.0 261.8 128 284C137.0 261.8 165.5 247.0 158 210Z" fill="#e82f48" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"/>
+<path d="M107.6 210C102.5 235.16 121.88 245.224 128 260.32C134.12 245.224 153.5 235.16 148.4 210Z" fill="#ff9500" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"/>
+<path d="M116.6 210C113.75 224.06 124.58 229.684 128 238.12C131.42 229.684 142.25 224.06 139.4 210Z" fill="#ffec5c" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"/>
+<path d="M98.53 192.78Q100.00 188.00 105.00 188.00L151.00 188.00Q156.00 188.00 157.47 192.78L162.53 209.22Q164.00 214.00 159.00 214.00L97.00 214.00Q92.00 214.00 93.47 209.22Z" fill="#5a7686" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"/>
+<g clip-path="url(#transport-rocket-c1)" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"><path fill-rule="evenodd" fill="#455d6b" transform="translate(-10 0)" d="M-300 -300H600V600H-300Z M98.53 192.78Q100.00 188.00 105.00 188.00L151.00 188.00Q156.00 188.00 157.47 192.78L162.53 209.22Q164.00 214.00 159.00 214.00L97.00 214.00Q92.00 214.00 93.47 209.22Z"/></g>
+<path d="M88 122Q36 146 34 214Q62 194 96 194Z" fill="#e82f48" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128) translate(128 128) rotate(0) scale(1 1) translate(-128 -128)"/>
+<path d="M88 122Q36 146 34 214Q62 194 96 194Z" fill="#c2283f" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128) translate(128 128) rotate(0) scale(-1 1) translate(-128 -128)"/>
+<path d="M128 -22C176 22 184 96 164 194H92C72 96 80 22 128 -22Z" fill="#ffffff" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"/>
+<g clip-path="url(#transport-rocket-c2)" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"><path d="M138 -30C160 40 164 110 144 210H220V-30Z" fill="#cdeeff" opacity="1"/></g>
+<g clip-path="url(#transport-rocket-c3)" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"><path d="M60 -30h140q0 0 0 0v66q0 0 0 0h-140q0 0 0 0v-66q0 0 0 0Z" fill="#e82f48" opacity="1"/></g>
+<g clip-path="url(#transport-rocket-c4)" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"><path d="M138 -30C146 0 150 20 151 36H210V-30Z" fill="#c2283f" opacity="1"/></g>
+<path d="M99 84a29 29 0 1 0 58 0a29 29 0 1 0 -58 0Z" fill="#5a7686" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"/>
+<path d="M108 84a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z" fill="#36b4ff" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"/>
+<g clip-path="url(#transport-rocket-c5)" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"><path d="M101 76a19 19 0 1 0 38 0a19 19 0 1 0 -38 0Z" fill="#7ad4ff" opacity="1"/></g>
+<g clip-path="url(#transport-rocket-c6)" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"><path d="M60 152h140q0 0 0 0v60q0 0 0 0h-140q0 0 0 0v-60q0 0 0 0Z" fill="#1a78ff" opacity="1"/></g>
+<path d="M119.84 148.00Q120.00 142.00 126.00 142.00L130.00 142.00Q136.00 142.00 136.16 148.00L137.84 212.00Q138.00 218.00 132.00 218.00L124.00 218.00Q118.00 218.00 118.16 212.00Z" fill="#c2283f" transform="translate(128 128) rotate(45) scale(1 1) translate(-128 -128)"/>
+</g></svg>

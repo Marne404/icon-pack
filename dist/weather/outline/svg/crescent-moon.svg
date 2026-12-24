@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>crescent-moon</title>
+<defs><g id="weather-crescent-moon-e"><g transform="translate(125.5 122.0) scale(0.8611) translate(-128.0 -128.0) rotate(-14 128 128)" stroke="#1a1a1a"><path d="M20 128a108 108 0 1 0 216 0a108 108 0 1 0 -216 0Z" fill="#1a1a1a" stroke-width="25.55"/></g></g></defs>
+<g id="weather-crescent-moon-outline"><use xlink:href="#weather-crescent-moon-e" transform="translate(0 0)"/><use xlink:href="#weather-crescent-moon-e" transform="translate(0.3125 0.75)"/><use xlink:href="#weather-crescent-moon-e" transform="translate(0.625 1.5)"/><use xlink:href="#weather-crescent-moon-e" transform="translate(0.9375 2.25)"/><use xlink:href="#weather-crescent-moon-e" transform="translate(1.25 3)"/><use xlink:href="#weather-crescent-moon-e" transform="translate(1.5625 3.75)"/><use xlink:href="#weather-crescent-moon-e" transform="translate(1.875 4.5)"/><use xlink:href="#weather-crescent-moon-e" transform="translate(2.1875 5.25)"/><use xlink:href="#weather-crescent-moon-e" transform="translate(2.5 6)"/><use xlink:href="#weather-crescent-moon-e" transform="translate(2.8125 6.75)"/><use xlink:href="#weather-crescent-moon-e" transform="translate(3.125 7.5)"/><use xlink:href="#weather-crescent-moon-e" transform="translate(3.4375 8.25)"/><use xlink:href="#weather-crescent-moon-e" transform="translate(3.75 9)"/><use xlink:href="#weather-crescent-moon-e" transform="translate(4.0625 9.75)"/><use xlink:href="#weather-crescent-moon-e" transform="translate(4.375 10.5)"/><use xlink:href="#weather-crescent-moon-e" transform="translate(4.6875 11.25)"/><use xlink:href="#weather-crescent-moon-e" transform="translate(5 12)"/></g>
+<g id="weather-crescent-moon-art" transform="translate(125.5 122.0) scale(0.8611) translate(-128.0 -128.0) rotate(-14 128 128)">
+<path d="M20 128a108 108 0 1 0 216 0a108 108 0 1 0 -216 0Z" fill="#2f339e"/>
+<path d="M130 84a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z" fill="#3a40bb"/>
+<path d="M173 134a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z" fill="#3a40bb"/>
+<path d="M126 150a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z" fill="#3a40bb"/>
+<path d="M167 182a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z" fill="#3a40bb"/>
+<path d="M115.96 20.67A108 108 0 1 0 226.97 171.24A95.6 95.6 0 1 1 115.96 20.67Z" fill="#ffc613"/>
+<path d="M115.96 20.67A108 108 0 1 0 226.97 171.24A98.6 98.6 0 1 1 115.96 20.67Z" fill="#ffdc00"/>
+<path d="M45.89 171.66A93 93 0 0 1 35.51 118.28" fill="none" stroke="#ffec5c" stroke-width="10" stroke-linecap="round"/>
+</g></svg>

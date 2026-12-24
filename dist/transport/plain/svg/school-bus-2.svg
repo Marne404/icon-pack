@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" width="256" height="256" stroke-linejoin="round" stroke-linecap="round">
+<title>school-bus-2</title>
+<defs><clipPath id="transport-school-bus-2-c1"><path d="M62 14h132q26 0 26 26v144q0 26 -26 26h-132q-26 0 -26 -26v-144q0 -26 26 -26Z"/></clipPath><clipPath id="transport-school-bus-2-c2"><path d="M62 14h132q26 0 26 26v144q0 26 -26 26h-132q-26 0 -26 -26v-144q0 -26 26 -26Z"/></clipPath><clipPath id="transport-school-bus-2-c3"><path d="M52.00 68.00Q52.00 60.00 60.00 60.00L116.00 60.00Q124.00 60.00 124.00 68.00L124.00 110.00Q124.00 118.00 116.00 118.00L60.00 118.00Q52.00 118.00 52.00 110.00Z"/></clipPath><clipPath id="transport-school-bus-2-c4"><path d="M132.00 68.00Q132.00 60.00 140.00 60.00L196.00 60.00Q204.00 60.00 204.00 68.00L204.00 110.00Q204.00 118.00 196.00 118.00L140.00 118.00Q132.00 118.00 132.00 110.00Z"/></clipPath><clipPath id="transport-school-bus-2-c5"><path d="M60.38 139.89Q62.00 128.00 74.00 128.00L182.00 128.00Q194.00 128.00 195.62 139.89L204.38 204.11Q206.00 216.00 194.00 216.00L62.00 216.00Q50.00 216.00 51.62 204.11Z"/></clipPath><clipPath id="transport-school-bus-2-c6"><path d="M40 194h176q8 0 8 8v6q0 8 -8 8h-176q-8 0 -8 -8v-6q0 -8 8 -8Z"/></clipPath></defs>
+<g id="transport-school-bus-2-outline"></g>
+<g id="transport-school-bus-2-art" transform="translate(125.5 122.0) scale(0.7857) translate(-128.0 -127.0) rotate(0 128 128)">
+<path d="M53 200h18q9 0 9 9v22q0 9 -9 9h-18q-9 0 -9 -9v-22q0 -9 9 -9Z" fill="#3c525f"/>
+<path d="M185 200h18q9 0 9 9v22q0 9 -9 9h-18q-9 0 -9 -9v-22q0 -9 9 -9Z" fill="#3c525f"/>
+<path d="M62 14h132q26 0 26 26v144q0 26 -26 26h-132q-26 0 -26 -26v-144q0 -26 26 -26Z" fill="#ffdc00"/>
+<g clip-path="url(#transport-school-bus-2-c1)"><path d="M194 0h40q0 0 0 0v220q0 0 0 0h-40q0 0 0 0v-220q0 0 0 0Z" fill="#ffbe1a" opacity="1"/></g>
+<g clip-path="url(#transport-school-bus-2-c2)"><path d="M30 10h14q0 0 0 0v220q0 0 0 0h-14q0 0 0 0v-220q0 0 0 0Z" fill="#ffec5c" opacity="1"/></g>
+<path d="M83 24h90q7 0 7 7v8q0 7 -7 7h-90q-7 0 -7 -7v-8q0 -7 7 -7Z" fill="#3c525f"/>
+<path d="M91 32h74q3 0 3 3v0q0 3 -3 3h-74q-3 0 -3 -3v0q0 -3 3 -3Z" fill="#ffec5c"/>
+<path d="M47 36a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z" fill="#3c525f"/>
+<path d="M50 35a8 8 0 1 0 16 0a8 8 0 1 0 -16 0Z" fill="#e82f48"/>
+<path d="M187 36a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z" fill="#3c525f"/>
+<path d="M190 35a8 8 0 1 0 16 0a8 8 0 1 0 -16 0Z" fill="#e82f48"/>
+<path d="M52.00 68.00Q52.00 60.00 60.00 60.00L116.00 60.00Q124.00 60.00 124.00 68.00L124.00 110.00Q124.00 118.00 116.00 118.00L60.00 118.00Q52.00 118.00 52.00 110.00Z" fill="#3c525f"/>
+<g clip-path="url(#transport-school-bus-2-c3)"><path d="M73.60,58.00 96.64,58.00 82.24,120.00 59.20,120.00Z" fill="#86a0ae" opacity="1"/></g>
+<path d="M132.00 68.00Q132.00 60.00 140.00 60.00L196.00 60.00Q204.00 60.00 204.00 68.00L204.00 110.00Q204.00 118.00 196.00 118.00L140.00 118.00Q132.00 118.00 132.00 110.00Z" fill="#3c525f"/>
+<g clip-path="url(#transport-school-bus-2-c4)"><path d="M153.60,58.00 176.64,58.00 162.24,120.00 139.20,120.00Z" fill="#86a0ae" opacity="1"/></g>
+<path d="M60.38 139.89Q62.00 128.00 74.00 128.00L182.00 128.00Q194.00 128.00 195.62 139.89L204.38 204.11Q206.00 216.00 194.00 216.00L62.00 216.00Q50.00 216.00 51.62 204.11Z" fill="#ffdc00"/>
+<g clip-path="url(#transport-school-bus-2-c5)"><path d="M40 122h180q0 0 0 0v14q0 0 0 0h-180q0 0 0 0v-14q0 0 0 0Z" fill="#ffec5c" opacity="1"/></g>
+<path d="M100 142h56q8 0 8 8v26q0 8 -8 8h-56q-8 0 -8 -8v-26q0 -8 8 -8Z" fill="#3c525f"/>
+<path d="M102 150h52q2 0 2 2v1q0 2 -2 2h-52q-2 0 -2 -2v-1q0 -2 2 -2Z" fill="#86a0ae"/>
+<path d="M102 161h52q2 0 2 2v1q0 2 -2 2h-52q-2 0 -2 -2v-1q0 -2 2 -2Z" fill="#86a0ae"/>
+<path d="M102 172h52q2 0 2 2v1q0 2 -2 2h-52q-2 0 -2 -2v-1q0 -2 2 -2Z" fill="#86a0ae"/>
+<path d="M57 164a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z" fill="#f59a00"/>
+<path d="M60 163a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z" fill="#fff6cf"/>
+<path d="M64 159a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z" fill="#ffffff"/>
+<path d="M169 164a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z" fill="#f59a00"/>
+<path d="M172 163a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z" fill="#fff6cf"/>
+<path d="M176 159a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z" fill="#ffffff"/>
+<path d="M40 194h176q8 0 8 8v6q0 8 -8 8h-176q-8 0 -8 -8v-6q0 -8 8 -8Z" fill="#5a7686"/>
+<g clip-path="url(#transport-school-bus-2-c6)"><path fill-rule="evenodd" fill="#455d6b" transform="translate(0 -10)" d="M-300 -300H600V600H-300Z M40 194h176q8 0 8 8v6q0 8 -8 8h-176q-8 0 -8 -8v-6q0 -8 8 -8Z"/></g>
+<path d="M40 70H18" fill="none" stroke="#3c525f" stroke-width="9" stroke-linecap="round" transform="translate(128 128) rotate(0) scale(1 1) translate(-128 -128)"/>
+<path d="M12 58h6q8 0 8 8v30q0 8 -8 8h-6q-8 0 -8 -8v-30q0 -8 8 -8Z" fill="#3c525f" transform="translate(128 128) rotate(0) scale(1 1) translate(-128 -128)"/>
+<path d="M13 64h3q4 0 4 4v24q0 4 -4 4h-3q-4 0 -4 -4v-24q0 -4 4 -4Z" fill="#8bd6ff" transform="translate(128 128) rotate(0) scale(1 1) translate(-128 -128)"/>
+<path d="M40 70H18" fill="none" stroke="#3c525f" stroke-width="9" stroke-linecap="round" transform="translate(128 128) rotate(0) scale(-1 1) translate(-128 -128)"/>
+<path d="M12 58h6q8 0 8 8v30q0 8 -8 8h-6q-8 0 -8 -8v-30q0 -8 8 -8Z" fill="#3c525f" transform="translate(128 128) rotate(0) scale(-1 1) translate(-128 -128)"/>
+<path d="M13 64h3q4 0 4 4v24q0 4 -4 4h-3q-4 0 -4 -4v-24q0 -4 4 -4Z" fill="#8bd6ff" transform="translate(128 128) rotate(0) scale(-1 1) translate(-128 -128)"/>
+</g></svg>
