@@ -119,7 +119,7 @@
     m.innerHTML = h || missing("Nothing here."); watch(); look();
   }
   /** only online: what this is, and everything in one file */
-  const intro = () => `<div class="intro"><div><h1>${plural(I.length, "game icon")}, free to download</h1><p>SVG or PNG up to 1024 px, each with and without the thick outline. Pick single icons, a whole category or a ready-made set.</p></div><p class="all"><a class="main" href="${ONLINE.all}">Download everything <small>${ONLINE.allSize}</small></a><a href="${ONLINE.svg}">Only the SVGs, ${ONLINE.svgSize}</a></p></div>`;
+  const intro = () => `<div class="intro"><div><h1>${plural(I.length, "game icon")}, free to download</h1><p>SVG or PNG up to 1024 px, each with and without the thick outline. Pick single icons, a whole category or a ready-made set.</p><p>Free to use in your games, also commercial ones. Please don't resell the icons. <a href="LICENSE.txt">License</a></p></div><p class="all"><a class="main" href="${ONLINE.all}">Download everything <small>${ONLINE.allSize}</small></a><a href="${ONLINE.svg}">Only the SVGs, ${ONLINE.svgSize}</a></p></div>`;
   const allButton = () => `<button data-zip>Download ZIP</button>`;
   const missing = t => `<div class="empty"><p>${t}</p><a href="#/">Show all icons</a></div>`;
 
