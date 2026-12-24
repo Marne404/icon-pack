@@ -6,6 +6,8 @@
   const web = location.protocol.startsWith("http"), ONLINE = P.online || null, BASE = ONLINE ? "dist/" : web ? "/dist/" : "../dist/", api = { on: false, root: "", reveal: false };
   const HEX = { red: "#e72e46", orange: "#ff9500", yellow: "#ffdc00", green: "#5fd865", teal: "#21cfbb", blue: "#38b6ff", purple: "#a50cff", pink: "#ff86ab", brown: "#a4573f", black: "#1a1a1a", grey: "#9fb0ba", white: "#ffffff" };
   const BACKS = [["#dde5ec", "Light"], ["#ffffff", "White"], ["#2b3050", "Navy"], ["#1a1a1a", "Black"], ["#66bb5a", "Grass"], ["#6cc3f7", "Sky"], ["#f3b562", "Sand"], ["checker", "Transparent"]];
+  /** the counter of the public site (stats.js); at home there is none */
+  const track = (kind, key, n) => window.track && window.track(kind, key, n);
   const plural = (n, w) => `${n.toLocaleString("en")} ${w}${n === 1 ? "" : "s"}`;
 
   // ---------- state ----------
@@ -76,7 +78,7 @@
     $("#rail").innerHTML = `<a class="mark" href="#/" aria-label="Icon Pack, all icons">${letters("ICON", 27, "#ffdc00")}${letters("PACK", 27)}</a>
       <nav>${NAV.map(([v, t]) => `<a href="#/${v === "icons" ? "" : v}"${on(v)}>${t}<small>${v === "icons" ? I.length.toLocaleString("en") : v === "sets" ? P.sets.length : v === "planned" ? many(P.planned.flatMap(g => g.items)).toLocaleString("en") : ""}</small></a>`).join("")}</nav>
       <h3>My collections</h3><nav id="mine">${cols.map(c => `<a href="#/c/${c.id}" data-drop="${c.id}"${on("c", c.id)}>${esc(c.name)}<small>${c.icons.length}</small></a>`).join("")}<button class="plain new" data-new>New collection</button></nav>
-      ${P.packs.map(p => `<h3>${p.title}</h3><nav>${P.cats.filter(c => c.pack === p.id).map(c => `<a href="#/cat/${c.id}"${on("cat", c.id)}>${esc(short(c))}<small>${c.n}</small></a>`).join("")}</nav>`).join("")}`;
+      ${P.packs.map(p => `<h3>${p.title}</h3><nav>${P.cats.filter(c => c.pack === p.id).map(c => `<a href="#/cat/${c.id}"${on("cat", c.id)}>${esc(short(c))}<small>${c.n}</small></a>`).join("")}</nav>`).join("")}${ONLINE ? `<p class="foot">Visits, searches and downloads are counted anonymously, without cookies. <a href="LICENSE.txt">License</a></p>` : ""}`;
   }
   const short = c => c.id === "food" ? "Everyday food" : c.title.replace(/^(Food|Arms|Weapons|Item Tiers|Item tiers):? /i, "").replace(/^\w/, x => x.toUpperCase());
 
@@ -120,11 +122,17 @@
   }
   /** only online: what this is, and everything in one file */
   const intro = () => `<div class="intro"><div><h1>${plural(I.length, "game icon")}, free to download</h1><p>SVG or PNG up to 1024 px, each with and without the thick outline. Pick single icons, a whole category or a ready-made set.</p><p>Free to use in your games, also commercial ones. Please don't resell the icons. <a href="LICENSE.txt">License</a></p></div><p class="all"><a class="main" href="${ONLINE.all}">Download everything <small>${ONLINE.allSize}</small></a><a href="${ONLINE.svg}">Only the SVGs, ${ONLINE.svgSize}</a></p></div>`;
+  /** what was searched and what found nothing or only something similar */
+  function noteSearch(R, G2) {
+    if (!window.trackSearch) return; const out = [], free = allow(), found = l => S.run(l).groups.some(g => g.hits.length);
+    for (const g of R.info.partial === "each" ? [{ label: q, list: [1] }] : G2.slice(0, 12)) { const l = G2.length > 1 && R.info.partial !== "each" ? g.label : q; out.push(["search", l]); if (!g.list.length) { if (!free || !found(l)) out.push(["miss", l]); } else if (R.info.typo || R.info.partial) out.push(["weak", l]); }
+    window.trackSearch(q.trim().toLowerCase(), out.length ? out : [["search", q], ["miss", q]]);
+  }
   const allButton = () => `<button data-zip>Download ZIP</button>`;
   const missing = t => `<div class="empty"><p>${t}</p><a href="#/">Show all icons</a></div>`;
 
   function results() {
-    const inCat = route.view === "cat", R = S.run(q, allow()), G2 = R.groups.map(g => ({ ...g, list: fold(g.hits) })), all = [...new Set(G2.flatMap(g => g.list))]; let h = "";
+    const inCat = route.view === "cat", R = S.run(q, allow()), G2 = R.groups.map(g => ({ ...g, list: fold(g.hits) })), all = [...new Set(G2.flatMap(g => g.list))]; let h = ""; noteSearch(R, G2);
     const W = S.split(q), pl = P.planned.flatMap(g => g.items).map(x => x.n).filter(x => { const t = S.split(x).map(S.stem); return W.length && W.every(w => t.some(y => y === S.stem(w))); }).slice(0, 14);
     const soon = pl.length ? `<p class="note plan">Planned, not drawn yet: ${pl.map(esc).join(", ")}. <a href="#/planned" data-keep>Open the list</a></p>` : "", first = R.info.typo || R.info.partial || !all.length;   // nothing fits well: say first that it is on its way
     if (first) h += soon;
@@ -204,7 +212,7 @@
 
   // ---------- details ----------
   function inspect(i, focus) {
-    open = i; const p = $("#inspector"); $$(".tile.open").forEach(t => t.classList.remove("open")); if (i < 0) { p.hidden = true; document.body.classList.remove("detail"); return; }
+    if (i >= 0 && i !== open) { window.trackSearchEnd && window.trackSearchEnd(); track("open", I[i].k); } open = i; const p = $("#inspector"); $$(".tile.open").forEach(t => t.classList.remove("open")); if (i < 0) { p.hidden = true; document.body.classList.remove("detail"); return; }
     const r = I[i], c = CAT[cat(i)], V = r.g ? G.get(r.g) : null, f = `${cat(i)}/${ui.style}/${ui.dl === "svg" ? "svg" : ui.dl}/${slug(i)}.${ui.dl === "svg" ? "svg" : "png"}`;
     p.innerHTML = `<button class="plain close" data-close aria-label="Close details">Close</button>
       <div class="big${ui.back === "checker" ? " checker" : ""}" style="background-color:${ui.back === "checker" ? "#eef1f4" : ui.back}"><img src="${src(i, "svg")}" width="224" height="224" alt="${esc(r.n)}">${[64, 32].map(s => `<img class="s" src="${src(i, s === 64 ? 128 : 64)}" width="${s}" height="${s}" alt="">`).join("")}</div>
@@ -241,13 +249,13 @@
     return new Blob([...out, ...dir, e.buffer], { type: "application/zip" });
   }
   const give = (blob, name) => { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); };
-  async function download(L, name) {
+  async function download(L, name, what) {
     if (!web) return toast("ZIP files need the local server: python3 web/serve.py");
     const px = ui.zip === "svg" ? "svg" : +ui.zip, files = []; let k = 0, done = 0, bad = 0;
     const work = async () => { while (k < L.length) { const i = L[k++]; try { files.push({ name: `${cat(i)}/${slug(i)}.${px === "svg" ? "svg" : "png"}`, data: new Uint8Array(await (await file(i, px)).arrayBuffer()) }); } catch { bad++; } if (++done % 20 === 0) toast(`Packing ${done} of ${L.length}`); } };
     toast(`Packing ${plural(L.length, "icon")}`); await Promise.all(Array.from({ length: 8 }, work)); files.sort((a, b) => a.name.localeCompare(b.name));
     if (!files.length) return toast(ONLINE ? "The files could not be loaded. Check your connection and try again." : "The files could not be read. Is the server still running?");
-    give(zip(files), `${name}-${px === "svg" ? "svg" : px + "px"}.zip`); toast(bad ? `Downloaded, but ${plural(bad, "file")} could not be read` : `Downloaded ${plural(files.length, "icon")} as ZIP`);
+    track("zip", what); track("zipicons", String(px), files.length); give(zip(files), `${name}-${px === "svg" ? "svg" : px + "px"}.zip`); toast(bad ? `Downloaded, but ${plural(bad, "file")} could not be read` : `Downloaded ${plural(files.length, "icon")} as ZIP`);
   }
   const pageName = () => S.split(q.trim() || (route.view === "c" ? (cols.find(c => c.id === route.id) || { name: "collection" }).name : route.id || "icons")).join("-") || "icons";
   /** all variants of folded tiles belong into the ZIP */
@@ -260,6 +268,7 @@
     const [v = "", ...x] = decodeURIComponent(location.hash.replace(/^#\/?/, "")).split("/"); const old = route.view + route.id; route = { view: v || "icons", id: x.join("/") };
     if (old !== route.view + route.id) { if (!holdQ) { q = ""; $("#q").value = ""; } fams.clear(); sel.clear(); last = -1; scrollTo(0, 0); if (open >= 0 && innerWidth <= 1120) inspect(-1); } holdQ = false;
     $("#q").placeholder = route.view === "planned" ? "Search the planned icons" : route.view === "cat" && CAT[route.id] ? `Search in ${short(CAT[route.id])}` : innerWidth < 700 ? "Search icons" : `Search ${I.length.toLocaleString("en")} icons, try “red sword” or “apple, bread, milk”`;
+    track("page", { icons: "home", sets: "sets", colors: "colors", tags: "tags", c: "collection" }[route.view] || (["cat", "set", "tag", "color"].includes(route.view) ? `${route.view}:${route.id}` : "other"));
     document.body.classList.remove("rail"); rail(); page(); picked();
   }
   let holdQ = false, qt = 0;
@@ -276,11 +285,13 @@
   document.addEventListener("submit", e => { if (e.target.id === "match") { e.preventDefault(); const h = $("#hex").value.trim().replace(/^#?/, "#"); if (/^#[0-9a-f]{6}$/i.test(h)) location.hash = "#/color/" + h.slice(1).toLowerCase(); else toast("Enter a color like #38b6ff"); } });
   document.addEventListener("click", async e => {
     const t = e.target, b = t.closest("button,a,.tile"); if (!t.closest("#pop") && !$("#pop").hidden) unpop(); if (!b) { if (t.closest("#stage") && document.body.classList.contains("rail")) document.body.classList.remove("rail"); return; } const d = b.dataset;
+    if (b.matches(".dl .main")) { track("dl", I[open].k); track("size", `${ui.dl}-${ui.style}`); } else if (d.copyimg !== undefined || d.copysvg !== undefined) track("copy", I[open].k);
     if (b.classList.contains("tile")) {
       const i = +d.i;
       if (e.shiftKey && last >= 0) { const a = shown.indexOf(last), z = shown.indexOf(i); for (let k = Math.min(a, z); k <= Math.max(a, z); k++) toggle(shown[k], true); getSelection().removeAllRanges(); picked(); }
       else if (t.closest(".tick") || e.ctrlKey || e.metaKey || picking) { toggle(i); last = i; picked(); } else { last = i; inspect(open === i ? -1 : i); }
     }
+    else if (b.closest(".intro .all")) track("full", b.classList.contains("main") ? "all" : "svg");
     else if (b.id === "menu") document.body.classList.toggle("rail");
     else if (d.keep !== undefined) { holdQ = true; if (location.hash === b.getAttribute("href")) go(); }
     else if (d.style && b.closest("#tools")) { ui.style = d.style; saveUi(); tools(); page(); if (open >= 0) inspect(open); }
@@ -291,7 +302,7 @@
     else if (d.close !== undefined) { const i = open; inspect(-1); const x = $(`.tile[data-i="${i}"]`); x && x.focus({ preventScroll: true }); }
     else if (d.open) inspect(+d.open); else if (d.dl) { ui.dl = d.dl; saveUi(); const y = $("#inspector").scrollTop; inspect(open); $("#inspector").scrollTop = y; }
     else if (d.collect !== undefined) { e.stopPropagation(); collectMenu(b, [open]); } else if (d.collectsel !== undefined) { e.stopPropagation(); collectMenu(b, [...sel]); }
-    else if (d.zipsel !== undefined) download([...sel], "selection"); else if (d.zip !== undefined) download(unfold(shown), pageName());
+    else if (d.zipsel !== undefined) download([...sel], "selection", "selection"); else if (d.zip !== undefined) download(unfold(shown), pageName(), q.trim() ? "search" : route.view === "c" ? "collection" : `${route.view}:${route.id}`);
     else if (d.clear !== undefined) { sel.clear(); picking = false; $$(".tile.on").forEach(x => x.classList.remove("on")); tools(); picked(); }
     else if (d.removesel !== undefined) { const c = cols.find(c => c.id === route.id), K = [...sel].map(i => I[i].k), old = c.icons; c.icons = c.icons.filter(k => !K.includes(k)); sel.clear(); store(); page(); picked(); toast(`Removed ${plural(K.length, "icon")}`, () => { c.icons = old; store(); page(); }); }
     else if (d.new !== undefined) { const c = mk("New collection"); location.hash = "#/c/" + c.id; setTimeout(() => { const n = $("#cname"); n && n.select(); }, 60); }

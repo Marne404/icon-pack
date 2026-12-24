@@ -15,6 +15,8 @@ button:not(.plain):hover, select:hover { background: #f0f3f6 } .main, button.mai
 #rail nav a:hover, .new:hover { background: #eef2f5 } #rail nav a[aria-current] { background: var(--yellow); font-weight: 650 } #rail small { color: var(--mute); font-variant-numeric: tabular-nums } #rail a[aria-current] small { color: var(--ink) }
 #rail .over { outline: 3px solid var(--ink); background: var(--yellow) } .dragging #mine { outline: 2px dashed var(--ink); outline-offset: 2px; border-radius: 8px }
 
+.foot { margin: 26px 10px 0; font-size: 12.5px; color: var(--mute) }
+
 #stage { background: var(--back, #dde5ec); min-width: 0; --on: var(--ink); --soft: rgb(255 255 255 / .62); --sub: #46525c } #stage.dark { --on: #fff; --soft: rgb(255 255 255 / .16); --sub: #dfe5ea }
 .checker { background-image: repeating-conic-gradient(#cfd6dd 0 25%, transparent 0 50%) !important; background-size: 22px 22px !important }
 #bar { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 14px; padding: 12px 22px; background: #fff; border-bottom: 1px solid var(--line) } #menu { display: none }
